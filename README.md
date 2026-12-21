@@ -22,7 +22,7 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Projet : écart à mpnet, bootstrap et test des signes | pas de différence démontrable (IC à 95 % [−0,69 ; +0,19], p = 0,73) |
 | Projet : 20 questions neuves, aucun réglage dessus | TF-IDF 13 en tête / 16 dans le top 5 ; poids appris 12 / 14 ; poids égaux 8 / 15 (questions plus faciles, voir `projet/README.md`) |
 | Projet partie B : 2 569 annonces réelles (Leboncoin, Vinted), validation 5 × 5 plis | texte seul AUC 0,86 ; avec prix et site AUC 0,93, 65 % des annonces écartées à rappel 95 % ; descente : seuil 2/L sûr mais 4,3 fois trop prudent |
-| Tests | 45 tests `unittest`, tous verts |
+| Tests | 47 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 
 Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : presque,
@@ -92,7 +92,7 @@ en français, comme les énoncés.
 | MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
 
 Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
-les dix scripts du projet et les 45 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
+les dix scripts du projet et les 47 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
 validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
 le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
 seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
@@ -105,5 +105,5 @@ diffèrent à chaque itération. Le verdict (« oscille au-dessus du minimum »)
 Le calcul prend environ 3 minutes 20 sur le Mac Pro et 25 secondes sur le MacBook.
 
 La partie B du projet (`projet/wiimote/`) a aussi été relancée sur les deux machines : les mots qui pèsent, le spectre, la
-validation à 25 plis et les 45 tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
+validation à 25 plis et les 47 tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
 diffère, de façon chaotique, avec le même verdict. Sur le MacBook, le spectre prend 48 secondes.

@@ -4,6 +4,7 @@ import unittest
 import numpy as np
 from wiimote import modeles as m
 from wiimote.donnees import charger, sans_incertains
+from wiimote.entrainement_duaux import descente_duale, gradient_dual
 from wiimote.validation import plis
 
 MARGE = 1e-6
@@ -61,6 +62,26 @@ class TestRegression(unittest.TestCase):
         _, _, _, perte_ok = m.entrainer(x, y, 0.1, facteur_pas=1.0)
         _, _, _, perte_grand = m.entrainer(x, y, 0.1, facteur_pas=1.9)
         self.assertLess(abs(perte_ok - perte_grand), 1e-5)   # sous 2/L, la descente converge toujours
+
+
+class TestDuaux(unittest.TestCase):
+    def donnees(self):
+        rng = np.random.default_rng(2)
+        x = rng.normal(size=(25, 3))
+        return x, (x[:, 0] > 0).astype(float)
+
+    def test_gradient_dual_egal_au_gradient_a_la_main(self):
+        x, y = self.donnees()
+        theta = np.array([0.2, -0.1, 0.4, 0.3])
+        gw, gb = m.gradient(theta[:-1], theta[-1], x, y, 0.01)
+        a_la_main = np.append(gw, gb)
+        par_duaux = gradient_dual(theta, x.tolist(), y.tolist(), 0.01)
+        self.assertTrue(np.allclose(par_duaux, a_la_main, atol=MARGE))
+
+    def test_descente_duale_baisse_la_perte(self):
+        x, y = self.donnees()
+        _, perte_finale = descente_duale(x, y, 0.01, 1 / m.courbure_max(x, 0.01), 30)
+        self.assertLess(perte_finale, m.perte(np.zeros(3), 0.0, x, y, 0.01))
 
 
 class TestPlis(unittest.TestCase):

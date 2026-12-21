@@ -1,0 +1,14 @@
+1798 annonces d'entraînement (114 vraies Plus), 771 de test (50), 8 variables
+L-BFGS : perte minimale 0.162894, AUC test 0.854, part écartée 0.30
+L = 0.647, pas 1/L = 1.546
+
+=== Gradient dual contre gradient écrit à la main (en theta = 0)
+écart maximal : 1.4e-16
+
+=== Descente avec gradient dual, 200 itérations, pas = facteur / L
+facteur   perte finale   écart au minimum   AUC test   verdict
+  1.0       0.163054           1.60e-04      0.855   ne converge pas (encore)
+  2.0       0.162897           2.53e-06      0.854   converge
+  3.0       0.162894           4.70e-08      0.854   converge
+  5.0       0.162894          -1.07e-09      0.854   converge
+  8.0       0.166761           3.87e-03      0.857   ne converge pas (encore)

@@ -98,7 +98,7 @@ python bruit.py                   # spectre réel contre spectre de colonnes mé
 ## Vérifications
 
 ```bash
-python -m unittest discover tests -t . -v    # 45 tests
+python -m unittest discover tests -t . -v    # 47 tests
 cd .. && ruff check                           # lint sévère, aucune remarque
 ```
 
@@ -308,7 +308,7 @@ n'ai rien réinventé de plus rapide ni de plus juste ; le but est de savoir ce 
 | `apprentissage.py`, `analyse_apprentissage.py` | poids par champ appris par gradient, seuil du pas, hors échantillon → `resultats/poids-appris.csv` |
 | `comparaison_bibliotheque.py` | mon TF-IDF et ma SVD contre scikit-learn |
 | `data/` | le catalogue et les 16 questions, copiés de mon projet R5.10, et les 20 questions neuves |
-| `tests/` | 45 tests `unittest` |
+| `tests/` | 47 tests `unittest` |
 | `resultats/` | sorties (`*.sortie.txt`) et CSV ; `reference-mpnet.csv` copié de `R5.10/mesures/resultats/qualite-mpnet-simple.json` |
 | `figures/` | spectre, qualité selon k |
 | `wiimote/`, `donnees_publiques/`, `resultats_wiimote/` | partie B : voir [`wiimote/README.md`](wiimote/README.md) |
@@ -344,7 +344,7 @@ sévère, des README découpés. Ce qui a été vérifié :
   collaient pas au premier essai et ont été corrigés ;
 - les chiffres de tous les README, relus un par un contre les sorties des scripts : plusieurs phrases fausses ont été
   corrigées (le meilleur k, le contenu de la question 1, les produits les plus centraux) ;
-- 45 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
+- 47 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
 - le dépôt entier relancé depuis une archive dans un dossier neuf, sur deux machines (Linux x86 et macOS ARM).
 
 Le sujet, la question posée à la SVD, la comparaison à mon propre projet R5.10 et les limites sont les miens.
