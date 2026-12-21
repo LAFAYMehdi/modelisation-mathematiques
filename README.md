@@ -27,7 +27,7 @@ Lire d'abord le tableau « En bref » ci-dessous, puis les limites dans
 | Projet : poids des champs appris par gradient (nombres duaux), une question retirée à la fois | 11 en tête, 14 dans le top 5 (poids égaux : 10 et 14) ; poids stables ; seuil de pas 2/L = 1,39 retrouvé |
 | Projet : écart à mpnet, bootstrap et test des signes | pas de différence démontrable (IC à 95 % [−0,69 ; +0,19], p = 0,73) |
 | Projet : 20 questions neuves, aucun réglage dessus | TF-IDF 13 en tête / 16 dans le top 5 ; poids appris 12 / 14 ; poids égaux 8 / 15 (questions plus faciles, voir `projet/README.md`) |
-| Projet partie B : 2 569 annonces réelles (Leboncoin, Vinted), validation 5 × 5 plis | texte seul AUC 0,86 ; avec prix et site AUC 0,93, 65 % des annonces écartées à rappel 95 % ; descente : seuil 2/L sûr mais 4,3 fois trop prudent |
+| Projet partie B : 2 569 annonces réelles (Leboncoin, Vinted), validation 5 × 5 plis | texte seul AUC 0,86 ; avec prix et site AUC 0,93, 65 % des annonces écartées à rappel 95 % ; descente : seuil 2/L sûr mais 4,3 fois trop prudent ; **étiquettes relues à la main sur 100 annonces : accord 96 sur 98** |
 | Tests | 47 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 

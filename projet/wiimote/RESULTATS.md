@@ -92,9 +92,46 @@ Le gradient par duaux coïncide avec celui écrit à la main à 1,4e-16, et la d
 situe entre 5/L et 8/L, comme dans le grand modèle : 2/L est une garantie, pas la limite. (L'AUC de 0,854 est plus bas que
 les 0,930 de la validation à 25 plis parce que ce modèle n'a que 8 variables et que le test est un seul tirage de 50 vraies Plus.)
 
+## Ma relecture de 100 annonces
+
+`relecture.py`, données `resultats_wiimote/relecture.csv`. J'ai relu à la main, **sans voir le verdict de la machine**, 100 annonces tirées au
+hasard (graine fixe) : 50 que la machine juge Plus (« oui » ou « probable ») et 50 qu'elle juge « non ». Question
+posée : est-ce une Wii Remote Plus officielle, avec le module intégré (mention « Wii MotionPlus INSIDE »), et pas le
+bloc externe ? Réponses possibles : oui, non, incertain.
+
+| Machine → moi | oui | non | incertain |
+|---|---:|---:|---:|
+| « oui » (43) | 43 | 0 | 0 |
+| « probable » (7) | 5 | 1 | 1 |
+| « non » (50) | 1 | 48 | 1 |
+
+| Mesure | Résultat |
+|---|---|
+| Annonces jugées Plus par la machine et « oui » chez moi | 48 sur 49 = 98,0 % [89,3 % ; 99,6 %] |
+| dont machine « oui » | 43 sur 43 = 100 % [91,8 % ; 100 %] |
+| dont machine « probable » | 5 sur 6 = 83,3 % [43,6 % ; 97,0 %] |
+| Annonces jugées non par la machine et « non » chez moi | 48 sur 49 = 98,0 % [89,3 % ; 99,6 %] |
+| Accord global, hors « incertain » | 96 sur 98 = 98,0 % [92,9 % ; 99,4 %] |
+
+(Entre crochets : intervalle de Wilson à 95 %. Mes 2 « incertain » sont mis de côté.)
+
+- **Les « oui » de la machine tiennent** : 43 sur 43. C'est là que mon impression de départ (peu de faux positifs) se
+  vérifie.
+- **« probable » est moins sûr** : 5 sur 6. Le désaccord est l'annonce « 4 Wiimote » : la machine avait écrit elle-même
+  que le bas des manettes était trop flou pour lire la mention. C'est le cas que la catégorie « probable » est faite
+  pour signaler.
+- **Une vraie Plus a été classée « non »** (« Resident Evil 4 Wii edition ») : la machine a lu la photo d'une manette
+  rouge avec son nunchuk, puis l'a écartée parce que la description dit que la manette n'est pas à vendre. Ma relecture
+  jugeait la photo : c'est sans doute une différence de question (« est-ce une Plus ? » contre « est-ce une Plus à vendre ? »)
+  plus qu'une erreur de lecture.
+- **Limites de cette relecture** : l'échantillon est à moitié « Plus » alors que les Plus font 6,4 % des annonces, donc le
+  taux « 98 % d'accord » ne se lit pas comme une exactitude sur toutes les annonces ; je lis les mêmes photos que la
+  machine (pas de manette en main) ; les 2 « incertain » montrent que certaines annonces ne se tranchent pas sur photo.
+  Je n'ai relu aucune annonce que la machine avait classée « incertain ».
+
 ## Les étiquettes, recoupées avec d'autres lectures
 
-Je n'ai pas relu les photos, mais ma veille garde d'autres lectures des mêmes annonces, faites par un **autre moteur**
+Avant cette relecture, ma veille gardait d'autres lectures des mêmes annonces, faites par un **autre moteur**
 (Antigravity) ou **vérifiées à la main** plus tôt. Contrôle croisé, fait avec les fichiers de la veille (non versionnés) :
 
 - **10 annonces que j'avais vérifiées à la main** pour tester la lecture des photos : 5 ont été lues dans la campagne ; sur les 4
@@ -107,4 +144,4 @@ Je n'ai pas relu les photos, mais ma veille garde d'autres lectures des mêmes a
   de faux positif que je soupçonnais (une manette « 2 en 1 » avec un Motion Plus externe).
 
 Ce sont de petits échantillons, choisis parmi les cas intéressants (surtout des « oui »), pas un tirage au hasard : ils
-rassurent sur les « oui » mais ne mesurent pas les « non » à tort. Ils ne remplacent pas la relecture de 50 annonces tirées au sort.
+rassurent sur les « oui » mais ne mesurent pas les « non » à tort. Ils ont été complétés par la relecture de 100 annonces tirées au sort, ci-dessus.

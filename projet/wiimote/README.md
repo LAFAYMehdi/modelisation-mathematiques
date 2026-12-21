@@ -39,6 +39,7 @@ vraie structure, que le hasard ne reproduit pas.
 | Descente de gradient à pas 1/L contre L-BFGS | même minimum, écart de perte 1,9e-07 (2 646 itérations contre 17) |
 | Seuil du pas | 2/L est sûr mais **4,3 fois trop prudent** : la descente converge jusqu'à 5/L, pas à 10/L ; prévu : 8,6/L |
 | Régression entraînée avec des duaux seulement (8 variables) | gradient dual égal au gradient à la main à 1,4e-16 ; atteint le minimum de L-BFGS (perte 0,162894) à 3/L et 5/L, AUC test 0,854 |
+| **Étiquettes relues à la main** (100 annonces tirées au hasard : 50 jugées Plus par la machine, 50 jugées non) | **accord 96 sur 98 (98 %)** ; 48 sur 49 des Plus de la machine sont de vraies Plus (intervalle à 95 % [89 % ; 99,6 %]) ; 1 vraie Plus manquée sur 49 « non » ; 2 « incertain » de ma part mis de côté |
 | Étiquettes recoupées avec d'autres lectures | 9 « oui » sur 9 confirmés par un second moteur (Antigravity) ; 4 annonces vérifiées à la main sur 4 concordent ; 1 alerte sur 6 contestée |
 
 (± : écart-type sur 25 plis, 5 répétitions de 5 plis ; ces plis ne sont pas indépendants, ce n'est donc pas un
@@ -55,12 +56,15 @@ seuil du pas lu sur la courbure, l'écart à la bibliothèque (L-BFGS). La préc
 ## L'étiquette, et ce qu'elle vaut
 
 Chaque annonce a un verdict : « oui », « probable », « incertain » ou « non », rendu par la **lecture de ses
-photos** (un modèle de vision, d'abord un petit puis un plus gros en confirmation). Je prends comme vraie Plus
+photos** (un modèle de vision, d'abord un petit puis un plus gros en confirmation). Ce qu'on cherche : une **Wii Remote
+Plus officielle Nintendo, dont le module Motion Plus est dans la manette** (mention « Wii MotionPlus INSIDE »). Ce n'est
+pas le bloc Motion Plus externe qui se clipse sous une ancienne manette, ni une copie, ni une manette en panne. Je prends comme vraie Plus
 « oui » et « probable » (146 + 18), comme autre « non » (2 405), et j'écarte « incertain » (378) : on ne sait pas.
 
 Ce que ça implique, à dire clairement :
-- **L'étiquette est celle d'une machine, pas la mienne.** Je n'ai pas relu les photos une par une. Elle peut se
-  tromper, surtout sur « probable ». Mesurer ça demande que je relise un échantillon : pas fait (voir « Limites »).
+- **L'étiquette est celle d'une machine, pas la mienne.** Je n'ai pas relu les 2 947 annonces, mais j'en ai relu
+  **100 tirées au hasard** : la machine et moi sommes d'accord sur 96 des 98 où j'ai tranché (voir
+  [RESULTATS](RESULTATS.md#ma-relecture-de-100-annonces)). Elle se trompe surtout sur « probable ».
 - **Les annonces sont déjà filtrées.** Ma veille écarte d'avance les annonces sans livraison, hors prix, ou dont le
   titre n'a rien à voir. Les 2 947 annonces sont celles qui sont arrivées jusqu'à la lecture des photos : un
   classement fait sur toutes les annonces de Leboncoin serait plus facile (beaucoup d'annonces n'ont aucun rapport).
@@ -131,6 +135,7 @@ machine.
 | `descente.py` | gradient contre duaux, descente contre L-BFGS, seuil du pas |
 | `entrainement_duaux.py` | régression entraînée avec les duaux seulement, seuil du pas sur ce modèle |
 | `lecture_poids.py` | mots qui pèsent, prix et site |
+| `relecture.py` | ma relecture de 100 annonces contre la machine → `resultats_wiimote/relecture.sortie.txt` |
 | `../tests/test_wiimote.py` | 12 tests (AUC, part écartée, gradient, duaux, courbure avec biais, plis groupés, données) |
 | `../resultats_wiimote/` | sorties `*.sortie.txt` et CSV |
 
@@ -146,12 +151,11 @@ machine.
 
 ## Limites
 
-- **Étiquettes de machine.** Le verdict vient d'une lecture des photos par un modèle, pas de moi. Je n'ai pas relu d'échantillon
-  pour estimer son taux d'erreur. Mon impression, d'après ce que j'ai vu passer dans les alertes, est qu'il se trompe très
-  peu : au plus un ou deux faux positifs, par exemple des manettes « 2 en 1 » avec un Motion Plus externe prises pour des
-  Plus intégrées. **Ce n'est pas mesuré.** Ce qu'on peut vérifier dans les données : aucune des 3 annonces dont le texte contient
-  « 2in1 » n'est étiquetée vraie Plus ; mais 16 des 166 annonces qui disent « compatible » le sont. Reste à faire : relire
-  une cinquantaine d'annonces tirées au hasard (fichier préparé hors dépôt, car il contient les liens) et compter les désaccords.
+- **Étiquettes de machine, relues sur 100 annonces seulement.** Le verdict vient d'une lecture des photos par un modèle.
+  Ma relecture (100 annonces, sans voir son verdict) donne 2 désaccords sur 98 : c'est un bon signe, mais l'intervalle à
+  95 % reste large (le taux d'erreur peut aller jusqu'à 7 % sur l'ensemble). Je ne suis pas une référence parfaite : je
+  lis les mêmes photos, et 2 annonces m'ont paru indécidables. Aucune des 3 annonces dont le texte contient « 2in1 »
+  n'est étiquetée vraie Plus, et 16 des 166 qui disent « compatible » le sont : ce sont les cas à surveiller.
 - **Annonces déjà filtrées** par ma veille : sur l'ensemble de Leboncoin, le problème est plus facile (beaucoup d'annonces sans
   rapport), donc les 35 % et 65 % écartés ne se transposent pas tels quels. Le prix aide parce que la veille cherche des prix
   bas par manette.

@@ -1,0 +1,15 @@
+verdict machine -> ma relecture
+  non       -> incertain 1
+  non       -> non       48
+  non       -> oui       1
+  oui       -> oui       43
+  probable  -> incertain 1
+  probable  -> non       1
+  probable  -> oui       5
+
+incertain de mon côté : 2 (mis de côté)
+annonces jugées Plus par la machine et oui chez moi : 48 sur 49 = 98.0%, intervalle à 95 % [89.3% ; 99.6%]
+  dont machine « oui » : 43 sur 43 = 100.0%, intervalle à 95 % [91.8% ; 100.0%]
+  dont machine « probable » : 5 sur 6 = 83.3%, intervalle à 95 % [43.6% ; 97.0%]
+annonces jugées non par la machine et non chez moi : 48 sur 49 = 98.0%, intervalle à 95 % [89.3% ; 99.6%]
+accord global (hors incertain) : 96 sur 98 = 98.0%, intervalle à 95 % [92.9% ; 99.4%]
