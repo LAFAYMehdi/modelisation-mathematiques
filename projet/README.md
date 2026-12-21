@@ -26,6 +26,10 @@ Texte « simple » (nom, catégorie, description), comme dans R5.10. Chiffres ti
 | LSA, k = 39 (meilleur k vu sur les 16 questions) | 12 / 16 | 15 / 16 | **flatteur** : choisi en regardant les réponses |
 | Meilleure des 544 configurations vues | 13 / 16 | 14 / 16 | **trop flatteur**, voir la validation croisée |
 
+Sur **20 questions neuves**, écrites après les réglages et jamais utilisées pour en choisir un (voir plus bas) :
+TF-IDF complet 13 en tête / 16 dans le top 5 ; LSA k = 56 12 / 16 ; poids appris sur les 16 anciennes 12 / 14 ;
+poids égaux 8 / 15. Ces 20 questions sont plus faciles que les anciennes (voir leurs limites).
+
 - **Écart à mpnet non démontrable.** Sur le score par question (2 en tête, 1 dans le top 5, 0 sinon), le TF-IDF
   complet est à −0,25 par question, intervalle à 95 % [−0,69 ; +0,19], 3 questions mieux et 5 moins bien, test
   des signes p = 0,73. Je ne peux dire ni que mon calcul fait aussi bien, ni qu'il fait moins bien : 16 questions
@@ -71,12 +75,13 @@ python analyse_regression.py      # régression, descente de gradient, seuil 2/L
 python comparaison_bibliotheque.py
 python incertitude.py             # intervalles de confiance, stabilité du rang
 python analyse_apprentissage.py   # poids par champ, seuil du pas (environ 3 minutes)
+python questions_neuves.py        # 20 questions neuves, aucun réglage dessus
 ```
 
 ## Vérifications
 
 ```bash
-python -m unittest discover tests -t . -v    # 32 tests
+python -m unittest discover tests -t . -v    # 34 tests
 cd .. && ruff check                           # lint sévère, aucune remarque
 ```
 
@@ -154,6 +159,34 @@ produits acceptés montent, avec une pénalité 0,1 qui tire θ vers 0 (tous les
 - **Lecture.** La description (poids ≈ 15) porte l'information, la catégorie aide un peu (≈ 3), le nom (≈ 1) et les
   tags et matières (≈ 0,9) presque pas. Le gain de +1 en tête est dans le bruit : je retiens la stabilité des poids,
   pas le point gagné.
+
+### Vingt questions neuves
+
+`questions_neuves.py`, `data/questions-neuves.json`. Les 16 questions de R5.10 ont servi à plusieurs choix (mpnet,
+k, prétraitement). Pour avoir un test sans aucun réglage dessus, j'ai écrit 20 questions de plus **après** avoir
+fixé les réglages : TF-IDF complet, LSA k = 56 (90 % de l'énergie), poids égaux, et poids des champs appris sur les
+16 anciennes uniquement (pas 1,0, 100 itérations). Rien n'est ajusté sur les neuves.
+
+| Recherche | 16 anciennes | 20 neuves |
+|---|---:|---:|
+| TF-IDF complet | 11 / 13 | 13 / 16 |
+| LSA k = 56 | 11 / 14 | 12 / 16 |
+| Poids égaux sur 4 champs | 10 / 14 (hors échantillon) | 8 / 15 |
+| Poids appris sur les 16 anciennes | 11 / 14 (hors échantillon) | 12 / 14 |
+
+(en tête / top 5.) Ce que ça dit :
+- Les résultats des anciennes questions **se retrouvent** sur des questions que le réglage n'a jamais vues : le
+  TF-IDF simple tient, la SVD ne le bat pas (12 contre 13 en tête), et les poids appris font mieux que les poids
+  égaux en tête (12 contre 8).
+- Poids appris contre égaux, question par question : 6 mieux, 4 moins bien, test des signes p = 0,75. Le gain en
+  tête est net (+4), mais le score global par question ne se distingue pas du bruit : je ne vais pas plus loin.
+- Deux questions ne sont retrouvées par aucune méthode (« bricoler et jardiner » et « skier toute la journée au
+  chaud et au sec ») : le vocabulaire de la fiche est différent (« atelier », « pistes noires ») et il n'y a pas de
+  proximité à apprendre avec un TF-IDF.
+- **Ces questions sont plus faciles que celles de R5.10** : je les ai écrites en connaissant le catalogue, et
+  certaines reprennent des mots de la fiche (« glisser », « chemins », « présentation importante devant des
+  clients »). Elles favorisent la correspondance de mots, donc le TF-IDF. mpnet n'a pas été relancé sur elles :
+  pas de comparaison avec lui ici.
 
 ### Écart à mpnet et stabilité
 
@@ -239,11 +272,12 @@ n'ai rien réinventé de plus rapide ni de plus juste ; le but est de savoir ce 
 | `analyse.py` | spectre, Eckart-Young, question par question, prétraitement ; écrit les figures |
 | `produits_lies.py` | graphe de voisins, PageRank, produits liés → `resultats/produits-lies.csv` |
 | `moindres_carres.py`, `analyse_regression.py` | recherche par régression, descente de gradient, seuil 2/L → `resultats/regression.csv` |
+| `questions_neuves.py` | test sur 20 questions neuves → `resultats/questions-neuves.csv` |
 | `duaux.py` | classe `Dual` (dérivation automatique) |
 | `apprentissage.py`, `analyse_apprentissage.py` | poids par champ appris par gradient, seuil du pas, hors échantillon → `resultats/poids-appris.csv` |
 | `comparaison_bibliotheque.py` | mon TF-IDF et ma SVD contre scikit-learn |
-| `data/` | le catalogue et les 16 questions, copiés de mon projet R5.10 |
-| `tests/` | 32 tests `unittest` |
+| `data/` | le catalogue et les 16 questions, copiés de mon projet R5.10, et les 20 questions neuves |
+| `tests/` | 34 tests `unittest` |
 | `resultats/` | sorties (`*.sortie.txt`) et CSV ; `reference-mpnet.csv` copié de `R5.10/mesures/resultats/qualite-mpnet-simple.json` |
 | `figures/` | spectre, qualité selon k |
 
@@ -278,7 +312,7 @@ sévère, des README découpés. Ce qui a été vérifié :
   collaient pas au premier essai et ont été corrigés ;
 - les chiffres de tous les README, relus un par un contre les sorties des scripts : plusieurs phrases fausses ont été
   corrigées (le meilleur k, le contenu de la question 1, les produits les plus centraux) ;
-- 32 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
+- 34 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
 - le dépôt entier relancé depuis une archive dans un dossier neuf, sur deux machines (Linux x86 et macOS ARM).
 
 Le sujet, la question posée à la SVD, la comparaison à mon propre projet R5.10 et les limites sont les miens.
@@ -288,7 +322,10 @@ Le sujet, la question posée à la SVD, la comparaison à mon propre projet R5.1
 - 16 questions et 67 produits : toute différence d'un point est dans le bruit, et l'écart à mpnet n'est pas
   démontrable. Les 16 questions ont été écrites pour R5.10 et j'ai choisi mpnet parmi quatre variantes en les
   regardant : la référence est un peu flattée.
-- Le gain des poids appris (+1 en tête) est dans le bruit ; seule la stabilité des poids est un résultat.
+- Le gain des poids appris est de +1 en tête sur les anciennes questions et de +4 sur les neuves, mais le test des signes ne le distingue pas du bruit (p = 0,75 sur les neuves) ; la stabilité des poids est le résultat le plus solide.
+- Les 20 questions neuves et leurs réponses acceptées sont un jugement fait à la main sur le catalogue (pas de
+  vrais clients), écrit en connaissant les fiches : elles sont plus faciles que les anciennes et ne remplacent pas un
+  vrai jeu de test. Elles sont à relire par moi avant de s'y fier.
 - Mots vides et racine (retirer s/x) maison et grossiers ; une vraie racinisation (Snowball) ferait peut-être mieux.
   Je ne l'ai pas essayé.
 - Les « produits liés » ne sont pas évalués par des clients, seulement par la catégorie, qui est une mesure grossière.

@@ -1,0 +1,175 @@
+{
+ "note": "20 questions neuves, écrites le 21/12 une fois les réglages du projet fixés, et jamais utilisées pour en choisir un. Les réponses acceptées sont un jugement fait à la main sur le catalogue (pas celui de clients) : voir la section Limites du README. Aucun produit retiré n'est accepté.",
+ "questions": [
+  {
+   "id": 101,
+   "q": "un cadeau pour les 40 ans de mon père, il aime les belles choses qui durent",
+   "filtres": {},
+   "acceptes": [
+    "LL-0043",
+    "LL-0069"
+   ]
+  },
+  {
+   "id": 102,
+   "q": "des chaussures pour marcher dans la neige sans glisser",
+   "filtres": {},
+   "acceptes": [
+    "LL-0027",
+    "LL-0064"
+   ]
+  },
+  {
+   "id": 103,
+   "q": "je suis invitée à un mariage en été, je cherche une tenue",
+   "filtres": {},
+   "acceptes": [
+    "LL-0014",
+    "LL-0056"
+   ]
+  },
+  {
+   "id": 104,
+   "q": "quelque chose pour courir sur des chemins de montagne boueux",
+   "filtres": {},
+   "acceptes": [
+    "LL-0030"
+   ]
+  },
+  {
+   "id": 105,
+   "q": "je roule à vélo le soir, je veux être bien visible",
+   "filtres": {},
+   "acceptes": [
+    "LL-0047",
+    "LL-0070"
+   ]
+  },
+  {
+   "id": 106,
+   "q": "un vêtement solide pour bricoler et jardiner sans craindre de l'abîmer",
+   "filtres": {},
+   "acceptes": [
+    "LL-0059"
+   ]
+  },
+  {
+   "id": 107,
+   "q": "des chaussures confortables, je reste debout toute la journée au travail",
+   "filtres": {},
+   "acceptes": [
+    "LL-0028"
+   ]
+  },
+  {
+   "id": 108,
+   "q": "mes enfants veulent jouer dehors sous la pluie sans avoir les pieds mouillés",
+   "filtres": {},
+   "acceptes": [
+    "LL-0033"
+   ]
+  },
+  {
+   "id": 109,
+   "q": "me protéger du soleil quand il fait très chaud sur la plage",
+   "filtres": {},
+   "acceptes": [
+    "LL-0038",
+    "LL-0039"
+   ]
+  },
+  {
+   "id": 110,
+   "q": "quelque chose de très confortable pour ne rien faire à la maison le dimanche",
+   "filtres": {},
+   "acceptes": [
+    "LL-0024",
+    "LL-0008"
+   ]
+  },
+  {
+   "id": 111,
+   "q": "un haut fin et chic à porter sous une veste de costume pour un dîner",
+   "filtres": {},
+   "acceptes": [
+    "LL-0054"
+   ]
+  },
+  {
+   "id": 112,
+   "q": "de quoi me couvrir le cou quand il fait froid le matin",
+   "filtres": {},
+   "acceptes": [
+    "LL-0036"
+   ]
+  },
+  {
+   "id": 113,
+   "q": "je fais des longueurs à la piscine, que dois-je porter",
+   "filtres": {},
+   "acceptes": [
+    "LL-0046",
+    "LL-0072"
+   ]
+  },
+  {
+   "id": 114,
+   "q": "une chemise fraîche pour mes vacances au bord de la Méditerranée",
+   "filtres": {},
+   "acceptes": [
+    "LL-0018"
+   ]
+  },
+  {
+   "id": 115,
+   "q": "un sac pour emporter mon ordinateur portable au bureau",
+   "filtres": {},
+   "acceptes": [
+    "LL-0041"
+   ]
+  },
+  {
+   "id": 116,
+   "q": "un vêtement que je peux plier dans ma poche si le temps change",
+   "filtres": {},
+   "acceptes": [
+    "LL-0050",
+    "LL-0047"
+   ]
+  },
+  {
+   "id": 117,
+   "q": "je vais skier toute la journée, il faut que je reste au chaud et au sec",
+   "filtres": {},
+   "acceptes": [
+    "LL-0048",
+    "LL-0071"
+   ]
+  },
+  {
+   "id": 118,
+   "q": "un pantalon élégant pour une présentation importante devant des clients",
+   "filtres": {},
+   "acceptes": [
+    "LL-0025"
+   ]
+  },
+  {
+   "id": 119,
+   "q": "des sandales pour me promener dans une ville du sud en été",
+   "filtres": {},
+   "acceptes": [
+    "LL-0032",
+    "LL-0066"
+   ]
+  },
+  {
+   "id": 120,
+   "q": "un pantalon qui se transforme quand il fait chaud pendant ma randonnée",
+   "filtres": {},
+   "acceptes": [
+    "LL-0062"
+   ]
+  }
+ ]
+}

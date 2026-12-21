@@ -1,0 +1,6 @@
+TF-IDF complet           16 anciennes : 11 / 13   20 neuves : 13 / 16
+LSA k = 56               16 anciennes : 11 / 14   20 neuves : 12 / 16
+poids appris sur les 16 anciennes : {'nom': 1.08, 'categorie': 2.93, 'description': 14.86, 'usages': 0.89}
+poids égaux              20 neuves : 8 / 15
+poids appris             20 neuves : 12 / 14
+poids appris contre égaux : 6 mieux / 4 moins bien, test des signes p = 0.75

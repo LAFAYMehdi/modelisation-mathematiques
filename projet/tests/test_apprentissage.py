@@ -5,6 +5,8 @@ import unittest
 import duaux
 import numpy as np
 from apprentissage import CHAMPS, entrainer, gradient_perte, perte, rang_avec_poids, valeur_perte
+from catalogue import charger_produits, charger_questions
+from questions_neuves import questions_neuves
 
 LIGNES_1 = [[0.9, 0.1, 0.2, 0.0], [0.1, 0.8, 0.0, 0.3], [0.0, 0.0, 0.1, 0.9]]
 LIGNES_2 = [[0.2, 0.2, 0.7, 0.1], [0.6, 0.1, 0.1, 0.1], [0.1, 0.5, 0.3, 0.2]]
@@ -69,3 +71,17 @@ class TestApprentissage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestQuestionsNeuves(unittest.TestCase):
+    def test_references_acceptees_actives_et_connues(self):
+        actifs = {p["ref"] for p in charger_produits() if p["actif"]}
+        neuves = questions_neuves()
+        self.assertEqual(len(neuves), 20)
+        for q in neuves:
+            self.assertTrue(q["acceptes"])
+            self.assertTrue(set(q["acceptes"]) <= actifs, q["id"])
+
+    def test_aucune_question_neuve_dans_les_anciennes(self):
+        anciennes = {q["q"] for q in charger_questions()["questions"]}
+        self.assertFalse(anciennes & {q["q"] for q in questions_neuves()})
