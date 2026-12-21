@@ -23,7 +23,7 @@ en français, comme les énoncés.
 Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
 les dix scripts du projet et les tests passent (49 tests à la dernière vérification, voir plus bas). Les sorties du projet sont **identiques** à celles du dépôt (balayage,
 validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
-le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
+le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15 (à une autre relance, 8,5e-15 : au 15e chiffre, le MacBook ne donne pas le même résultat d'une exécution à l'autre). Au TP1,
 seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
 au lieu de 1,3993), comme l'énoncé le prévoit selon le décodeur JPEG. Le SVD complet y prend 43 ms contre 146 ms sur
 le Mac Pro.
@@ -37,4 +37,4 @@ La partie B du projet (`projet/wiimote/`) a aussi été relancée sur les deux m
 validation à 25 plis et les tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
 diffère, de façon chaotique, avec le même verdict. Sur le MacBook, le spectre prend 48 secondes.
 
-Après l'ajout de l'audit des 111 annonces (`wiimote/audit.py`), une dernière copie neuve (`git archive`, environnement neuf, Python 3.12 sur les deux machines) donne : Ruff sans remarque, **49 tests verts** sur le Mac Pro et sur le MacBook, et `audit.py` et `relecture.py` redonnent exactement `audit.sortie.txt` et `relecture.sortie.txt`. Les scripts longs n'ont pas été relancés pour ce dernier ajout (il ne les touche pas).
+Dernier contrôle (21/12, après la publication du dépôt) : clone anonyme du dépôt public sur GitHub, environnement neuf (Python 3.12 sur le Mac Pro et sur le MacBook), puis **tous les scripts relancés** : les trois TP, les dix scripts du projet, la partie B (dont la validation à 25 plis) et les carnets. Ruff sans remarque, 49 tests verts. Sur le Mac Pro, toutes les sorties, tous les CSV et toutes les figures sont identiques à ceux du dépôt, aux lignes de temps près. Sur le MacBook, seuls changent les écarts de bruit décrits plus haut et les figures, dont les fichiers PNG ne sont pas identiques octet pour octet (rendu graphique propre à chaque machine). Les 49 tests passent aussi avec Python 3.10 et 3.14 (MacBook).
