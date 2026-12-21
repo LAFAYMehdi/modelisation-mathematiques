@@ -20,8 +20,9 @@ construit pour un autre module (R5.10, « Nouvelles bases de données ») : voir
 
 `tp1_matrice_svd.ipynb`, `tp2_marche_aleatoire.ipynb` et `tp3_gradient_bifurcation.ipynb` sont **fabriqués à partir
 des scripts** par `convertir_en_carnets.py` : le script est coupé à chaque exercice (une cellule de titre, une cellule
-de code), puis exécuté de haut en bas pour enregistrer les sorties. Rien n'est réécrit à la main, donc le script et le
-carnet ne peuvent pas se contredire. Vérifié : les sorties des carnets sont identiques aux fichiers `*.sortie.txt`,
+de code), puis exécuté de haut en bas pour enregistrer les sorties. Le code n'est pas réécrit, donc le script et le
+carnet ne peuvent pas se contredire. Sous chaque exercice, une cellule « Ce que j'en retiens » donne ma lecture du
+résultat (`commentaires_carnets.json`, écrit à partir des sorties). Vérifié : les sorties des carnets sont identiques aux fichiers `*.sortie.txt`,
 sauf la ligne de temps du TP1 (1495 ms contre 150 ms selon le jour : seul le temps d'exécution change). Pour les
 régénérer : `pip install -r requirements-carnets.txt && python tp/convertir_en_carnets.py` (environ 6 secondes).
 Dans le carnet du TP2, la première cellule définit `__file__`, qui n'existe pas dans Jupyter, pour retrouver `projet/data/`.

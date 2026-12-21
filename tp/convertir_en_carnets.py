@@ -1,12 +1,15 @@
 """Fabrique les carnets (.ipynb) des TP à partir des scripts, puis les exécute pour y ranger les sorties.
 
-Chaque script est découpé à chaque ligne `print("=== Exercice ...")` : un titre (cellule Markdown) puis le
-code de l'exercice (cellule de code), exécuté dans l'ordre comme le script. Rien n'est réécrit : même code,
-mêmes sorties. Les fonctions définies juste avant un exercice passent dans la cellule de cet exercice.
+Chaque script est découpé à chaque ligne `print("=== Exercice ...")` : un titre (cellule Markdown) puis
+le code de l'exercice (cellule de code), exécuté dans l'ordre comme le script. Rien n'est réécrit : même
+code, mêmes sorties. Les fonctions définies juste avant un exercice passent dans la cellule de cet exercice.
+Sous chaque exercice, une cellule « Ce que j'en retiens » reprend `commentaires_carnets.json` (écrit à
+partir des sorties).
 
 Usage, depuis la racine du dépôt (nécessite requirements-carnets.txt) :
     python tp/convertir_en_carnets.py
 """
+import json
 import re
 from pathlib import Path
 
@@ -17,6 +20,7 @@ DOSSIER = Path(__file__).resolve().parent
 SCRIPTS = ["tp1_matrice_svd", "tp2_marche_aleatoire", "tp3_gradient_bifurcation"]
 MARQUEUR = re.compile(r'^print\("(?:\\n)?=== (.+)"\)\s*$')
 DELAI_SECONDES = 900
+COMMENTAIRES = json.loads((DOSSIER / "commentaires_carnets.json").read_text(encoding="utf8"))
 
 
 def fin_du_bloc(lignes, debut):
@@ -83,6 +87,10 @@ def construire(nom):
         code = "\n".join(bloc["code"]).strip("\n")
         if code:
             carnet.cells.append(nbformat.v4.new_code_cell(code))
+        for cle, texte in COMMENTAIRES.items():
+            script, debut = cle.split("|")
+            if script == nom and bloc["titre"] and bloc["titre"].startswith(debut):
+                carnet.cells.append(nbformat.v4.new_markdown_cell(f"**Ce que j'en retiens.** {texte}"))
     return carnet
 
 

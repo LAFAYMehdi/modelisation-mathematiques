@@ -7,6 +7,12 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | `tp/` | mes solutions aux trois TP, en **script et en carnet Jupyter** par séance (avec la sortie obtenue), et trois essais en plus de l'énoncé | [`tp/README.md`](tp/README.md) |
 | `projet/` | mon projet en deux parties : (A) retrouver les produits de mon site Lin & Laine par SVD, sans réseau de neurones, et le comparer à R5.10 ; (B) **prédire, depuis le texte de 2 569 annonces que j'ai collectées, ce que montrent leurs photos** | [`projet/README.md`](projet/README.md), [`projet/wiimote/README.md`](projet/wiimote/README.md) |
 
+**En 2 minutes :** `tp/` contient les trois TP (script et carnet par séance). `projet/` contient le projet, en deux
+parties qui utilisent les mêmes outils du module (SVD, TF-IDF, descente de gradient, nombres duaux) : (A) retrouver
+des produits sans réseau de neurones, (B) prédire, depuis le texte d'annonces réelles, ce que montrent leurs photos.
+Lire d'abord le tableau « En bref » ci-dessous, puis les limites dans
+`projet/README.md` et `projet/wiimote/README.md`. Ce qui est repris du cours est dans [`SOURCES.md`](SOURCES.md).
+
 ## En bref
 
 | Ce qui est mesuré | Résultat |
@@ -55,6 +61,7 @@ l'objet du rendu.
 .
   README.md              ce fichier
   SOURCES.md             ce qui vient du cours, de R5.10 et des bibliothèques
+  VERIFICATIONS.md       lint, tests, machines de test
   requirements.txt       numpy, scipy, matplotlib, networkx, pillow, scikit-learn
   ruff.toml              lint sévère
   requirements-carnets.txt  nbformat, nbclient, ipykernel (seulement pour régénérer les carnets)
@@ -101,37 +108,7 @@ Ce qui vient du cours de Guyeux (énoncés, code fourni, corrigés repris, avec 
 J'ai utilisé un assistant pour écrire le code et les premières versions des README. Ce qu'il a fait et ce qui a été
 vérifié est détaillé dans [`projet/README.md`](projet/README.md#usage-dun-assistant).
 
-## Qualité du code
+## Vérifications
 
-```bash
-pip install ruff
-ruff check
-```
-
-Ruff avec les familles E, W, F, I, B, UP, SIM, C4, C90, N, S, RET, ARG, ERA, PTH, PL, RUF, BLE et NPY (voir
-`ruff.toml`) : 0 remarque, et aucun `noqa` dans le code. Les noms de fichiers, de fonctions et de variables sont
-en français, comme les énoncés.
-
-## Machine de test
-
-| | |
-|---|---|
-| Mac Pro (poste principal) | Intel Xeon E5-2690 v2, 3,0 GHz, 10 cœurs (20 threads), 62 Go de mémoire, Ubuntu 24.04, Python 3.12.3, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, networkx 3.7 |
-| MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
-
-Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
-les dix scripts du projet et les 47 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
-validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
-le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
-seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
-au lieu de 1,3993), comme l'énoncé le prévoit selon le décodeur JPEG. Le SVD complet y prend 43 ms contre 146 ms sur
-le Mac Pro.
-
-Le seul écart de chiffres visible est dans `analyse_apprentissage.py` : au pas 3,0 (au-dessus du seuil 2/L, la descente
-oscille de façon chaotique) la perte finale vaut 2,137 sur le Mac Pro et 2,231 sur le MacBook, parce que les arrondis
-diffèrent à chaque itération. Le verdict (« oscille au-dessus du minimum ») et toutes les autres lignes sont identiques.
-Le calcul prend environ 3 minutes 20 sur le Mac Pro et 25 secondes sur le MacBook.
-
-La partie B du projet (`projet/wiimote/`) a aussi été relancée sur les deux machines : les mots qui pèsent, le spectre, la
-validation à 25 plis et les 47 tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
-diffère, de façon chaotique, avec le même verdict. Sur le MacBook, le spectre prend 48 secondes.
+Ruff sévère (0 remarque, aucun `noqa`), 47 tests `unittest`, et le dépôt entier relancé depuis une archive neuve sur
+deux machines (Linux x86 et macOS ARM) avec des sorties identiques : voir [`VERIFICATIONS.md`](VERIFICATIONS.md).
