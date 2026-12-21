@@ -153,7 +153,9 @@ machine.
 
 - **Étiquettes de machine, relues sur 100 annonces seulement.** Le verdict vient d'une lecture des photos par un modèle.
   Ma relecture (100 annonces, sans voir son verdict) donne 2 désaccords sur 98 : c'est un bon signe, mais l'intervalle à
-  95 % reste large (le taux d'erreur peut aller jusqu'à 7 % sur l'ensemble). Je ne suis pas une référence parfaite : je
+  95 % reste large (le taux d'erreur peut aller jusqu'à 7 % sur l'ensemble), et surtout, **les « non » sont moins bien
+  vérifiés que les « Plus »** : 1 manquée sur 49 laisse la possibilité que quelques dizaines de vraies Plus soient
+  classées « non » dans les 2 405. Je ne suis pas une référence parfaite : je
   lis les mêmes photos, et 2 annonces m'ont paru indécidables. Aucune des 3 annonces dont le texte contient « 2in1 »
   n'est étiquetée vraie Plus, et 16 des 166 qui disent « compatible » le sont : ce sont les cas à surveiller.
 - **Annonces déjà filtrées** par ma veille : sur l'ensemble de Leboncoin, le problème est plus facile (beaucoup d'annonces sans

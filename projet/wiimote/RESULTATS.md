@@ -94,10 +94,28 @@ les 0,930 de la validation à 25 plis parce que ce modèle n'a que 8 variables e
 
 ## Ma relecture de 100 annonces
 
-`relecture.py`, données `resultats_wiimote/relecture.csv`. J'ai relu à la main, **sans voir le verdict de la machine**, 100 annonces tirées au
-hasard (graine fixe) : 50 que la machine juge Plus (« oui » ou « probable ») et 50 qu'elle juge « non ». Question
-posée : est-ce une Wii Remote Plus officielle, avec le module intégré (mention « Wii MotionPlus INSIDE »), et pas le
-bloc externe ? Réponses possibles : oui, non, incertain.
+`relecture.py`, données `resultats_wiimote/relecture.csv`.
+
+### Procédé
+
+1. **Tirage.** 100 annonces parmi celles que la machine a lues : 50 qu'elle juge Plus (« oui » ou « probable ») et
+   50 qu'elle juge « non », au hasard avec une graine fixe (20261221). Les 50 premières avaient été tirées d'abord
+   (20 Plus, 30 non) ; j'ai complété avec 30 Plus et 20 non, puis mélangé l'ordre. Aucune annonce « incertain » de la
+   machine n'est dans l'échantillon.
+2. **Ce que je vois.** Une page web faite pour l'occasion (hors dépôt) montre une annonce à la fois : les photos, le
+   titre, le prix, le site et le début de la description. Ce sont **les mêmes photos que la machine a lues** (2,5 en
+   moyenne ; le nombre est identique pour les 100 annonces). La page **ne contient pas le verdict de la machine**.
+3. **Question posée.** Est-ce une Wii Remote Plus officielle, avec le module Motion Plus dans la manette (mention
+   « Wii MotionPlus INSIDE »), et pas le bloc externe ? Je réponds en glissant la carte : à droite « oui », à gauche
+   « non », vers le haut « incertain » (je ne peux pas le voir sur les photos). Je peux agrandir une photo pour lire le
+   texte sur la manette et revenir en arrière.
+4. **Une seule personne, une seule passe.** Je suis le seul relecteur : on ne mesure donc pas l'accord entre deux
+   personnes. Une première passe a été effacée avant toute comparaison, parce que j'ai précisé le critère
+   (module intégré, pas le bloc externe) ; seule la seconde est utilisée.
+5. **Comparaison.** Un désaccord est « oui » contre « non » ou l'inverse (la machine « probable » compte comme Plus).
+   Mes « incertain » sont mis de côté. Les intervalles sont ceux de Wilson à 95 %.
+6. **Qui a lu quoi.** Dans l'échantillon, la machine a lu 60 annonces avec le modèle le plus gros et 40 avec le plus
+   petit seulement.
 
 | Machine → moi | oui | non | incertain |
 |---|---:|---:|---:|
@@ -124,6 +142,10 @@ bloc externe ? Réponses possibles : oui, non, incertain.
   rouge avec son nunchuk, puis l'a écartée parce que la description dit que la manette n'est pas à vendre. Ma relecture
   jugeait la photo : c'est sans doute une différence de question (« est-ce une Plus ? » contre « est-ce une Plus à vendre ? »)
   plus qu'une erreur de lecture.
+- **Les « non » sont moins bien vérifiés que les « Plus ».** Un seul « non » sur 49 était une Plus (taux de
+  1/49, intervalle [0,4 % ; 10,7 %]) : appliqué aux 2 405 « non » de l'étude, cela laisse entre 9 et 257 vraies Plus
+  possiblement manquées, contre 164 trouvées. Le seul cas observé est un cas de définition (manette pas à vendre), mais
+  100 annonces ne permettent pas de mesurer finement ce taux.
 - **Limites de cette relecture** : l'échantillon est à moitié « Plus » alors que les Plus font 6,4 % des annonces, donc le
   taux « 98 % d'accord » ne se lit pas comme une exactitude sur toutes les annonces ; je lis les mêmes photos que la
   machine (pas de manette en main) ; les 2 « incertain » montrent que certaines annonces ne se tranchent pas sur photo.
