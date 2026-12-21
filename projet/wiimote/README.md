@@ -32,7 +32,7 @@ vraie structure, que le hasard ne reproduit pas.
 | Descente de gradient à pas 1/L contre L-BFGS | même minimum, écart de perte 1,9e-07 (2 646 itérations contre 17) |
 | Seuil du pas | 2/L est sûr mais **4,3 fois trop prudent** : la descente converge jusqu'à 5/L, pas à 10/L ; prévu : 8,6/L |
 | Régression entraînée avec des duaux seulement (8 variables) | gradient dual égal au gradient à la main à 1,4e-16 ; atteint le minimum de L-BFGS (perte 0,162894) à 3/L et 5/L, AUC test 0,854 |
-| Étiquettes recoupées avec d'autres lectures | 9 « oui » sur 9 confirmés par un second moteur (Antigravity) ; 3 annonces vérifiées à la main sur 3 concordent ; 1 alerte sur 6 contestée |
+| Étiquettes recoupées avec d'autres lectures | 9 « oui » sur 9 confirmés par un second moteur (Antigravity) ; 4 annonces vérifiées à la main sur 4 concordent ; 1 alerte sur 6 contestée |
 
 (± : écart-type sur 25 plis, 5 répétitions de 5 plis ; ces plis ne sont pas indépendants, ce n'est donc pas un
 intervalle de confiance.)
@@ -174,9 +174,10 @@ les 0,930 de la validation à 25 plis parce que ce modèle n'a que 8 variables e
 Je n'ai pas relu les photos, mais ma veille garde d'autres lectures des mêmes annonces, faites par un **autre moteur**
 (Antigravity) ou **vérifiées à la main** plus tôt. Contrôle croisé, fait avec les fichiers de la veille (non versionnés) :
 
-- **10 annonces que j'avais vérifiées à la main** pour tester la lecture des photos : 4 ont été lues dans la campagne ; sur les 3
-  dont la réponse attendue est ferme (1 « oui », 2 « non »), la lecture est d'accord à 3 sur 3 ; la quatrième, jugée « ? », est
-  lue « non ». Quatre annonces ne sont pas dans la campagne de lecture (écartées avant : main propre seulement, ou autre).
+- **10 annonces que j'avais vérifiées à la main** pour tester la lecture des photos : 5 ont été lues dans la campagne ; sur les 4
+  dont la réponse attendue est ferme (2 « oui », dont une seule Plus officielle à 30 €, et 2 « non »), la lecture est d'accord à
+  4 sur 4 ; la cinquième, jugée « ? », est lue « non ». Les cinq autres ne sont pas dans la campagne de lecture (écartées avant
+  par la veille, par exemple « main propre seulement »).
 - **23 annonces relues par Antigravity** : sur les 9 qui ont aussi un verdict dans la campagne, **9 sont « oui » des deux côtés** ;
   2 sont « non » pour Antigravity et « incertain » pour l'autre (pas de contradiction oui/non). Parmi les 6 annonces qui avaient
   déclenché une alerte et qu'Antigravity a relues, 5 sont confirmées « oui » et **1 est contestée (« non »)** : c'est le genre
