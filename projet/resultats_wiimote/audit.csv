@@ -13,7 +13,7 @@ n;verdict_machine;ma_relecture;raison_incertain;nb_photos_annonce;nb_photos_lues
 12;non;non;;10;6;7;3.9;0;0;734;
 13;non;non;;1;1;1;1.4;0;0;133;
 14;non;non;;2;2;2;2.5;0;0;40;
-15;non;oui;;3;3;3;12.7;0;0;549;
+15;non;oui;;3;3;3;12.7;0;0;549;arc blanc visible sous le logo Wii de la manette blanche (relu après coup, avec agrandissement)
 16;non;non;;5;5;5;5.6;0;0;339;
 17;probable;oui;;4;4;4;2.6;0;0;48;
 18;non;non;;1;1;1;6.1;0;0;306;
@@ -37,7 +37,7 @@ n;verdict_machine;ma_relecture;raison_incertain;nb_photos_annonce;nb_photos_lues
 36;non;incertain;mention-illisible;4;4;4;42.3;0;0;496;1 wiimote n'est pas officielle l'autre l'est mais mais comme la housse n'est pas transparente on ne peut voir si la mention en arc est la, meme si on imagine que non car cette manette utilise un module motion plus externe plugé
 37;non;non;;9;6;8;5.6;0;0;444;
 38;non;non;;11;6;8;6.6;0;0;652;
-39;non;oui;;10;6;3;3.3;0;0;518;
+39;non;oui;;10;6;3;3.3;0;0;518;arc visible sous le logo Wii d'une des manettes (relu après coup)
 40;non;non;;6;6;6;4.2;0;0;188;
 41;non;non;;2;2;2;2.9;0;0;63;
 42;non;non;;1;1;1;1.1;0;0;17;
@@ -96,7 +96,7 @@ n;verdict_machine;ma_relecture;raison_incertain;nb_photos_annonce;nb_photos_lues
 95;non;non;;3;3;3;4.3;0;0;397;
 96;non;non;;1;1;1;1.1;0;0;184;
 97;probable;oui;;2;2;1;1.0;0;0;84;
-98;non;oui;;1;1;1;0.7;0;0;101;
+98;non;oui;;1;1;1;0.7;0;0;101;arc visible sous le logo Wii (relu après coup)
 99;non;non;;1;1;1;1.3;0;0;39;
 100;non;non;;2;2;2;5.4;0;0;187;
 101;non;non;;3;3;1;2.2;0;0;235;

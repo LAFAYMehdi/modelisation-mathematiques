@@ -191,12 +191,15 @@ machine, elle, avait écarté la manette parce que la description la disait non 
   relecture au hasard (1 sur 49), cela fait **au moins 5 vraies Plus classées « non » parmi les 146 « non » que j'ai
   tranchés**. Ces 146 sont les plus suspects plus un tirage au hasard : 4,1 % est donc un ordre de grandeur pour
   les cas difficiles, pas un taux sur les 2 405 « non ».
-- **Les 4 « non » que je juge Plus.** Ce sont des cas où la machine écrit ne pas voir la mention : n° 15 (deux manettes,
-  rose et blanche, « sans mention sous le logo »), n° 39 (deux manettes blanches, idem), n° 98 (Wii Mini, manette rouge,
-  une seule photo) et n° 84 (titre « Wii remote Plus », photo d'une boîte « Wii Remote Plus » et d'une housse, aucune
-  manette visible). **Mon « oui » n'est pas vérifié manette en main** : pour 15, 39 et 98 la mention n'est pas lisible
-  sur les photos telles qu'elles s'affichent, et je les ai tranchées en 0,7 à 13 s sans agrandir. Ces 4 annonces sont à
-  lire comme « désaccord avec la machine », pas comme « la machine a tort ».
+- **Les 4 « non » que je juge Plus.** Pour trois d'entre elles, la machine écrit ne pas voir la mention : n° 15 (deux
+  manettes, rose et blanche, « sans mention sous le logo »), n° 39 (deux manettes blanches, idem) et n° 98 (Wii Mini,
+  une manette rouge, une seule photo). **Ma raison est la même pour les trois** : en regardant de plus près après
+  coup, je vois un **arc blanc sous le logo « Wii »** d'une des manettes (pour le n° 15, la manette blanche), qui est
+  la forme de la mention « Wii MotionPlus INSIDE ». C'est une lecture de forme, pas du texte lu mot à mot : la mention
+  n'est pas lisible sur les photos telles qu'elles s'affichent, je n'ai agrandi aucune photo pendant la passe
+  (0,7 à 13 s par annonce) et je n'ai rien vérifié manette en main. Le n° 84 est d'un autre type : le titre dit
+  « Wii remote Plus » et la photo montre la boîte « Wii Remote Plus » et une housse, sans manette visible. Ces
+  4 annonces sont à lire comme « désaccord avec la machine », pas comme « la machine a tort ».
 - **Les 2 « probable » que je classe « non »** : l'un et l'autre n'avaient qu'une photo, où la mention est illisible. Cela
   confirme que « probable » doit se lire comme « à vérifier ».
 - **Les 3 « incertain »** (chacun avec ma note). N° 36, « mention illisible » : trois manettes, dont une non
