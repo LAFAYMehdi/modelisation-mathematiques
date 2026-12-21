@@ -37,6 +37,14 @@ vraie structure, que le hasard ne reproduit pas.
 (± : écart-type sur 25 plis, 5 répétitions de 5 plis ; ces plis ne sont pas indépendants, ce n'est donc pas un
 intervalle de confiance.)
 
+## Pourquoi cette partie relève de ce module (et pas de l'IA prédictive)
+
+Le sujet prévient qu'un projet qui prédit quelque chose avec un modèle tout fait relève de l'IA prédictive, et qu'il devient
+recevable ici s'il s'appuie sur l'objet mathématique. Ici, aucun modèle prêt à l'emploi ne prédit : le TF-IDF, la SVD, la perte
+logistique, son gradient (écrit à la main, puis par nombres duaux), la descente à pas fixe et sa constante de Lipschitz `L`
+sont écrits et mesurés. Les résultats qui comptent sont ceux du module : le spectre contre le hasard, le conditionnement, le
+seuil du pas lu sur la courbure, l'écart à la bibliothèque (L-BFGS). La précision de la prédiction vient en second.
+
 ## L'étiquette, et ce qu'elle vaut
 
 Chaque annonce a un verdict : « oui », « probable », « incertain » ou « non », rendu par la **lecture de ses
