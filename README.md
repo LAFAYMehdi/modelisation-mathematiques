@@ -63,7 +63,8 @@ l'objet du rendu.
   projet/                catalogue.py, lsa.py, evaluer.py, validation_croisee.py, analyse.py, produits_lies.py,
                          moindres_carres.py, analyse_regression.py, comparaison_bibliotheque.py,
                          duaux.py, apprentissage.py, analyse_apprentissage.py, incertitude.py, questions_neuves.py, bruit.py,
-                         tests/, resultats/, figures/, data/ (catalogue et questions de R5.10), README.md
+                         tests/, resultats/, figures/, data/ (catalogue et questions de R5.10), README.md, RESULTATS.md
+                         wiimote/ (partie B : README.md, RESULTATS.md, code)
 ```
 
 ## Lancer
