@@ -195,9 +195,9 @@ machine, elle, avait écarté la manette parce que la description la disait non 
   manettes, rose et blanche, « sans mention sous le logo »), n° 39 (deux manettes blanches, idem) et n° 98 (Wii Mini,
   une manette rouge, une seule photo). **Ma raison est la même pour les trois** : en regardant de plus près après
   coup, je vois un **arc blanc sous le logo « Wii »** d'une des manettes (pour le n° 15, la manette blanche), qui est
-  la forme de la mention « Wii MotionPlus INSIDE ». C'est une lecture de forme, pas du texte lu mot à mot : la mention
-  n'est pas lisible sur les photos telles qu'elles s'affichent, je n'ai agrandi aucune photo pendant la passe
-  (0,7 à 13 s par annonce) et je n'ai rien vérifié manette en main. Le n° 84 est d'un autre type : le titre dit
+  la forme de la mention « Wii MotionPlus INSIDE ». Je lis cette mention, ou je la devine avec une forte probabilité
+  quand le texte est trop petit : ce n'est pas toujours du texte lu mot à mot. Je n'ai agrandi aucune photo pendant la
+  passe (0,7 à 13 s par annonce) et je n'ai rien vérifié manette en main. Le n° 84 est d'un autre type : le titre dit
   « Wii remote Plus » et la photo montre la boîte « Wii Remote Plus » et une housse, sans manette visible. Ces
   4 annonces sont à lire comme « désaccord avec la machine », pas comme « la machine a tort ».
 - **Les 2 « probable » que je classe « non »** : l'un et l'autre n'avaient qu'une photo, où la mention est illisible. Cela
