@@ -25,7 +25,14 @@ Chaque énoncé donne du code à lancer ou à compléter, et des blocs « Corrig
 
 Mes solutions aux TP sont **mes réponses aux exercices**, faites avant de consulter les corrigés : je n'ai pas repris de
 corrigé dans `tp/`. Ce qui vient du cours, ce sont les **données et le code de départ que l'énoncé fournit** et que j'ai
-gardés avec les mêmes noms :
+gardés avec les mêmes noms. Pour écrire les exercices, je me suis aidé de la documentation des fonctions utilisées :
+[`np.linalg.svd`](https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html),
+[`matrix_rank`](https://numpy.org/doc/stable/reference/generated/numpy.linalg.matrix_rank.html),
+[`norm`](https://numpy.org/doc/stable/reference/generated/numpy.linalg.norm.html),
+[`np.finfo`](https://numpy.org/doc/stable/reference/generated/numpy.finfo.html),
+[`default_rng`](https://numpy.org/doc/stable/reference/random/generator.html),
+[`scipy.optimize.minimize`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html) et
+[`nx.pagerank`](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_analysis.pagerank_alg.pagerank.html).
 
 | TP | Fourni par l'énoncé |
 |---|---|
