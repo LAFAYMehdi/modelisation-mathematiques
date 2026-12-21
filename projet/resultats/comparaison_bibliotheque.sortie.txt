@@ -1,0 +1,14 @@
+=== TF-IDF : mon calcul contre TfidfVectorizer
+même vocabulaire : True (603 mots)
+écart maximal sur la matrice 67 x 603 : 1.1e-16
+
+=== SVD : numpy.linalg.svd (complète) contre TruncatedSVD (arpack, k = 40)
+écart maximal sur les 40 premières valeurs singulières : 2.0e-15
+temps : complète 41.3 ms, tronquée 89.0 ms
+
+=== Scores de recherche : cosinus dans l'espace de rang k, mon calcul contre scikit-learn
+écart maximal sur les scores, 16 questions x 67 produits : 6.7e-15
+
+=== Qualité aux 16 questions, k = 40
+mon calcul    : 12 en tête, 15 dans le top 5
+scikit-learn  : 12 en tête, 15 dans le top 5

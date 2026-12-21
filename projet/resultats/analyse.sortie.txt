@@ -6,6 +6,7 @@ plus grande valeur singulière 1.639, plus petite 0.684 (rapport 2.4)
   90% de l'énergie : k = 56
   99% de l'énergie : k = 66
 Eckart-Young : écart maximal entre erreur mesurée et théorique sur tous les k = 3.3e-16
+seuil de stockage k* = 60.2 ; à k = 56 (90 % de l'énergie) on stocke 93% de la matrice : la troncature ne comprime presque rien
 qualité sans SVD : {'en_tete': 11, 'top_5': 13} | avec k = rang plein : {'en_tete': 11, 'top_5': 13}
 
 === Rang de la bonne réponse, question par question (- : hors du top 5), k = 56

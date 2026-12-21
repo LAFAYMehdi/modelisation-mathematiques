@@ -6,6 +6,7 @@ import numpy as np
 from catalogue import DATA, charger_produits, charger_questions, nettoyer_categorie, nettoyer_description
 from evaluer import candidats, preparer, rang_bonne_reponse
 from lsa import ModeleLSA, mots, racine
+from moindres_carres import courbures, descente, gradient, gradient_numerique, solution_directe
 from produits_lies import matrice_transition, pagerank
 
 TEXTES = [
@@ -103,6 +104,35 @@ class TestPageRank(unittest.TestCase):
         depart = np.array([1.0, 0, 0, 0])
         rangs, _ = pagerank(transition, 0.5, depart)
         self.assertEqual(int(np.argmax(rangs)), 0)
+
+
+class TestRegression(unittest.TestCase):
+    def setUp(self):
+        self.modele = ModeleLSA(TEXTES)
+        self.a = self.modele.A
+        self.q = self.modele.vecteur_requete("manteau chaud pour la pluie")
+
+    def test_gradient_analytique_egal_aux_differences_centrees(self):
+        x = np.random.default_rng(0).normal(size=self.a.shape[0])
+        ecart = np.abs(gradient(self.a, self.q, x, 0.1) - gradient_numerique(self.a, self.q, x, 0.1)).max()
+        self.assertLess(ecart, 1e-7)
+
+    def test_le_gradient_est_nul_a_la_solution_directe(self):
+        x = solution_directe(self.a, self.q, 0.5)
+        self.assertLess(np.abs(gradient(self.a, self.q, x, 0.5)).max(), 1e-12)
+
+    def test_descente_converge_vers_la_solution_directe(self):
+        _, grand_l = courbures(self.a, 0.5)
+        x, _, ok = descente(self.a, self.q, 0.5, 1 / grand_l)
+        self.assertTrue(ok)
+        self.assertTrue(np.allclose(x, solution_directe(self.a, self.q, 0.5), atol=1e-8))
+
+    def test_seuil_du_pas_deux_sur_l(self):
+        _, grand_l = courbures(self.a, 0.5)
+        _, _, en_dessous = descente(self.a, self.q, 0.5, 1.9 / grand_l, iterations_max=5000)
+        _, _, au_dessus = descente(self.a, self.q, 0.5, 2.05 / grand_l, iterations_max=5000)
+        self.assertTrue(en_dessous)
+        self.assertFalse(au_dessus)
 
 
 class TestFiltres(unittest.TestCase):

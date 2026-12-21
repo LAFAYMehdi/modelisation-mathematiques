@@ -1,0 +1,24 @@
+=== Qualité de la régression selon lambda (texte simple, sans SVD)
+lambda   kappa    en tête / top 5
+  0.001    5.74   10 / 12
+   0.01    5.65   10 / 12
+    0.1    4.91   10 / 12
+      1    2.51   11 / 13
+     10    1.21   11 / 13
+    100    1.02   11 / 13
+
+=== Gradient analytique contre différences centrées
+écart maximal sur les 67 coordonnées : 3.6e-09
+
+=== Descente de gradient à pas 1/L : itérations mesurées contre prédites
+lambda   kappa   mesurées   prédites
+    10    1.21        13         13   (convergé : True, écart à la solution directe 3.4e-12)
+     1    2.51        41         45   (convergé : True, écart à la solution directe 2.1e-11)
+   0.1    4.91        86        101   (convergé : True, écart à la solution directe 6.7e-11)
+ 0.001    5.74       102        120   (convergé : True, écart à la solution directe 8.2e-11)
+
+=== Seuil du pas : autour de 2/L (lambda = 1)
+pas = 0.50/L : converge en 92 itérations
+pas = 1.00/L : converge en 41 itérations
+pas = 1.90/L : converge en 207 itérations
+pas = 2.05/L : ne converge pas

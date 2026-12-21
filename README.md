@@ -16,7 +16,9 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Projet : meilleure des 544 configurations, sur les 16 questions | 13 en tête, 14 dans le top 5, **trop flatteur** |
 | Projet : même choix, mesuré sur des questions jamais vues (validation croisée, 12 870 coupes) | 11,6 sur 16, contre 12,0 sans aucun réglage et 14,0 pour mpnet |
 | Projet : spectre de la matrice du catalogue | presque plat (rapport 2,4) : il faut k = 56 pour 90 % de l'énergie |
-| Tests | 19 tests `unittest`, tous verts |
+| Projet : mon TF-IDF et ma SVD contre scikit-learn | écart de 1e-16 à 7e-15, qualité identique |
+| Projet : régression résolue par descente de gradient | seuil de pas 2/L retrouvé, mais ne bat pas le cosinus |
+| Tests | 23 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 
 Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : non,
@@ -28,11 +30,12 @@ et la valeur de k ne se règle pas sur 16 questions sans se tromper. Détail, li
 ```
 .
   README.md              ce fichier
-  requirements.txt       numpy, scipy, matplotlib, networkx, pillow
+  requirements.txt       numpy, scipy, matplotlib, networkx, pillow, scikit-learn
   ruff.toml              lint sévère
   tp/                    tp1_matrice_svd.py, tp2_marche_aleatoire.py, tp3_gradient_bifurcation.py, *.sortie.txt, README.md
   projet/                catalogue.py, lsa.py, evaluer.py, validation_croisee.py, analyse.py, produits_lies.py,
-                         tests/, resultats/, figures/, data/ (vide, voir ci-dessous), README.md
+                         moindres_carres.py, analyse_regression.py, comparaison_bibliotheque.py,
+                         tests/, resultats/, figures/, data/ (catalogue et questions de R5.10), README.md
 ```
 
 ## Lancer
@@ -47,16 +50,20 @@ python tp/tp1_matrice_svd.py
 python tp/tp2_marche_aleatoire.py
 python tp/tp3_gradient_bifurcation.py
 
-# le projet lit deux fichiers de mon projet R5.10 : à copier dans projet/data/ (non versionnés)
-cp /chemin/de/l/archive/data/*.json projet/data/
-cd projet
+cd projet   # les données (projet/data/) sont dans le dépôt
 python evaluer.py && python validation_croisee.py && python analyse.py && python produits_lies.py
+python analyse_regression.py && python comparaison_bibliotheque.py
 python -m unittest discover tests -t . -v
 ```
 
 Aucune clé d'API, aucun téléchargement, aucun réseau : l'image du TP1 est fournie par matplotlib, et les deux
-fichiers du projet viennent de mon projet R5.10. Les calculs sont déterministes (graine fixée) ; seuls les
+fichiers du projet (copiés de mon projet R5.10) sont dans `projet/data/`. Les calculs sont déterministes (graine fixée) ; seuls les
 temps affichés au TP1 varient d'une machine à l'autre.
+
+## Usage d'un assistant
+
+J'ai utilisé un assistant pour écrire le code et les premières versions des README. Ce qu'il a fait et ce qui a été
+vérifié est détaillé dans [`projet/README.md`](projet/README.md#usage-dun-assistant).
 
 ## Qualité du code
 

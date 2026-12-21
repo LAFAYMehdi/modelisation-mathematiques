@@ -1,0 +1,158 @@
+{
+  "note": "acceptes : une seule de ces references en tete suffit. Aucun produit retire (actif false) ne doit sortir.",
+  "retires": [
+    "LL-0009",
+    "LL-0012",
+    "LL-0017",
+    "LL-0026",
+    "LL-0037"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "q": "je pars marcher sur les crêtes en hiver, il me faut un manteau qui coupe le vent",
+      "filtres": {},
+      "acceptes": [
+        "LL-0049"
+      ]
+    },
+    {
+      "id": 2,
+      "q": "une couche légère à mettre sous ma veste les matins de printemps",
+      "filtres": {},
+      "acceptes": [
+        "LL-0050",
+        "LL-0052"
+      ]
+    },
+    {
+      "id": 3,
+      "q": "des chaussures élégantes pour aller avec mon costume",
+      "filtres": {},
+      "acceptes": [
+        "LL-0065"
+      ]
+    },
+    {
+      "id": 4,
+      "q": "il pleut des cordes et je vais au marché à pied",
+      "filtres": {},
+      "acceptes": [
+        "LL-0051",
+        "LL-0068",
+        "LL-0033",
+        "LL-0004"
+      ]
+    },
+    {
+      "id": 5,
+      "q": "un cadeau pour mon père",
+      "filtres": {
+        "prix_max": 60
+      },
+      "acceptes": [
+        "LL-0069"
+      ]
+    },
+    {
+      "id": 6,
+      "q": "passer de la plage au restaurant sans me changer",
+      "filtres": {},
+      "acceptes": [
+        "LL-0057"
+      ]
+    },
+    {
+      "id": 7,
+      "q": "faire du ski de fond aux Rousses",
+      "filtres": {},
+      "acceptes": [
+        "LL-0071"
+      ]
+    },
+    {
+      "id": 8,
+      "q": "un pantalon qui se transforme en short pendant la marche",
+      "filtres": {},
+      "acceptes": [
+        "LL-0062"
+      ]
+    },
+    {
+      "id": 9,
+      "q": "les enfants vont jouer dans la neige, il faut leur protéger les mains",
+      "filtres": {},
+      "acceptes": [
+        "LL-0067"
+      ]
+    },
+    {
+      "id": 10,
+      "q": "pédaler en plein été sans finir trempé de sueur",
+      "filtres": {},
+      "acceptes": [
+        "LL-0070"
+      ]
+    },
+    {
+      "id": 11,
+      "q": "un pull classique pour se promener au bord de la mer le soir",
+      "filtres": {},
+      "acceptes": [
+        "LL-0053"
+      ]
+    },
+    {
+      "id": 12,
+      "q": "des chaussures pour marcher dans la neige en station",
+      "filtres": {
+        "en_stock": true
+      },
+      "acceptes": [
+        "LL-0027"
+      ]
+    },
+    {
+      "id": 13,
+      "q": "une robe chaude à porter avec des collants en hiver",
+      "filtres": {},
+      "acceptes": [
+        "LL-0055",
+        "LL-0015"
+      ]
+    },
+    {
+      "id": 14,
+      "q": "une chemise solide pour bricoler",
+      "filtres": {},
+      "acceptes": [
+        "LL-0059",
+        "LL-0019"
+      ]
+    },
+    {
+      "id": 15,
+      "q": "une tenue pour la canicule en ville",
+      "filtres": {
+        "prix_max": 50,
+        "categorie": "Pantalons"
+      },
+      "acceptes": [
+        "LL-0063"
+      ]
+    },
+    {
+      "id": 16,
+      "q": "je vais à la plage en août",
+      "filtres": {},
+      "acceptes": [
+        "LL-0057",
+        "LL-0072",
+        "LL-0046",
+        "LL-0066",
+        "LL-0032",
+        "LL-0038"
+      ]
+    }
+  ]
+}

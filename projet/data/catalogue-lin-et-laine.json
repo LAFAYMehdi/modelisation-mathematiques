@@ -1,0 +1,3045 @@
+{
+  "export": {
+    "source": "ancien site lin-et-laine.fr",
+    "date": "2026-10-30",
+    "produits": 76,
+    "note": "export brut, non nettoyé"
+  },
+  "produits": [
+    {
+      "ref": "LL-0001",
+      "nom": "Doudoune Altitude",
+      "categorie": "Manteaux",
+      "prix": 189.0,
+      "description": "Garnissage en duvet d'oie, capuche réglable et coupe-vent intégré. Conçue pour les journées à moins dix degrés sur les pistes ou en randonnée raquettes.",
+      "matieres": "duvet, polyamide",
+      "tags": [
+        "hiver",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0001-BLEU-XS",
+          "taille": "XS",
+          "couleur": "Bleu nuit",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0001-BLEU-S",
+          "taille": "S",
+          "couleur": "Bleu nuit",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0001-BLEU-M",
+          "taille": "M",
+          "couleur": "Bleu nuit",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0001-BLEU-L",
+          "taille": "L",
+          "couleur": "Bleu nuit",
+          "stock": 12
+        }
+      ],
+      "date_ajout": "2024-06-08",
+      "actif": true,
+      "maj": "2026-02-02T09:13:00Z"
+    },
+    {
+      "ref": "LL-0002",
+      "nom": "Trench Saint-Germain",
+      "categorie": "Manteaux",
+      "prix": 159.0,
+      "description": "Gabardine de coton déperlant, ceinture à nouer et col classique. La pièce de mi-saison qui accompagne les averses de printemps en ville.",
+      "matieres": "coton",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0002-BEIG-S",
+          "taille": "S",
+          "couleur": "Beige",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0002-BEIG-M",
+          "taille": "M",
+          "couleur": "Beige",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0002-BEIG-L",
+          "taille": "L",
+          "couleur": "Beige",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0002-BEIG-XL",
+          "taille": "XL",
+          "couleur": "Beige",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0002-VERT-S",
+          "taille": "S",
+          "couleur": "Vert olive",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0002-VERT-M",
+          "taille": "M",
+          "couleur": "Vert olive",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0002-VERT-L",
+          "taille": "L",
+          "couleur": "Vert olive",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0002-VERT-XL",
+          "taille": "XL",
+          "couleur": "Vert olive",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": true,
+      "maj": "2026-03-03T10:26:00Z"
+    },
+    {
+      "ref": "LL-0003",
+      "nom": "Caban Marin",
+      "categorie": "Manteaux",
+      "prix": 175.0,
+      "description": "Drap de laine épais, double boutonnage et col montant. Inspiré des vestes de matelot, il protège du vent du large.",
+      "matieres": "laine",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0003-MARI-XS",
+          "taille": "XS",
+          "couleur": "Marine",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0003-MARI-S",
+          "taille": "S",
+          "couleur": "Marine",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0003-MARI-M",
+          "taille": "M",
+          "couleur": "Marine",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0003-MARI-L",
+          "taille": "L",
+          "couleur": "Marine",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0003-VERT-XS",
+          "taille": "XS",
+          "couleur": "Vert olive",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0003-VERT-S",
+          "taille": "S",
+          "couleur": "Vert olive",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0003-VERT-M",
+          "taille": "M",
+          "couleur": "Vert olive",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0003-VERT-L",
+          "taille": "L",
+          "couleur": "Vert olive",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2023-04-22",
+      "actif": true,
+      "maj": "2026-04-04T11:39:00Z"
+    },
+    {
+      "ref": "LL-0004",
+      "nom": "Parka Bivouac",
+      "categorie": "Manteaux",
+      "prix": 149.0,
+      "description": "Toile enduite, coutures étanchées et doublure polaire amovible. Elle reste sèche sous une pluie battante pendant toute une journée de marche.",
+      "matieres": "polyamide enduit, polyester polaire",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0004-KAKI-XS",
+          "taille": "XS",
+          "couleur": "Kaki",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0004-KAKI-S",
+          "taille": "S",
+          "couleur": "Kaki",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0004-KAKI-M",
+          "taille": "M",
+          "couleur": "Kaki",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0004-KAKI-L",
+          "taille": "L",
+          "couleur": "Kaki",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2026-05-05T12:52:00Z"
+    },
+    {
+      "ref": "LL-0005",
+      "nom": "Veste en jean Rodéo",
+      "categorie": "Manteaux",
+      "prix": 69.0,
+      "description": "Denim brut lavé, boutons métal et poches poitrine. Une couche légère pour les soirées fraîches de fin d'été.",
+      "matieres": "coton denim",
+      "tags": [
+        "été",
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0005-BLEU-XS",
+          "taille": "XS",
+          "couleur": "Bleu délavé",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0005-BLEU-S",
+          "taille": "S",
+          "couleur": "Bleu délavé",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0005-BLEU-M",
+          "taille": "M",
+          "couleur": "Bleu délavé",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "08/02/2025",
+      "actif": true,
+      "maj": "2026-06-06T13:05:00Z"
+    },
+    {
+      "ref": "LL-0006",
+      "nom": "Blazer Opéra",
+      "categorie": "Manteaux",
+      "prix": 129.0,
+      "description": "Laine froide structurée, revers satinés et doublure soyeuse. Il donne une allure soignée pour un entretien d'embauche ou une réception.",
+      "matieres": "laine, viscose",
+      "tags": [
+        "hiver",
+        "soirée",
+        "bureau"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0006-NOIR-XS",
+          "taille": "XS",
+          "couleur": "Noir",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0006-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0006-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0006-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2023-07-15",
+      "actif": true,
+      "maj": "2026-07-07T14:18:00Z"
+    },
+    {
+      "ref": "LL-0007",
+      "nom": "Pull Jacquard Chamonix",
+      "categorie": "Pulls ",
+      "prix": 85.0,
+      "description": "Maille épaisse en laine mérinos, motifs de flocons et col roulé. Idéal au coin du feu dans un chalet après une journée dehors.",
+      "matieres": "laine mérinos",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0007-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru et rouge",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0007-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru et rouge",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0007-ÉCRU-L",
+          "taille": "L",
+          "couleur": "Écru et rouge",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0007-ÉCRU-XL",
+          "taille": "XL",
+          "couleur": "Écru et rouge",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0007-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0007-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0007-ÉCRU-L",
+          "taille": "L",
+          "couleur": "Écru",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0007-ÉCRU-XL",
+          "taille": "XL",
+          "couleur": "Écru",
+          "stock": 6
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-08-08T15:31:00Z"
+    },
+    {
+      "ref": "LL-0008",
+      "nom": "Cardigan Grand-Mère",
+      "categorie": "Pulls",
+      "prix": 59.0,
+      "description": "Grosses torsades, boutons en bois et poches plaquées. Douillet et enveloppant pour les dimanches d'automne à la maison.",
+      "matieres": "laine;acrylique",
+      "tags": [
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0008-MOUT-S",
+          "taille": "S",
+          "couleur": "Moutarde",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0008-MOUT-M",
+          "taille": "M",
+          "couleur": "Moutarde",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0008-MOUT-L",
+          "taille": "L",
+          "couleur": "Moutarde",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2025-05-01",
+      "actif": true,
+      "maj": "2026-09-09T16:44:00Z"
+    },
+    {
+      "ref": "LL-0057",
+      "nom": "Robe Lin Plage",
+      "categorie": "Robes",
+      "prix": 59.0,
+      "description": "Lin lavé, bretelles fines et poches discrètes. Elle sèche vite et se passe sur un maillot pour aller de la plage à la terrasse.",
+      "matieres": "lin",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0057-BLAN-38",
+          "taille": "38",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0057-BLAN-40",
+          "taille": "40",
+          "couleur": "Blanc",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0057-BLAN-42",
+          "taille": "42",
+          "couleur": "Blanc",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0057-BLAN-44",
+          "taille": "44",
+          "couleur": "Blanc",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2025-03-04T09:00:00Z"
+    },
+    {
+      "ref": "LL-0009",
+      "nom": "Sweat Campus",
+      "categorie": "Pulls",
+      "prix": "45,00 €",
+      "description": "Molleton gratté à l'intérieur, capuche et poche kangourou. Le compagnon décontracté des journées de cours et des week-ends tranquilles.",
+      "matieres": "coton, polyester",
+      "tags": [
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0009-GRIS-XS",
+          "taille": "XS",
+          "couleur": "Gris chiné",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0009-GRIS-S",
+          "taille": "S",
+          "couleur": "Gris chiné",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0009-GRIS-M",
+          "taille": "M",
+          "couleur": "Gris chiné",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0009-GRIS-L",
+          "taille": "L",
+          "couleur": "Gris chiné",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "08/10/2023",
+      "actif": false,
+      "maj": "2026-01-10T17:57:00Z"
+    },
+    {
+      "ref": "LL-0010",
+      "nom": "Pull Cachemire Velours",
+      "categorie": "Pulls",
+      "prix": 139.0,
+      "description": "Fibre de cachemire d'une douceur rare, col rond et finitions bord-côte. Un cadeau raffiné qui se garde des années.",
+      "matieres": "cachemire",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0010-ROSE-XS",
+          "taille": "XS",
+          "couleur": "Rose poudré",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0010-ROSE-S",
+          "taille": "S",
+          "couleur": "Rose poudré",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0010-ROSE-M",
+          "taille": "M",
+          "couleur": "Rose poudré",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0010-BORD-XS",
+          "taille": "XS",
+          "couleur": "Bordeaux",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0010-BORD-S",
+          "taille": "S",
+          "couleur": "Bordeaux",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0010-BORD-M",
+          "taille": "M",
+          "couleur": "Bordeaux",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2024-03-15",
+      "actif": true,
+      "maj": "2026-02-11T08:10:00Z"
+    },
+    {
+      "ref": "LL-0011",
+      "nom": "Polaire Sentier",
+      "categorie": "Pulls",
+      "prix": 39.0,
+      "description": "Tissu polaire léger qui sèche vite, demi-zip et poignets élastiques. Se porte sous une veste pendant une balade en forêt.",
+      "matieres": "polyester polaire",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0011-VERT-XS",
+          "taille": "XS",
+          "couleur": "Vert sapin",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0011-VERT-S",
+          "taille": "S",
+          "couleur": "Vert sapin",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0011-VERT-M",
+          "taille": "M",
+          "couleur": "Vert sapin",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "22/08/2025",
+      "actif": true,
+      "maj": "2026-03-12T09:23:00Z"
+    },
+    {
+      "ref": "LL-0012",
+      "nom": "Robe Guinguette",
+      "categorie": "Robes",
+      "prix": "79,00 €",
+      "description": "Coton&nbsp;léger imprimé de petites fleurs, bretelles fines et jupe qui virevolte.<br>Parfaite pour un déjeuner en terrasse au soleil.",
+      "matieres": "coton",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0012-BLAN-34",
+          "taille": "34",
+          "couleur": "Blanc à fleurs",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0012-BLAN-36",
+          "taille": "36",
+          "couleur": "Blanc à fleurs",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0012-BLAN-38",
+          "taille": "38",
+          "couleur": "Blanc à fleurs",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2023-01-01",
+      "actif": false,
+      "maj": "2026-04-13T10:36:00Z"
+    },
+    {
+      "ref": "LL-0013",
+      "nom": "Robe Soirée Étoile",
+      "categorie": "Robes",
+      "prix": "165,00 €",
+      "description": "Longue robe fluide brodée de sequins, dos ouvert et fente discrète. Pour briller lors d'un gala ou d'un réveillon.",
+      "matieres": "polyester;SEQUINS",
+      "tags": [
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0013-BLEU-38",
+          "taille": "38",
+          "couleur": "Bleu nuit pailleté",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0013-BLEU-40",
+          "taille": "40",
+          "couleur": "Bleu nuit pailleté",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0013-BLEU-42",
+          "taille": "42",
+          "couleur": "Bleu nuit pailleté",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0013-BLEU-44",
+          "taille": "44",
+          "couleur": "Bleu nuit pailleté",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0013-GRIS-38",
+          "taille": "38",
+          "couleur": "Gris",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0013-GRIS-40",
+          "taille": "40",
+          "couleur": "Gris",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0013-GRIS-42",
+          "taille": "42",
+          "couleur": "Gris",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0013-GRIS-44",
+          "taille": "44",
+          "couleur": "Gris",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2024-06-08",
+      "actif": true,
+      "maj": "2026-05-14T11:49:00Z"
+    },
+    {
+      "ref": "LL-0014",
+      "nom": "Robe Cérémonie Pivoine",
+      "categorie": "Robe",
+      "prix": 145.0,
+      "description": "Mousseline délicate, taille cintrée et manches volantées. Une tenue de témoin ou d'invitée pour un mariage en juin.",
+      "matieres": "polyester",
+      "tags": [
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0014-ROSE-34",
+          "taille": "34",
+          "couleur": "Rose pivoine",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0014-ROSE-36",
+          "taille": "36",
+          "couleur": "Rose pivoine",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0014-ROSE-38",
+          "taille": "38",
+          "couleur": "Rose pivoine",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0014-BORD-34",
+          "taille": "34",
+          "couleur": "Bordeaux",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0014-BORD-36",
+          "taille": "36",
+          "couleur": "Bordeaux",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0014-BORD-38",
+          "taille": "38",
+          "couleur": "Bordeaux",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": true,
+      "maj": "2026-06-15T12:02:00Z"
+    },
+    {
+      "ref": "LL-0043",
+      "nom": "Montre Classique Horlogère",
+      "categorie": "Accessoires ",
+      "prix": 219.0,
+      "description": "Mouvement automatique assemblé à Besançon, cadran épuré et bracelet cuir. Un cadeau qui marque un anniversaire important.",
+      "matieres": "acier, cuir",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0043-ACIE-TU",
+          "taille": "TU",
+          "couleur": "Acier",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-10-23T10:00:00Z"
+    },
+    {
+      "ref": "LL-0015",
+      "nom": "Robe Pull Cocon",
+      "categorie": "Robes",
+      "prix": 89.0,
+      "description": "Maille côtelée chaude, col cheminée et longueur genou. Se porte avec des collants épais quand il gèle dehors.",
+      "matieres": "laine, viscose",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0015-CAME-36",
+          "taille": "36",
+          "couleur": "Camel",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0015-CAME-38",
+          "taille": "38",
+          "couleur": "Camel",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0015-CAME-40",
+          "taille": "40",
+          "couleur": "Camel",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2023-04-22",
+      "actif": true,
+      "maj": "2026-07-16T13:15:00Z"
+    },
+    {
+      "ref": "LL-0016",
+      "nom": "Robe Chemise Bureau",
+      "categorie": "robes",
+      "prix": 72.0,
+      "description": "Popeline infroissable, ceinture amovible et col officier. Reste nette du matin à la réunion de fin de journée.",
+      "matieres": "coton, polyester",
+      "tags": [
+        "bureau"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0016-BLEU-36",
+          "taille": "36",
+          "couleur": "Bleu ciel",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0016-BLEU-38",
+          "taille": "38",
+          "couleur": "Bleu ciel",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0016-BLEU-40",
+          "taille": "40",
+          "couleur": "Bleu ciel",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0016-BLEU-42",
+          "taille": "42",
+          "couleur": "Bleu ciel",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2026-08-17T14:28:00Z"
+    },
+    {
+      "ref": "LL-0017",
+      "nom": "Chemise Oxford",
+      "categorie": "Chemises",
+      "prix": 55.0,
+      "description": "Coton oxford épais, col boutonné et coupe droite. La base indispensable d'une garde-robe professionnelle.",
+      "matieres": "coton",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0017-BLAN-S",
+          "taille": "S",
+          "couleur": "Blanc",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0017-BLAN-M",
+          "taille": "M",
+          "couleur": "Blanc",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0017-BLAN-L",
+          "taille": "L",
+          "couleur": "Blanc",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "08/02/2025",
+      "actif": false,
+      "maj": "2026-09-18T15:41:00Z"
+    },
+    {
+      "ref": "LL-0018",
+      "nom": "Chemise Lin Riviera",
+      "categorie": "Chemises",
+      "prix": "65,00 €",
+      "description": "Lin lavé respirant, manches retroussables et col cubain. Garde au frais pendant les vacances à la mer.",
+      "matieres": "lin",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0018-SABL-S",
+          "taille": "S",
+          "couleur": "Sable",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0018-SABL-M",
+          "taille": "M",
+          "couleur": "Sable",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0018-SABL-L",
+          "taille": "L",
+          "couleur": "Sable",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0018-SABL-XL",
+          "taille": "XL",
+          "couleur": "Sable",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "15/07/2023",
+      "actif": true,
+      "maj": "2026-01-19T16:54:00Z"
+    },
+    {
+      "ref": "LL-0019",
+      "nom": "Chemise Bûcheron",
+      "categorie": "Chemises",
+      "prix": 49.0,
+      "description": "Flanelle&nbsp;brossée à grands carreaux, deux poches à rabat.<br>Rustique et chaude pour couper du bois ou flâner en montagne.",
+      "matieres": "coton",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0019-CARR-S",
+          "taille": "S",
+          "couleur": "Carreaux rouges",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0019-CARR-M",
+          "taille": "M",
+          "couleur": "Carreaux rouges",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0019-CARR-L",
+          "taille": "L",
+          "couleur": "Carreaux rouges",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0019-CARR-XL",
+          "taille": "XL",
+          "couleur": "Carreaux rouges",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0019-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0019-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0019-ÉCRU-L",
+          "taille": "L",
+          "couleur": "Écru",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0019-ÉCRU-XL",
+          "taille": "XL",
+          "couleur": "Écru",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-02-20T17:07:00Z"
+    },
+    {
+      "ref": "LL-0020",
+      "nom": "Blouse Bohème",
+      "categorie": "Chemises",
+      "prix": 58.0,
+      "description": "Voile de coton brodé main, manches bouffantes et col lacé. Une touche romantique pour un festival de musique.",
+      "matieres": "coton",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0020-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru brodé",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0020-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru brodé",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0020-ÉCRU-L",
+          "taille": "L",
+          "couleur": "Écru brodé",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0020-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0020-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0020-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 6
+        }
+      ],
+      "date_ajout": "2025-05-01",
+      "actif": true,
+      "maj": "2026-03-21T08:20:00Z"
+    },
+    {
+      "ref": "LL-0021",
+      "nom": "Jean Brut Selvedge",
+      "categorie": "Pantalons",
+      "prix": 110.0,
+      "description": "Toile japonaise non lavée qui se patine avec le temps, coupe droite. Pour les amateurs de denim qui durent dix ans.",
+      "matieres": "coton denim",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0021-INDI-36",
+          "taille": "36",
+          "couleur": "Indigo",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0021-INDI-38",
+          "taille": "38",
+          "couleur": "Indigo",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0021-INDI-40",
+          "taille": "40",
+          "couleur": "Indigo",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0021-INDI-42",
+          "taille": "42",
+          "couleur": "Indigo",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2026-04-22T09:33:00Z"
+    },
+    {
+      "ref": "LL-0022",
+      "nom": "Chino Week-end",
+      "categorie": "Pantalons",
+      "prix": 59.0,
+      "description": "Sergé de coton stretch, coupe ajustée et ourlet à revers. Habillé sans être guindé, du bureau au dîner entre amis.",
+      "matieres": "coton, ÉLASTHANNE",
+      "tags": [
+        "bureau",
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0022-BEIG-36",
+          "taille": "36",
+          "couleur": "Beige",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0022-BEIG-38",
+          "taille": "38",
+          "couleur": "Beige",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0022-BEIG-40",
+          "taille": "40",
+          "couleur": "Beige",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0022-BEIG-42",
+          "taille": "42",
+          "couleur": "Beige",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2024-03-15",
+      "actif": true,
+      "maj": "2026-05-23T10:46:00Z"
+    },
+    {
+      "ref": "LL-0023",
+      "nom": "Pantalon Cargo Explorateur",
+      "categorie": "Pantalons",
+      "prix": 75.0,
+      "description": "Toile ripstop résistante aux accrocs, six poches et genoux renforcés. Taillé pour les treks et les terrains accidentés.",
+      "matieres": "coton, polyamide",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0023-OLIV-36",
+          "taille": "36",
+          "couleur": "Olive",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0023-OLIV-38",
+          "taille": "38",
+          "couleur": "Olive",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0023-OLIV-40",
+          "taille": "40",
+          "couleur": "Olive",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0023-GRIS-36",
+          "taille": "36",
+          "couleur": "Gris",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0023-GRIS-38",
+          "taille": "38",
+          "couleur": "Gris",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0023-GRIS-40",
+          "taille": "40",
+          "couleur": "Gris",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "22/08/2025",
+      "actif": true,
+      "maj": "2026-06-24T11:59:00Z"
+    },
+    {
+      "ref": "LL-0024",
+      "nom": "Jogging Cocooning",
+      "categorie": "Pantalons",
+      "prix": 39.0,
+      "description": "Molleton tout doux, taille élastique et chevilles resserrées. Pour paresser sur le canapé devant une série.",
+      "matieres": "coton / polyester",
+      "tags": [
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0024-GRIS-36",
+          "taille": "36",
+          "couleur": "Gris clair",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0024-GRIS-38",
+          "taille": "38",
+          "couleur": "Gris clair",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0024-GRIS-40",
+          "taille": "40",
+          "couleur": "Gris clair",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "01/01/2023",
+      "actif": true,
+      "maj": "2026-07-25T12:12:00Z"
+    },
+    {
+      "ref": "LL-0025",
+      "nom": "Pantalon Tailleur Fluide",
+      "categorie": "Pantalons",
+      "prix": 85.0,
+      "description": "Crêpe&nbsp;tombant, pinces marquées et jambe large.<br>Élégant pour une présentation importante devant un client.",
+      "matieres": "polyester",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0025-NOIR-40",
+          "taille": "40",
+          "couleur": "Noir",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0025-NOIR-42",
+          "taille": "42",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0025-NOIR-44",
+          "taille": "44",
+          "couleur": "Noir",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2024-06-08",
+      "actif": true,
+      "maj": "2026-08-26T13:25:00Z"
+    },
+    {
+      "ref": "LL-0026",
+      "nom": "Short Plage Corail",
+      "categorie": "Pantalons",
+      "prix": 29.0,
+      "description": "Toile de maillot à séchage rapide, cordon de serrage et doublure filet. Pour plonger dans les vagues puis aller boire un verre.",
+      "matieres": "polyamide",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0026-CORA-36",
+          "taille": "36",
+          "couleur": "Corail",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0026-CORA-38",
+          "taille": "38",
+          "couleur": "Corail",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0026-CORA-40",
+          "taille": "40",
+          "couleur": "Corail",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": false,
+      "maj": "2026-09-27T14:38:00Z"
+    },
+    {
+      "ref": "LL-0027",
+      "nom": "Bottes Fourrées Yéti",
+      "categorie": "Chaussures",
+      "prix": "119,00 €",
+      "description": "Doublure en peau lainée, semelle crantée antidérapante. Les pieds restent au chaud dans la neige profonde.",
+      "matieres": "cuir, laine",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0027-MARR-37",
+          "taille": "37",
+          "couleur": "Marron",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0027-MARR-38",
+          "taille": "38",
+          "couleur": "Marron",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0027-MARR-39",
+          "taille": "39",
+          "couleur": "Marron",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0027-MARR-40",
+          "taille": "40",
+          "couleur": "Marron",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0027-MARI-37",
+          "taille": "37",
+          "couleur": "Marine",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0027-MARI-38",
+          "taille": "38",
+          "couleur": "Marine",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0027-MARI-39",
+          "taille": "39",
+          "couleur": "Marine",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0027-MARI-40",
+          "taille": "40",
+          "couleur": "Marine",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "22/04/2023",
+      "actif": true,
+      "maj": "2026-01-01T15:51:00Z"
+    },
+    {
+      "ref": "LL-0028",
+      "nom": "Baskets Nuage",
+      "categorie": "Chaussures",
+      "prix": 95.0,
+      "description": "Semelle à mousse amortissante et maille aérée. On peut rester debout huit heures sans avoir mal aux pieds.",
+      "matieres": "polyester, caoutchouc",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0028-BLAN-42",
+          "taille": "42",
+          "couleur": "Blanc",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0028-BLAN-43",
+          "taille": "43",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0028-BLAN-44",
+          "taille": "44",
+          "couleur": "Blanc",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0028-BLAN-45",
+          "taille": "45",
+          "couleur": "Blanc",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2026-02-02T16:04:00Z"
+    },
+    {
+      "ref": "LL-0029",
+      "nom": "Escarpins Gala",
+      "categorie": "Chaussures",
+      "prix": 110.0,
+      "description": "Cuir verni, talon aiguille de neuf centimètres et bout pointu. Pour une soirée chic où l'on veut être remarquée.",
+      "matieres": "cuir",
+      "tags": [
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0029-ROUG-38",
+          "taille": "38",
+          "couleur": "Rouge vernis",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0029-ROUG-39",
+          "taille": "39",
+          "couleur": "Rouge vernis",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0029-ROUG-40",
+          "taille": "40",
+          "couleur": "Rouge vernis",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2025-02-08",
+      "actif": true,
+      "maj": "2026-03-03T17:17:00Z"
+    },
+    {
+      "ref": "LL-0030",
+      "nom": "Chaussures de Trail Crête",
+      "categorie": "chaussures",
+      "prix": 129.0,
+      "description": "Crampons profonds, pare-pierres et tige respirante. Accrochent sur les sentiers boueux des courses en montagne.",
+      "matieres": "polyamide, caoutchouc",
+      "tags": [
+        "hiver",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0030-ORAN-38",
+          "taille": "38",
+          "couleur": "Orange",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0030-ORAN-39",
+          "taille": "39",
+          "couleur": "Orange",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0030-ORAN-40",
+          "taille": "40",
+          "couleur": "Orange",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0030-ORAN-41",
+          "taille": "41",
+          "couleur": "Orange",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0030-BORD-38",
+          "taille": "38",
+          "couleur": "Bordeaux",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0030-BORD-39",
+          "taille": "39",
+          "couleur": "Bordeaux",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0030-BORD-40",
+          "taille": "40",
+          "couleur": "Bordeaux",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0030-BORD-41",
+          "taille": "41",
+          "couleur": "Bordeaux",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2023-07-15",
+      "actif": true,
+      "maj": "2026-04-04T08:30:00Z"
+    },
+    {
+      "ref": "LL-0031",
+      "nom": "Mocassins Cuir Souple",
+      "categorie": "chaussures",
+      "prix": 99.0,
+      "description": "Cuir pleine fleur cousu main, semelle fine. Se portent sans chaussettes avec un chino pour un look raffiné.",
+      "matieres": "cuir",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0031-COGN-38",
+          "taille": "38",
+          "couleur": "Cognac",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0031-COGN-39",
+          "taille": "39",
+          "couleur": "Cognac",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0031-COGN-40",
+          "taille": "40",
+          "couleur": "Cognac",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-05-05T09:43:00Z"
+    },
+    {
+      "ref": "LL-0032",
+      "nom": "Sandales Méditerranée",
+      "categorie": "Chaussures",
+      "prix": 49.0,
+      "description": "Brides en cuir tressé et semelle liège. Légères pour marcher sur les pavés d'un village du sud en août.",
+      "matieres": "cuir, liège",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0032-NATU-36",
+          "taille": "36",
+          "couleur": "Naturel",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0032-NATU-37",
+          "taille": "37",
+          "couleur": "Naturel",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0032-NATU-38",
+          "taille": "38",
+          "couleur": "Naturel",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0032-NATU-39",
+          "taille": "39",
+          "couleur": "Naturel",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0032-GRIS-36",
+          "taille": "36",
+          "couleur": "Gris",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0032-GRIS-37",
+          "taille": "37",
+          "couleur": "Gris",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0032-GRIS-38",
+          "taille": "38",
+          "couleur": "Gris",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0032-GRIS-39",
+          "taille": "39",
+          "couleur": "Gris",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2025-05-01",
+      "actif": true,
+      "maj": "2026-06-06T10:56:00Z"
+    },
+    {
+      "ref": "LL-0033",
+      "nom": "Bottes de Pluie Flaque",
+      "categorie": " Chaussures",
+      "prix": 39.0,
+      "description": "Caoutchouc naturel totalement étanche, tige haute. Pour sauter dans les flaques sans se mouiller les chaussettes.",
+      "matieres": "caoutchouc",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0033-JAUN-40",
+          "taille": "40",
+          "couleur": "Jaune",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0033-JAUN-41",
+          "taille": "41",
+          "couleur": "Jaune",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0033-JAUN-42",
+          "taille": "42",
+          "couleur": "Jaune",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0033-JAUN-43",
+          "taille": "43",
+          "couleur": "Jaune",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2026-07-07T11:09:00Z"
+    },
+    {
+      "ref": "LL-0034",
+      "nom": "Chaussures de Sécurité Atelier",
+      "categorie": "Chaussures",
+      "prix": 89.0,
+      "description": "Coque de protection, semelle anti-perforation et anti-glisse. Conformes pour travailler sur un chantier ou en entrepôt.",
+      "matieres": "cuir, acier",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0034-NOIR-36",
+          "taille": "36",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0034-NOIR-37",
+          "taille": "37",
+          "couleur": "Noir",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0034-NOIR-38",
+          "taille": "38",
+          "couleur": "Noir",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "15/03/2024",
+      "actif": true,
+      "maj": "2026-08-08T12:22:00Z"
+    },
+    {
+      "ref": "LL-0035",
+      "nom": "Bonnet Pompon Grand Nord",
+      "categorie": "Accessoires",
+      "prix": 25.0,
+      "description": "Laine épaisse doublée polaire et gros pompon. Protège les oreilles du froid mordant sur un télésiège.",
+      "matieres": "laine, polyester polaire",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0035-ROUG-TU",
+          "taille": "TU",
+          "couleur": "Rouge",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2025-08-22",
+      "actif": true,
+      "maj": "2026-09-09T13:35:00Z"
+    },
+    {
+      "ref": "LL-0036",
+      "nom": "Écharpe Cachemire Brume",
+      "categorie": " Accessoires",
+      "prix": 79.0,
+      "description": "Grande étole légère et chaude, finition frangée. S'enroule autour du cou pour les matins frisquets.",
+      "matieres": "CACHEMIRE",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0036-GRIS-TU",
+          "taille": "TU",
+          "couleur": "Gris perle",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2023-01-01",
+      "actif": true,
+      "maj": "2026-01-10T14:48:00Z"
+    },
+    {
+      "ref": "LL-0037",
+      "nom": "Gants Tactiles Ville",
+      "categorie": "Accessoires",
+      "prix": 29.0,
+      "description": "Maille chaude avec bouts de doigts conducteurs. On répond au téléphone sans enlever ses gants en hiver.",
+      "matieres": "ACRYLIQUE",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0037-NOIR-TU",
+          "taille": "TU",
+          "couleur": "Noir",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "08/06/2024",
+      "actif": false,
+      "maj": "2026-02-11T15:01:00Z"
+    },
+    {
+      "ref": "LL-0038",
+      "nom": "Chapeau de Paille Riviera",
+      "categorie": "Accessoires",
+      "prix": 35.0,
+      "description": "Paille tressée à larges bords et ruban noir. Fait de l'ombre sur le visage pendant les après-midi brûlants.",
+      "matieres": "paille",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0038-PAIL-TU",
+          "taille": "TU",
+          "couleur": "Paille",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": true,
+      "maj": "2026-03-12T16:14:00Z"
+    },
+    {
+      "ref": "LL-0039",
+      "nom": "Lunettes de Soleil Aviateur",
+      "categorie": "Accessoires",
+      "prix": "89,00 €",
+      "description": "Verres polarisés catégorie trois et monture métal. Évitent l'éblouissement sur la route des vacances.",
+      "matieres": "métal / verre",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0039-DORÉ-TU",
+          "taille": "TU",
+          "couleur": "Doré",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2023-04-22",
+      "actif": true,
+      "maj": "2026-04-13T17:27:00Z"
+    },
+    {
+      "ref": "LL-0040",
+      "nom": "Sac Cabas Marché",
+      "categorie": "Accessoires",
+      "prix": 45.0,
+      "description": "Grand panier en jonc tressé avec anses en cuir. On y met les fruits et légumes du samedi matin.",
+      "matieres": "JONC;cuir",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0040-NATU-TU",
+          "taille": "TU",
+          "couleur": "Naturel",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "01/09/2024",
+      "actif": true,
+      "maj": "2026-05-14T08:40:00Z"
+    },
+    {
+      "ref": "LL-0041",
+      "nom": "Sac à Dos Urbain",
+      "categorie": "Accessoires",
+      "prix": 79.0,
+      "description": "Compartiment rembourré pour ordinateur quinze pouces, tissu déperlant. Pour aller au travail à vélo avec ses affaires.",
+      "matieres": "polyester",
+      "tags": [
+        "pluie",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0041-NOIR-TU",
+          "taille": "TU",
+          "couleur": "Noir",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2025-02-08",
+      "actif": true,
+      "maj": "2026-06-15T09:53:00Z"
+    },
+    {
+      "ref": "LL-0042",
+      "nom": "Ceinture Cuir Tressé",
+      "categorie": "ACCESSOIRES",
+      "prix": 39.0,
+      "description": "Cuir tressé souple et boucle laiton. Finit une tenue décontractée avec un jean.",
+      "matieres": "cuir, laiton",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0042-MARR-TU",
+          "taille": "TU",
+          "couleur": "Marron",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2023-07-15",
+      "actif": true,
+      "maj": "2026-07-16T10:06:00Z"
+    },
+    {
+      "ref": "LL-0043",
+      "nom": "Montre Classique Horlogère",
+      "categorie": "Accessoires ",
+      "prix": "249,00 €",
+      "description": "Mouvement automatique assemblé à Besançon, cadran épuré et bracelet cuir. Un cadeau qui marque un anniversaire important.",
+      "matieres": "acier, cuir",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0043-ACIE-TU",
+          "taille": "TU",
+          "couleur": "Acier",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-08-17T11:19:00Z"
+    },
+    {
+      "ref": "LL-0044",
+      "nom": "Brassière Running Souffle",
+      "categorie": "SPORT",
+      "prix": 35.0,
+      "description": "Maintien fort, tissu qui évacue la transpiration. Pour courir un semi-marathon en toute liberté.",
+      "matieres": "polyester / élasthanne",
+      "tags": [
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0044-TURQ-XS",
+          "taille": "XS",
+          "couleur": "Turquoise",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0044-TURQ-S",
+          "taille": "S",
+          "couleur": "Turquoise",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0044-TURQ-M",
+          "taille": "M",
+          "couleur": "Turquoise",
+          "stock": 2
+        }
+      ],
+      "date_ajout": "2025-05-01",
+      "actif": true,
+      "maj": "2026-09-18T12:32:00Z"
+    },
+    {
+      "ref": "LL-0045",
+      "nom": "Legging Yoga Lotus",
+      "categorie": "Sport",
+      "prix": 49.0,
+      "description": "Taille haute gainante, matière opaque et extensible. Suit chaque posture pendant une séance de méditation active.",
+      "matieres": "polyamide, élasthanne",
+      "tags": [
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0045-PRUN-XS",
+          "taille": "XS",
+          "couleur": "Prune",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0045-PRUN-S",
+          "taille": "S",
+          "couleur": "Prune",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0045-PRUN-M",
+          "taille": "M",
+          "couleur": "Prune",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0045-BEIG-XS",
+          "taille": "XS",
+          "couleur": "Beige",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0045-BEIG-S",
+          "taille": "S",
+          "couleur": "Beige",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0045-BEIG-M",
+          "taille": "M",
+          "couleur": "Beige",
+          "stock": 6
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2026-01-19T13:45:00Z"
+    },
+    {
+      "ref": "LL-0046",
+      "nom": "Maillot de Bain Lagon",
+      "categorie": "Sport",
+      "prix": 55.0,
+      "description": "Une pièce dos nageur, tissu résistant au chlore. Pour enchaîner les longueurs à la piscine.",
+      "matieres": "polyamide, élasthanne",
+      "tags": [
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0046-BLEU-S",
+          "taille": "S",
+          "couleur": "Bleu turquoise",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0046-BLEU-M",
+          "taille": "M",
+          "couleur": "Bleu turquoise",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0046-BLEU-L",
+          "taille": "L",
+          "couleur": "Bleu turquoise",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0046-BLEU-XL",
+          "taille": "XL",
+          "couleur": "Bleu turquoise",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0046-BEIG-S",
+          "taille": "S",
+          "couleur": "Beige",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0046-BEIG-M",
+          "taille": "M",
+          "couleur": "Beige",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0046-BEIG-L",
+          "taille": "L",
+          "couleur": "Beige",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0046-BEIG-XL",
+          "taille": "XL",
+          "couleur": "Beige",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2024-03-15",
+      "actif": true,
+      "maj": "2026-02-20T14:58:00Z"
+    },
+    {
+      "ref": "LL-0047",
+      "nom": "Veste Coupe-Vent Cycliste",
+      "categorie": "Sport",
+      "prix": 69.0,
+      "description": "Ultra-légère, bandes réfléchissantes et dos allongé. Se range dans une poche et rend visible sur la route à vélo.",
+      "matieres": "polyester",
+      "tags": [
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0047-JAUN-S",
+          "taille": "S",
+          "couleur": "Jaune fluo",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0047-JAUN-M",
+          "taille": "M",
+          "couleur": "Jaune fluo",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0047-JAUN-L",
+          "taille": "L",
+          "couleur": "Jaune fluo",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0047-JAUN-XL",
+          "taille": "XL",
+          "couleur": "Jaune fluo",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2025-08-22",
+      "actif": true,
+      "maj": "2026-03-21T15:11:00Z"
+    },
+    {
+      "ref": "LL-0048",
+      "nom": "Combinaison de Ski Slalom",
+      "categorie": "Sport",
+      "prix": 299.0,
+      "description": "Une pièce isolante et imperméable, jupe pare-neige et poches pour forfait. Pour dévaler les pistes noires toute la semaine.",
+      "matieres": "polyester;POLYAMIDE",
+      "tags": [
+        "hiver",
+        "pluie",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0048-BLAN-S",
+          "taille": "S",
+          "couleur": "Blanc et noir",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0048-BLAN-M",
+          "taille": "M",
+          "couleur": "Blanc et noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0048-BLAN-L",
+          "taille": "L",
+          "couleur": "Blanc et noir",
+          "stock": 6
+        }
+      ],
+      "date_ajout": "2023-01-01",
+      "actif": true,
+      "maj": "2026-04-22T16:24:00Z"
+    },
+    {
+      "ref": "LL-0049",
+      "nom": "Manteau Loden Jura",
+      "categorie": "Manteaux",
+      "prix": 249.0,
+      "description": "Drap de laine bouillie foulée, coupe droite et capuche amovible. Il coupe le vent sur les crêtes du Jura et reste sec sous la neige fondue.",
+      "matieres": "laine bouillie",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0049-VERT-S",
+          "taille": "S",
+          "couleur": "Vert sapin",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0049-VERT-M",
+          "taille": "M",
+          "couleur": "Vert sapin",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0049-VERT-L",
+          "taille": "L",
+          "couleur": "Vert sapin",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "08/06/2024",
+      "actif": true,
+      "maj": "2026-05-23T17:37:00Z"
+    },
+    {
+      "ref": "LL-0050",
+      "nom": "Doudoune Sans Manches Plume",
+      "categorie": "Manteaux",
+      "prix": "89,00 €",
+      "description": "Gilet matelassé très léger qui se range dans sa propre poche. À glisser sous une veste quand les matinées de mi-saison sont fraîches.",
+      "matieres": "POLYAMIDE;DUVET",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0050-NOIR-XS",
+          "taille": "XS",
+          "couleur": "Noir",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0050-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0050-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0050-ÉCRU-XS",
+          "taille": "XS",
+          "couleur": "Écru",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0050-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0050-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": true,
+      "maj": "2026-06-24T08:50:00Z"
+    },
+    {
+      "ref": "LL-0051",
+      "nom": "Ciré Douarnenez",
+      "categorie": "Manteaux",
+      "prix": 119.0,
+      "description": "Toile enduite, coutures étanches et boutons pression. Fait pour les jours de pluie battante, au bord de la mer comme en ville.",
+      "matieres": "coton enduit",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0051-JAUN-XS",
+          "taille": "XS",
+          "couleur": "Jaune",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0051-JAUN-S",
+          "taille": "S",
+          "couleur": "Jaune",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0051-JAUN-M",
+          "taille": "M",
+          "couleur": "Jaune",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0051-JAUN-L",
+          "taille": "L",
+          "couleur": "Jaune",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "2023-04-22",
+      "actif": true,
+      "maj": "2026-07-25T09:03:00Z"
+    },
+    {
+      "ref": "LL-0052",
+      "nom": "Gilet Zippé Montbéliard",
+      "categorie": "Pull",
+      "prix": 69.0,
+      "description": "Maille côtelée en mérinos, col montant et fermeture éclair. Se porte ouvert au bureau ou fermé sur un tee-shirt le week-end.",
+      "matieres": "laine mérinos",
+      "tags": [
+        "bureau",
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0052-GRIS-XS",
+          "taille": "XS",
+          "couleur": "Gris chiné",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0052-GRIS-S",
+          "taille": "S",
+          "couleur": "Gris chiné",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0052-GRIS-M",
+          "taille": "M",
+          "couleur": "Gris chiné",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0052-GRIS-L",
+          "taille": "L",
+          "couleur": "Gris chiné",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0052-BORD-XS",
+          "taille": "XS",
+          "couleur": "Bordeaux",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0052-BORD-S",
+          "taille": "S",
+          "couleur": "Bordeaux",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0052-BORD-M",
+          "taille": "M",
+          "couleur": "Bordeaux",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0052-BORD-L",
+          "taille": "L",
+          "couleur": "Bordeaux",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "01/09/2024",
+      "actif": true,
+      "maj": "2026-08-26T10:16:00Z"
+    },
+    {
+      "ref": "LL-0053",
+      "nom": "Pull Marin Rayé",
+      "categorie": "Pulls",
+      "prix": 75.0,
+      "description": "Coton épais à rayures, boutonnage à l'épaule. Le classique des balades sur la côte quand le vent se lève le soir.",
+      "matieres": "coton",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0053-ÉCRU-S",
+          "taille": "S",
+          "couleur": "Écru et marine",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0053-ÉCRU-M",
+          "taille": "M",
+          "couleur": "Écru et marine",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0053-ÉCRU-L",
+          "taille": "L",
+          "couleur": "Écru et marine",
+          "stock": 2
+        }
+      ],
+      "date_ajout": "2025-02-08",
+      "actif": true,
+      "maj": "2026-09-27T11:29:00Z"
+    },
+    {
+      "ref": "LL-0054",
+      "nom": "Col Roulé Fin Soie",
+      "categorie": "PULLS",
+      "prix": 98.0,
+      "description": "Maille fine de soie et cachemire, près du corps. Se glisse sous un blazer pour une soirée ou un rendez-vous important.",
+      "matieres": "soie, cachemire",
+      "tags": [
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0054-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0054-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0054-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0054-NOIR-XL",
+          "taille": "XL",
+          "couleur": "Noir",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2023-07-15",
+      "actif": true,
+      "maj": "2026-01-01T12:42:00Z"
+    },
+    {
+      "ref": "LL-0055",
+      "nom": "Robe Pull Torsadée",
+      "categorie": "Robes",
+      "prix": 89.0,
+      "description": "Grosse maille torsadée, longueur genou, manches longues. Avec des collants épais et des bottes, elle tient chaud tout l'hiver.",
+      "matieres": "laine, acrylique",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0055-CAME-34",
+          "taille": "34",
+          "couleur": "Camel",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0055-CAME-36",
+          "taille": "36",
+          "couleur": "Camel",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0055-CAME-38",
+          "taille": "38",
+          "couleur": "Camel",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0055-BEIG-34",
+          "taille": "34",
+          "couleur": "Beige",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0055-BEIG-36",
+          "taille": "36",
+          "couleur": "Beige",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0055-BEIG-38",
+          "taille": "38",
+          "couleur": "Beige",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "22/12/2024",
+      "actif": true,
+      "maj": "2026-02-02T13:55:00Z"
+    },
+    {
+      "ref": "LL-0056",
+      "nom": "Robe Portefeuille Fleurie",
+      "categorie": "Robes",
+      "prix": 79.0,
+      "description": "Viscose fluide à motif floral, nouée à la taille. Légère et facile à porter, des pique-niques de juin aux mariages en plein air.",
+      "matieres": "viscose",
+      "tags": [
+        "soirée"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0056-BLEU-36",
+          "taille": "36",
+          "couleur": "Bleu à fleurs",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0056-BLEU-38",
+          "taille": "38",
+          "couleur": "Bleu à fleurs",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0056-BLEU-40",
+          "taille": "40",
+          "couleur": "Bleu à fleurs",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0056-BLEU-42",
+          "taille": "42",
+          "couleur": "Bleu à fleurs",
+          "stock": 2
+        }
+      ],
+      "date_ajout": "2025-05-01",
+      "actif": true,
+      "maj": "2026-03-03T14:08:00Z"
+    },
+    {
+      "ref": "LL-0057",
+      "nom": "Robe Lin Plage",
+      "categorie": "Robes",
+      "prix": 65.0,
+      "description": "Lin lavé, bretelles fines et poches discrètes. Elle sèche vite et se passe sur un maillot pour aller de la plage à la terrasse.",
+      "matieres": "lin",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0057-BLAN-38",
+          "taille": "38",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0057-BLAN-40",
+          "taille": "40",
+          "couleur": "Blanc",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0057-BLAN-42",
+          "taille": "42",
+          "couleur": "Blanc",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0057-BLAN-44",
+          "taille": "44",
+          "couleur": "Blanc",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2026-04-04T15:21:00Z"
+    },
+    {
+      "ref": "LL-0058",
+      "nom": "Chemise Flanelle Doubs",
+      "categorie": "Chemises",
+      "prix": 55.0,
+      "description": "Flanelle de coton grattée, deux poches à rabat. Pour les soirées au chalet et les week-ends au bord de la rivière.",
+      "matieres": "coton",
+      "tags": [
+        "soirée",
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0058-CARR-S",
+          "taille": "S",
+          "couleur": "Carreaux verts",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0058-CARR-M",
+          "taille": "M",
+          "couleur": "Carreaux verts",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0058-CARR-L",
+          "taille": "L",
+          "couleur": "Carreaux verts",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0058-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0058-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0058-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "2024-03-15",
+      "actif": true,
+      "maj": "2026-05-05T16:34:00Z"
+    },
+    {
+      "ref": "LL-0059",
+      "nom": "Chemise Denim Atelier",
+      "categorie": "Chemises",
+      "prix": 59.0,
+      "description": "Toile de jean épaisse, coutures surpiquées et poche stylo. Tient le coup à l'atelier comme au jardin.",
+      "matieres": "coton denim",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0059-BLEU-S",
+          "taille": "S",
+          "couleur": "Bleu délavé",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0059-BLEU-M",
+          "taille": "M",
+          "couleur": "Bleu délavé",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0059-BLEU-L",
+          "taille": "L",
+          "couleur": "Bleu délavé",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0059-BLEU-XL",
+          "taille": "XL",
+          "couleur": "Bleu délavé",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0059-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0059-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0059-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0059-NOIR-XL",
+          "taille": "XL",
+          "couleur": "Noir",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2025-08-22",
+      "actif": true,
+      "maj": "2026-06-06T17:47:00Z"
+    },
+    {
+      "ref": "LL-0060",
+      "nom": "Chemise Smoking Plastron",
+      "categorie": "Chemises",
+      "prix": 85.0,
+      "description": "Popeline de coton, plastron plissé et poignets mousquetaires. Accompagne un costume pour un mariage ou un gala.",
+      "matieres": "coton",
+      "tags": [
+        "soirée",
+        "bureau"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0060-BLAN-S",
+          "taille": "S",
+          "couleur": "Blanc",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0060-BLAN-M",
+          "taille": "M",
+          "couleur": "Blanc",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0060-BLAN-L",
+          "taille": "L",
+          "couleur": "Blanc",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0060-BLAN-XL",
+          "taille": "XL",
+          "couleur": "Blanc",
+          "stock": 2
+        }
+      ],
+      "date_ajout": "2023-01-01",
+      "actif": true,
+      "maj": "2026-07-07T08:00:00Z"
+    },
+    {
+      "ref": "LL-0061",
+      "nom": "Pantalon Velours Côtelé",
+      "categorie": "Pantalons",
+      "prix": 79.0,
+      "description": "Velours épais à grosses côtes, coupe droite. Chaud et confortable pour l'automne, en ville comme à la campagne.",
+      "matieres": "coton",
+      "tags": [
+        "hiver",
+        "détente"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0061-MARR-40",
+          "taille": "40",
+          "couleur": "Marron",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0061-MARR-42",
+          "taille": "42",
+          "couleur": "Marron",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0061-MARR-44",
+          "taille": "44",
+          "couleur": "Marron",
+          "stock": 6
+        }
+      ],
+      "date_ajout": "08/06/2024",
+      "actif": true,
+      "maj": "2026-08-08T09:13:00Z"
+    },
+    {
+      "ref": "LL-0028",
+      "nom": "Baskets Nuage",
+      "categorie": "Chaussures",
+      "prix": 99.0,
+      "description": "Semelle à mousse amortissante et maille aérée. On peut rester debout huit heures sans avoir mal aux pieds.",
+      "matieres": "polyester, caoutchouc",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0028-BLAN-42",
+          "taille": "42",
+          "couleur": "Blanc",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0028-BLAN-43",
+          "taille": "43",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0028-BLAN-44",
+          "taille": "44",
+          "couleur": "Blanc",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0028-BLAN-45",
+          "taille": "45",
+          "couleur": "Blanc",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2025-03-02T09:00:00Z"
+    },
+    {
+      "ref": "LL-0062",
+      "nom": "Pantalon de Randonnée Zippé",
+      "categorie": "Pantalons",
+      "prix": 69.0,
+      "description": "Toile légère et déperlante, jambes détachables par fermeture éclair. Devient un short quand le soleil revient au milieu de la marche.",
+      "matieres": "polyamide;ÉLASTHANNE",
+      "tags": [
+        "été",
+        "pluie",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0062-GRIS-36",
+          "taille": "36",
+          "couleur": "Gris",
+          "stock": 3
+        },
+        {
+          "sku": "LL-0062-GRIS-38",
+          "taille": "38",
+          "couleur": "Gris",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0062-GRIS-40",
+          "taille": "40",
+          "couleur": "Gris",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0062-GRIS-42",
+          "taille": "42",
+          "couleur": "Gris",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2025-11-15",
+      "actif": true,
+      "maj": "2026-09-09T10:26:00Z"
+    },
+    {
+      "ref": "LL-0063",
+      "nom": "Bermuda Chino Été",
+      "categorie": "Pantalons",
+      "prix": 45.0,
+      "description": "Coton léger, longueur genou, ceinture élastiquée au dos. Pour les après-midi de forte chaleur en ville ou en vacances.",
+      "matieres": "coton",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0063-SABL-36",
+          "taille": "36",
+          "couleur": "Sable",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0063-SABL-38",
+          "taille": "38",
+          "couleur": "Sable",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0063-SABL-40",
+          "taille": "40",
+          "couleur": "Sable",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2023-04-22",
+      "actif": true,
+      "maj": "2026-01-10T11:39:00Z"
+    },
+    {
+      "ref": "LL-0064",
+      "nom": "Après-Ski Fourrés Métabief",
+      "categorie": "Chaussures",
+      "prix": "99,00 €",
+      "description": "Bottes molletonnées, semelle crantée et doublure en fausse fourrure. Pour sortir de la station sans glisser sur la neige tassée.",
+      "matieres": "NYLON, fausse fourrure",
+      "tags": [
+        "hiver",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0064-BLAN-36",
+          "taille": "36",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0064-BLAN-37",
+          "taille": "37",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0064-BLAN-38",
+          "taille": "38",
+          "couleur": "Blanc",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0064-BLAN-39",
+          "taille": "39",
+          "couleur": "Blanc",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2026-02-11T12:52:00Z"
+    },
+    {
+      "ref": "LL-0004",
+      "nom": "Parka Bivouac",
+      "categorie": "Manteaux",
+      "prix": 179.0,
+      "description": "Toile enduite, coutures étanchées et doublure polaire amovible. Elle reste sèche sous une pluie battante pendant toute une journée de marche.",
+      "matieres": "polyamide enduit, polyester polaire",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0004-KAKI-XS",
+          "taille": "XS",
+          "couleur": "Kaki",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0004-KAKI-S",
+          "taille": "S",
+          "couleur": "Kaki",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0004-KAKI-M",
+          "taille": "M",
+          "couleur": "Kaki",
+          "stock": 5
+        },
+        {
+          "sku": "LL-0004-KAKI-L",
+          "taille": "L",
+          "couleur": "Kaki",
+          "stock": 8
+        }
+      ],
+      "date_ajout": "2024-09-01",
+      "actif": true,
+      "maj": "2026-10-21T10:00:00Z"
+    },
+    {
+      "ref": "LL-0065",
+      "nom": "Derbies Cuir Cérémonie",
+      "categorie": "Chaussures",
+      "prix": 139.0,
+      "description": "Cuir de veau lisse, semelle cuir cousue. À porter avec un costume pour un mariage, un entretien ou une remise de diplôme.",
+      "matieres": "cuir",
+      "tags": [
+        "soirée",
+        "bureau"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0065-NOIR-40",
+          "taille": "40",
+          "couleur": "Noir",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0065-NOIR-41",
+          "taille": "41",
+          "couleur": "Noir",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0065-NOIR-42",
+          "taille": "42",
+          "couleur": "Noir",
+          "stock": 4
+        }
+      ],
+      "date_ajout": "2025-02-08",
+      "actif": true,
+      "maj": "2026-03-12T13:05:00Z"
+    },
+    {
+      "ref": "LL-0066",
+      "nom": "Espadrilles Corde",
+      "categorie": "Chaussures",
+      "prix": "35,00 €",
+      "description": "Toile de coton et semelle en corde tressée. Fraîches et légères pour les journées d'été au bord de l'eau.",
+      "matieres": "coton, JUTE",
+      "tags": [
+        "été"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0066-NATU-36",
+          "taille": "36",
+          "couleur": "Naturel",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0066-NATU-37",
+          "taille": "37",
+          "couleur": "Naturel",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0066-NATU-38",
+          "taille": "38",
+          "couleur": "Naturel",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "15/07/2023",
+      "actif": true,
+      "maj": "2026-04-13T14:18:00Z"
+    },
+    {
+      "ref": "LL-0067",
+      "nom": "Moufles Laine Bouillie",
+      "categorie": "Accessoires",
+      "prix": 29.0,
+      "description": "Laine&nbsp;bouillie doublée de polaire, poignet long.<br>Les doigts restent au chaud pendant la bataille de boules de neige.",
+      "matieres": "laine bouillie, polyester",
+      "tags": [
+        "hiver"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0067-ROUG-TU",
+          "taille": "TU",
+          "couleur": "Rouge",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "2024-12-22",
+      "actif": true,
+      "maj": "2026-05-14T15:31:00Z"
+    },
+    {
+      "ref": "LL-0068",
+      "nom": "Parapluie Canne Automatique",
+      "categorie": "Accessoires",
+      "prix": 39.0,
+      "description": "Ouverture automatique, baleines en fibre de verre qui résistent aux rafales. Il abrite deux personnes sous une grosse averse.",
+      "matieres": "polyester / FIBRE DE VERRE",
+      "tags": [
+        "pluie"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0068-NOIR-TU",
+          "taille": "TU",
+          "couleur": "Noir",
+          "stock": 5
+        }
+      ],
+      "date_ajout": "01/05/2025",
+      "actif": true,
+      "maj": "2026-06-15T16:44:00Z"
+    },
+    {
+      "ref": "LL-0069",
+      "nom": "Portefeuille Cuir Gravé",
+      "categorie": "ACCESSOIRES",
+      "prix": "49,00 €",
+      "description": "Cuir pleine fleur, huit emplacements pour cartes, initiales gravées sur demande. Un cadeau qui dure des années.",
+      "matieres": "cuir",
+      "tags": [],
+      "variantes": [
+        {
+          "sku": "LL-0069-COGN-TU",
+          "taille": "TU",
+          "couleur": "Cognac",
+          "stock": 3
+        }
+      ],
+      "date_ajout": "2023-10-08",
+      "actif": true,
+      "maj": "2026-07-16T17:57:00Z"
+    },
+    {
+      "ref": "LL-0070",
+      "nom": "Maillot Cycliste Respirant",
+      "categorie": "Sport",
+      "prix": 59.0,
+      "description": "Tissu&nbsp;technique qui évacue la transpiration, trois poches dans le dos et bandes réfléchissantes.<br>Pour les sorties à vélo par temps chaud.",
+      "matieres": "polyester",
+      "tags": [
+        "hiver",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0070-BLEU-S",
+          "taille": "S",
+          "couleur": "Bleu ciel",
+          "stock": 1
+        },
+        {
+          "sku": "LL-0070-BLEU-M",
+          "taille": "M",
+          "couleur": "Bleu ciel",
+          "stock": 12
+        },
+        {
+          "sku": "LL-0070-BLEU-L",
+          "taille": "L",
+          "couleur": "Bleu ciel",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0070-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir",
+          "stock": 2
+        },
+        {
+          "sku": "LL-0070-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir",
+          "stock": 6
+        },
+        {
+          "sku": "LL-0070-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "2024-03-15",
+      "actif": true,
+      "maj": "2026-08-17T08:10:00Z"
+    },
+    {
+      "ref": "LL-0071",
+      "nom": "Tenue de Ski de Fond",
+      "categorie": "Sport",
+      "prix": 149.0,
+      "description": "Veste et collant stretch coupe-vent, coutures plates. Pensée pour l'effort sur les pistes de ski de fond des Rousses.",
+      "matieres": "polyester / élasthanne",
+      "tags": [
+        "hiver",
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0071-NOIR-S",
+          "taille": "S",
+          "couleur": "Noir et rouge",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0071-NOIR-M",
+          "taille": "M",
+          "couleur": "Noir et rouge",
+          "stock": 8
+        },
+        {
+          "sku": "LL-0071-NOIR-L",
+          "taille": "L",
+          "couleur": "Noir et rouge",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0071-NOIR-XL",
+          "taille": "XL",
+          "couleur": "Noir et rouge",
+          "stock": 0
+        }
+      ],
+      "date_ajout": "2025-08-22",
+      "actif": true,
+      "maj": "2026-09-18T09:23:00Z"
+    },
+    {
+      "ref": "LL-0072",
+      "nom": "Short de Bain Surf",
+      "categorie": "Sport",
+      "prix": 39.0,
+      "description": "Séchage rapide, cordon de serrage et poche zippée pour la clé. Du surf aux longueurs de piscine.",
+      "matieres": "polyester",
+      "tags": [
+        "sport"
+      ],
+      "variantes": [
+        {
+          "sku": "LL-0072-TURQ-XS",
+          "taille": "XS",
+          "couleur": "Turquoise",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0072-TURQ-S",
+          "taille": "S",
+          "couleur": "Turquoise",
+          "stock": 0
+        },
+        {
+          "sku": "LL-0072-TURQ-M",
+          "taille": "M",
+          "couleur": "Turquoise",
+          "stock": 4
+        },
+        {
+          "sku": "LL-0072-TURQ-L",
+          "taille": "L",
+          "couleur": "Turquoise",
+          "stock": 1
+        }
+      ],
+      "date_ajout": "01/01/2023",
+      "actif": true,
+      "maj": "2026-01-19T10:36:00Z"
+    }
+  ]
+}

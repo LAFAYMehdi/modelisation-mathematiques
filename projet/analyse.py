@@ -30,6 +30,11 @@ def spectre(modele):
         mesuree = np.linalg.norm(modele.A - reconstruit) / np.linalg.norm(modele.A)
         pire = max(pire, abs(mesuree - modele.erreur_relative(k)))
     print(f"Eckart-Young : écart maximal entre erreur mesurée et théorique sur tous les k = {pire:.1e}")
+    # TP1, exercice 4.1 : à partir de quel k stocke-t-on plus que la matrice elle-même ?
+    seuil = n * v / (n + v + 1)
+    k90 = modele.rang_effectif(0.9)
+    print(f"seuil de stockage k* = {seuil:.1f} ; à k = {k90} (90 % de l'énergie) on stocke "
+          f"{k90 * (n + v + 1) / (n * v):.0%} de la matrice : la troncature ne comprime presque rien")
     # rang plein : mêmes résultats que sans SVD
     actifs, _, questions = preparer()
     sans = bilan(evaluer(modele, actifs, questions["questions"], None))
