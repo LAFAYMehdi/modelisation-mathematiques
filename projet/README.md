@@ -36,6 +36,9 @@ poids égaux 8 / 15. Ces 20 questions sont plus faciles que les anciennes (voir 
   ne suffisent pas (détail plus bas).
 - **Spectre presque plat** : il faut k = 56 sur 67 pour garder 90 % de l'énergie, et ce chiffre est stable
   (0,85 ± 0,01 du nombre de produits sur 200 sous-échantillons de 80 %, 0,84 sur le catalogue complet).
+- **Le rang à 90 % de l'énergie est celui du bruit** : en mélangeant les colonnes de la matrice, on trouve k = 57
+  contre 56 ; seules 9 valeurs singulières (2 à 10) dépassent la bande du hasard. Le choix k = 56 est donc une
+  convention, pas une structure découverte (détail plus bas).
 - **Poids appris stables** d'une question retirée à l'autre : description 14,9 (écart-type 0,6), catégorie 2,9
   (0,2), nom 1,1 (0,1), usages 0,9 (0,04). Ce que dit le client se retrouve dans la description.
 - **Choisir sur 16 questions trompe** : mesuré sur des questions jamais vues, le réglage choisi parmi 544 vaut
@@ -76,12 +79,13 @@ python comparaison_bibliotheque.py
 python incertitude.py             # intervalles de confiance, stabilité du rang
 python analyse_apprentissage.py   # poids par champ, seuil du pas (environ 3 minutes)
 python questions_neuves.py        # 20 questions neuves, aucun réglage dessus
+python bruit.py                   # spectre réel contre spectre de colonnes mélangées
 ```
 
 ## Vérifications
 
 ```bash
-python -m unittest discover tests -t . -v    # 34 tests
+python -m unittest discover tests -t . -v    # 35 tests
 cd .. && ruff check                           # lint sévère, aucune remarque
 ```
 
@@ -124,6 +128,15 @@ des coupes. Avec 16 questions, une configuration gagnante sur 16 est surtout une
 - **Théorème vérifié sur mes données.** L'erreur relative de la troncature, lue dans les valeurs singulières jetées,
   coïncide avec l'erreur mesurée en reconstruisant : écart maximal 3,3e-16 sur tous les k (Eckart-Young). Avec
   k = rang plein, le classement ne change pas : une rotation conserve les cosinus entre produits.
+- **Le spectre est-il distinguable du hasard ?** `bruit.py` : en mélangeant chaque mot indépendamment entre les
+  produits (la fréquence de chaque mot est gardée, pas ses cooccurrences) et en recalculant 200 fois, on obtient un
+  spectre presque identique : plus grande valeur singulière 1,64 contre 1,64 [1,62 ; 1,67], et k à 90 % de l'énergie de
+  56 contre 57 [56 ; 57]. Seules les valeurs singulières 2 à 10 dépassent la bande à 95 % du bruit, et de peu (la
+  2e : 1,42 contre 1,30 à 1,40). **Le rang à 90 % de l'énergie (56) est donc le rang du bruit**, pas celui d'une
+  structure : le critère « énergie » que j'ai pris pour fixer k n'a rien de sémantique ici. Il reste de l'ordre de
+  9 directions au-dessus du hasard, ce qui va avec le fait que k = 39 ou 40 fait aussi bien que k = 56, et que
+  k = 10 garde 8 en tête / 13 dans le top 5 sur les anciennes questions et 9 / 15 sur les neuves (calcul fait après
+  coup, à titre d'illustration seulement).
 - **Le prétraitement compte autant que k.** Sans SVD, selon texte, mots vides et racines, on passe de 10 à 12 en
   tête et de 13 à 15 dans le top 5 (`analyse.py`, dernière partie). Retirer les mots vides déplace trois questions
   (2, 4 et 12) dans des sens opposés ; je ne l'ai pas expliqué plus loin.
@@ -171,10 +184,14 @@ fixé les réglages : TF-IDF complet, LSA k = 56 (90 % de l'énergie), poids ég
 |---|---:|---:|
 | TF-IDF complet | 11 / 13 | 13 / 16 |
 | LSA k = 56 | 11 / 14 | 12 / 16 |
+| LSA k = 39 (meilleur k sur les anciennes) | 12 / 15 | 11 / 18 |
 | Poids égaux sur 4 champs | 10 / 14 (hors échantillon) | 8 / 15 |
 | Poids appris sur les 16 anciennes | 11 / 14 (hors échantillon) | 12 / 14 |
 
 (en tête / top 5.) Ce que ça dit :
+- Le k = 39, choisi sur les anciennes questions, ne garde pas son avance en tête (11 contre 12 à 13 ailleurs) mais
+  met la bonne réponse dans le top 5 dix-huit fois sur vingt : un réglage fin sur 16 questions ne se transfère qu'à
+  moitié.
 - Les résultats des anciennes questions **se retrouvent** sur des questions que le réglage n'a jamais vues : le
   TF-IDF simple tient, la SVD ne le bat pas (12 contre 13 en tête), et les poids appris font mieux que les poids
   égaux en tête (12 contre 8).
@@ -252,7 +269,7 @@ n'ai rien réinventé de plus rapide ni de plus juste ; le but est de savoir ce 
 
 | Décision | Alternatives écartées | Raison |
 |---|---|---|
-| k = 56 (90 % de l'énergie) | k réglé sur les questions (39 : 12 / 15), rang plein | décidé avant les mesures ; le réglage fin ne tient pas en validation croisée |
+| k = 56 (90 % de l'énergie) | k réglé sur les questions (39 : 12 / 15), rang plein, k ≈ 10 (valeurs au-dessus du bruit) | décidé avant les mesures, sans regarder les questions ; le réglage fin ne tient pas en validation croisée, et le test du bruit montre que 56 est une convention |
 | TF-IDF avec idf lissé | idf brut | identique à scikit-learn, jamais nul |
 | Poids `exp(θ)`, pénalité 0,1, pas 1,0, 100 itérations | poids de signe libre, pas plus grands | poids positifs ; pas sous le seuil 2/L = 1,39 lu sur la perte ; valeurs fixées avant la mesure hors échantillon |
 | Une question retirée à la fois pour les poids | coupe 8 / 8 | chaque question est jugée par un modèle qui ne l'a jamais vue |
@@ -272,12 +289,13 @@ n'ai rien réinventé de plus rapide ni de plus juste ; le but est de savoir ce 
 | `analyse.py` | spectre, Eckart-Young, question par question, prétraitement ; écrit les figures |
 | `produits_lies.py` | graphe de voisins, PageRank, produits liés → `resultats/produits-lies.csv` |
 | `moindres_carres.py`, `analyse_regression.py` | recherche par régression, descente de gradient, seuil 2/L → `resultats/regression.csv` |
+| `bruit.py` | spectre contre colonnes mélangées → `resultats/bruit.csv` |
 | `questions_neuves.py` | test sur 20 questions neuves → `resultats/questions-neuves.csv` |
 | `duaux.py` | classe `Dual` (dérivation automatique) |
 | `apprentissage.py`, `analyse_apprentissage.py` | poids par champ appris par gradient, seuil du pas, hors échantillon → `resultats/poids-appris.csv` |
 | `comparaison_bibliotheque.py` | mon TF-IDF et ma SVD contre scikit-learn |
 | `data/` | le catalogue et les 16 questions, copiés de mon projet R5.10, et les 20 questions neuves |
-| `tests/` | 34 tests `unittest` |
+| `tests/` | 35 tests `unittest` |
 | `resultats/` | sorties (`*.sortie.txt`) et CSV ; `reference-mpnet.csv` copié de `R5.10/mesures/resultats/qualite-mpnet-simple.json` |
 | `figures/` | spectre, qualité selon k |
 
@@ -312,7 +330,7 @@ sévère, des README découpés. Ce qui a été vérifié :
   collaient pas au premier essai et ont été corrigés ;
 - les chiffres de tous les README, relus un par un contre les sorties des scripts : plusieurs phrases fausses ont été
   corrigées (le meilleur k, le contenu de la question 1, les produits les plus centraux) ;
-- 34 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
+- 35 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
 - le dépôt entier relancé depuis une archive dans un dossier neuf, sur deux machines (Linux x86 et macOS ARM).
 
 Le sujet, la question posée à la SVD, la comparaison à mon propre projet R5.10 et les limites sont les miens.

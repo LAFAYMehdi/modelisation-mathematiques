@@ -16,6 +16,7 @@ from scipy.stats import binomtest
 PAS = 1.0
 ITERATIONS = 100
 K_ENERGIE = 56
+K_CHOISI = 39   # meilleur k vu sur les 16 anciennes questions, testé ici sur des questions jamais vues
 
 
 def questions_neuves():
@@ -44,7 +45,9 @@ def principal():
     neuves = questions_neuves()
     anciennes = preparer("simple")[2]["questions"]
     resultats = {}
-    for nom, k in [("TF-IDF complet", None), (f"LSA k = {K_ENERGIE}", K_ENERGIE)]:
+    methodes = [("TF-IDF complet", None), (f"LSA k = {K_ENERGIE}", K_ENERGIE),
+                (f"LSA k = {K_CHOISI}", K_CHOISI)]
+    for nom, k in methodes:
         resultats[nom] = [ligne["rang"] for ligne in evaluer(modele, actifs, neuves, k)]
         anciens = evaluer(modele, actifs, anciennes, k)
         print(f"{nom:24s} 16 anciennes : {bilan(anciens)['en_tete']} / {bilan(anciens)['top_5']}", end="   ")

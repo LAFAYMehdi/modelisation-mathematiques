@@ -1,0 +1,6 @@
+200 mélanges de colonnes, bande à 95 % par indice de valeur singulière
+valeurs singulières réelles au-dessus de la bande : 9 sur 67
+réelles au-dessous de la bande : 37
+plus grande : réelle 1.64, mélangées 1.64 [1.62 ; 1.67]
+plus petite : réelle 0.68, mélangées 0.73 [0.69 ; 0.75]
+k à 90 % de l'énergie : réel 56, mélangé 57 [56 ; 57]

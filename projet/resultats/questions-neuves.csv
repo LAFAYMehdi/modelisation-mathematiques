@@ -1,21 +1,21 @@
-id,question,TF-IDF complet,LSA k = 56,poids égaux,poids appris
-101,"un cadeau pour les 40 ans de mon père, il aime les belles choses qui durent",2,2,3,3
-102,des chaussures pour marcher dans la neige sans glisser,1,1,3,1
-103,"je suis invitée à un mariage en été, je cherche une tenue",1,1,0,1
-104,quelque chose pour courir sur des chemins de montagne boueux,1,1,1,1
-105,"je roule à vélo le soir, je veux être bien visible",1,1,2,1
-106,un vêtement solide pour bricoler et jardiner sans craindre de l'abîmer,0,0,0,0
-107,"des chaussures confortables, je reste debout toute la journée au travail",1,2,3,1
-108,mes enfants veulent jouer dehors sous la pluie sans avoir les pieds mouillés,0,0,1,0
-109,me protéger du soleil quand il fait très chaud sur la plage,2,2,2,0
-110,quelque chose de très confortable pour ne rien faire à la maison le dimanche,1,1,1,1
-111,un haut fin et chic à porter sous une veste de costume pour un dîner,0,0,2,0
-112,de quoi me couvrir le cou quand il fait froid le matin,1,1,1,1
-113,"je fais des longueurs à la piscine, que dois-je porter",1,1,1,1
-114,une chemise fraîche pour mes vacances au bord de la Méditerranée,1,1,1,1
-115,un sac pour emporter mon ordinateur portable au bureau,1,1,0,1
-116,un vêtement que je peux plier dans ma poche si le temps change,4,3,0,0
-117,"je vais skier toute la journée, il faut que je reste au chaud et au sec",0,0,0,0
-118,un pantalon élégant pour une présentation importante devant des clients,1,1,1,1
-119,des sandales pour me promener dans une ville du sud en été,1,1,2,1
-120,un pantalon qui se transforme quand il fait chaud pendant ma randonnée,1,1,1,2
+id,question,TF-IDF complet,LSA k = 56,LSA k = 39,poids égaux,poids appris
+101,"un cadeau pour les 40 ans de mon père, il aime les belles choses qui durent",2,2,2,3,3
+102,des chaussures pour marcher dans la neige sans glisser,1,1,1,3,1
+103,"je suis invitée à un mariage en été, je cherche une tenue",1,1,1,0,1
+104,quelque chose pour courir sur des chemins de montagne boueux,1,1,1,1,1
+105,"je roule à vélo le soir, je veux être bien visible",1,1,1,2,1
+106,un vêtement solide pour bricoler et jardiner sans craindre de l'abîmer,0,0,0,0,0
+107,"des chaussures confortables, je reste debout toute la journée au travail",1,2,1,3,1
+108,mes enfants veulent jouer dehors sous la pluie sans avoir les pieds mouillés,0,0,4,1,0
+109,me protéger du soleil quand il fait très chaud sur la plage,2,2,3,2,0
+110,quelque chose de très confortable pour ne rien faire à la maison le dimanche,1,1,1,1,1
+111,un haut fin et chic à porter sous une veste de costume pour un dîner,0,0,5,2,0
+112,de quoi me couvrir le cou quand il fait froid le matin,1,1,1,1,1
+113,"je fais des longueurs à la piscine, que dois-je porter",1,1,1,1,1
+114,une chemise fraîche pour mes vacances au bord de la Méditerranée,1,1,2,1,1
+115,un sac pour emporter mon ordinateur portable au bureau,1,1,1,0,1
+116,un vêtement que je peux plier dans ma poche si le temps change,4,3,2,0,0
+117,"je vais skier toute la journée, il faut que je reste au chaud et au sec",0,0,0,0,0
+118,un pantalon élégant pour une présentation importante devant des clients,1,1,1,1,1
+119,des sandales pour me promener dans une ville du sud en été,1,1,1,2,1
+120,un pantalon qui se transforme quand il fait chaud pendant ma randonnée,1,1,2,1,2

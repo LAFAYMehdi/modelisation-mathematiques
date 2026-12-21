@@ -5,6 +5,7 @@ import unittest
 import duaux
 import numpy as np
 from apprentissage import CHAMPS, entrainer, gradient_perte, perte, rang_avec_poids, valeur_perte
+from bruit import valeurs_singulieres_melangees
 from catalogue import charger_produits, charger_questions
 from questions_neuves import questions_neuves
 
@@ -85,3 +86,12 @@ class TestQuestionsNeuves(unittest.TestCase):
     def test_aucune_question_neuve_dans_les_anciennes(self):
         anciennes = {q["q"] for q in charger_questions()["questions"]}
         self.assertFalse(anciennes & {q["q"] for q in questions_neuves()})
+
+
+class TestBruit(unittest.TestCase):
+    def test_melange_renvoie_une_valeur_singuliere_par_colonne(self):
+        matrice = np.array([[3.0, 0.0, 1.0], [0.0, 2.0, 1.0], [1.0, 1.0, 0.0], [0.0, 0.0, 2.0]])
+        rng = np.random.default_rng(0)
+        valeurs = valeurs_singulieres_melangees(matrice, rng)
+        self.assertEqual(len(valeurs), 3)
+        self.assertTrue(np.all(valeurs >= 0))

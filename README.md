@@ -15,13 +15,13 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Projet : TF-IDF sans SVD, sur mes 16 questions | 11 en tête, 13 dans le top 5 (mpnet, R5.10 : 12 et 16) |
 | Projet : meilleure des 544 configurations, sur les 16 questions | 13 en tête, 14 dans le top 5, **trop flatteur** |
 | Projet : même choix, mesuré sur des questions jamais vues (validation croisée, 12 870 coupes) | 11,6 sur 16, contre 12,0 sans aucun réglage et 14,0 pour mpnet |
-| Projet : spectre de la matrice du catalogue | presque plat (rapport 2,4) : il faut k = 56 pour 90 % de l'énergie |
+| Projet : spectre de la matrice du catalogue | presque plat (rapport 2,4) : il faut k = 56 pour 90 % de l'énergie, et c'est le rang du bruit (colonnes mélangées : 57) |
 | Projet : mon TF-IDF et ma SVD contre scikit-learn | écart de 1e-16 à 7e-15, qualité identique |
 | Projet : régression résolue par descente de gradient | seuil de pas 2/L retrouvé, mais ne bat pas le cosinus |
 | Projet : poids des champs appris par gradient (nombres duaux), une question retirée à la fois | 11 en tête, 14 dans le top 5 (poids égaux : 10 et 14) ; poids stables ; seuil de pas 2/L = 1,39 retrouvé |
 | Projet : écart à mpnet, bootstrap et test des signes | pas de différence démontrable (IC à 95 % [−0,69 ; +0,19], p = 0,73) |
 | Projet : 20 questions neuves, aucun réglage dessus | TF-IDF 13 en tête / 16 dans le top 5 ; poids appris 12 / 14 ; poids égaux 8 / 15 (questions plus faciles, voir `projet/README.md`) |
-| Tests | 34 tests `unittest`, tous verts |
+| Tests | 35 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 
 Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : presque,
@@ -39,7 +39,7 @@ l'écart à mpnet n'est pas démontrable sur un si petit jeu. Détail, limites e
   tp/                    tp1_matrice_svd.py, tp2_marche_aleatoire.py, tp3_gradient_bifurcation.py, *.sortie.txt, README.md
   projet/                catalogue.py, lsa.py, evaluer.py, validation_croisee.py, analyse.py, produits_lies.py,
                          moindres_carres.py, analyse_regression.py, comparaison_bibliotheque.py,
-                         duaux.py, apprentissage.py, analyse_apprentissage.py, incertitude.py, questions_neuves.py,
+                         duaux.py, apprentissage.py, analyse_apprentissage.py, incertitude.py, questions_neuves.py, bruit.py,
                          tests/, resultats/, figures/, data/ (catalogue et questions de R5.10), README.md
 ```
 
@@ -59,7 +59,7 @@ cd projet   # les données (projet/data/) sont dans le dépôt
 python evaluer.py && python validation_croisee.py && python analyse.py && python produits_lies.py
 python analyse_regression.py && python comparaison_bibliotheque.py && python incertitude.py
 python analyse_apprentissage.py   # environ 3 minutes
-python questions_neuves.py
+python questions_neuves.py && python bruit.py
 python -m unittest discover tests -t . -v
 ```
 
@@ -91,7 +91,7 @@ en français, comme les énoncés.
 | MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
 
 Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
-les neuf scripts du projet et les 34 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
+les dix scripts du projet et les 35 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
 validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
 le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
 seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
