@@ -12,7 +12,20 @@ Réponse : presque, mais pas grâce à la SVD. Un TF-IDF écrit à la main fait 
 n'ajoute qu'une question dans le top 5, parce que le spectre du catalogue est presque plat. Ce qui apporte plus,
 c'est d'apprendre le poids de chaque champ de la fiche, et même ce gain reste dans le bruit sur 16 questions.
 
-## En bref
+## Deux parties
+
+| Partie | Données | Question | README |
+|---|---|---|---|
+| **A** : ce fichier | catalogue Lin & Laine (67 produits, 16 + 20 questions), repris de R5.10 | la SVD retrouve-t-elle ce que mpnet retrouve ? | ici |
+| **B** : `wiimote/` | **2 569 annonces Leboncoin et Vinted que j'ai collectées moi-même** avec ma veille Wiimote, étiquetées par la lecture de leurs photos | le texte d'une annonce prédit-il ce que montrent ses photos, et combien de lectures de photos peut-on éviter ? | [`wiimote/README.md`](wiimote/README.md) |
+
+La partie B est la plus ambitieuse : données réelles, bruitées, déséquilibrées (6,4 % de vraies Plus), mêmes outils
+(TF-IDF, SVD, régression, duaux, seuil du pas) et mêmes précautions (validation hors échantillon, hyperparamètres
+choisis à l'intérieur des plis). Résultat : texte seul AUC 0,86 ; **avec prix et site, AUC 0,93 et 65 % des annonces
+écartées sans lire leurs photos, en gardant 95 % des vraies Plus** ; la SVD n'aide toujours pas, mais son spectre a
+ici une vraie structure (39 valeurs au-dessus du bruit, contre 9 pour le catalogue).
+
+## En bref (partie A)
 
 Texte « simple » (nom, catégorie, description), comme dans R5.10. Chiffres tirés de `resultats/`.
 
@@ -85,7 +98,7 @@ python bruit.py                   # spectre réel contre spectre de colonnes mé
 ## Vérifications
 
 ```bash
-python -m unittest discover tests -t . -v    # 35 tests
+python -m unittest discover tests -t . -v    # 45 tests
 cd .. && ruff check                           # lint sévère, aucune remarque
 ```
 
@@ -295,9 +308,10 @@ n'ai rien réinventé de plus rapide ni de plus juste ; le but est de savoir ce 
 | `apprentissage.py`, `analyse_apprentissage.py` | poids par champ appris par gradient, seuil du pas, hors échantillon → `resultats/poids-appris.csv` |
 | `comparaison_bibliotheque.py` | mon TF-IDF et ma SVD contre scikit-learn |
 | `data/` | le catalogue et les 16 questions, copiés de mon projet R5.10, et les 20 questions neuves |
-| `tests/` | 35 tests `unittest` |
+| `tests/` | 45 tests `unittest` |
 | `resultats/` | sorties (`*.sortie.txt`) et CSV ; `reference-mpnet.csv` copié de `R5.10/mesures/resultats/qualite-mpnet-simple.json` |
 | `figures/` | spectre, qualité selon k |
+| `wiimote/`, `donnees_publiques/`, `resultats_wiimote/` | partie B : voir [`wiimote/README.md`](wiimote/README.md) |
 
 ## Contexte
 
@@ -330,7 +344,7 @@ sévère, des README découpés. Ce qui a été vérifié :
   collaient pas au premier essai et ont été corrigés ;
 - les chiffres de tous les README, relus un par un contre les sorties des scripts : plusieurs phrases fausses ont été
   corrigées (le meilleur k, le contenu de la question 1, les produits les plus centraux) ;
-- 35 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
+- 45 tests, dont un qui a trouvé le bug des mots vides et un test mal écrit, corrigé ;
 - le dépôt entier relancé depuis une archive dans un dossier neuf, sur deux machines (Linux x86 et macOS ARM).
 
 Le sujet, la question posée à la SVD, la comparaison à mon propre projet R5.10 et les limites sont les miens.

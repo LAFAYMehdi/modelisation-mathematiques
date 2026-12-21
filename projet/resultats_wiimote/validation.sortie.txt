@@ -1,0 +1,33 @@
+répétition 0 pli 0 : tfidf_complet AUC 0.826 / écarté 0.34, svd_k_choisi AUC 0.822 / écarté 0.33, titre_seul AUC 0.777 / écarté 0.17, tfidf_prix_site AUC 0.930 / écarté 0.65
+répétition 0 pli 1 : tfidf_complet AUC 0.873 / écarté 0.31, svd_k_choisi AUC 0.870 / écarté 0.30, titre_seul AUC 0.794 / écarté 0.18, tfidf_prix_site AUC 0.941 / écarté 0.73
+répétition 0 pli 2 : tfidf_complet AUC 0.809 / écarté 0.24, svd_k_choisi AUC 0.799 / écarté 0.25, titre_seul AUC 0.838 / écarté 0.37, tfidf_prix_site AUC 0.901 / écarté 0.50
+répétition 0 pli 3 : tfidf_complet AUC 0.861 / écarté 0.31, svd_k_choisi AUC 0.855 / écarté 0.34, titre_seul AUC 0.805 / écarté 0.39, tfidf_prix_site AUC 0.920 / écarté 0.66
+répétition 0 pli 4 : tfidf_complet AUC 0.903 / écarté 0.53, svd_k_choisi AUC 0.899 / écarté 0.50, titre_seul AUC 0.889 / écarté 0.41, tfidf_prix_site AUC 0.948 / écarté 0.72
+répétition 1 pli 0 : tfidf_complet AUC 0.896 / écarté 0.45, svd_k_choisi AUC 0.892 / écarté 0.43, titre_seul AUC 0.878 / écarté 0.32, tfidf_prix_site AUC 0.928 / écarté 0.53
+répétition 1 pli 1 : tfidf_complet AUC 0.846 / écarté 0.17, svd_k_choisi AUC 0.841 / écarté 0.15, titre_seul AUC 0.809 / écarté 0.28, tfidf_prix_site AUC 0.918 / écarté 0.51
+répétition 1 pli 2 : tfidf_complet AUC 0.865 / écarté 0.44, svd_k_choisi AUC 0.860 / écarté 0.46, titre_seul AUC 0.798 / écarté 0.18, tfidf_prix_site AUC 0.941 / écarté 0.74
+répétition 1 pli 3 : tfidf_complet AUC 0.849 / écarté 0.36, svd_k_choisi AUC 0.859 / écarté 0.35, titre_seul AUC 0.784 / écarté 0.10, tfidf_prix_site AUC 0.925 / écarté 0.71
+répétition 1 pli 4 : tfidf_complet AUC 0.848 / écarté 0.29, svd_k_choisi AUC 0.841 / écarté 0.28, titre_seul AUC 0.831 / écarté 0.39, tfidf_prix_site AUC 0.956 / écarté 0.80
+répétition 2 pli 0 : tfidf_complet AUC 0.853 / écarté 0.41, svd_k_choisi AUC 0.853 / écarté 0.36, titre_seul AUC 0.871 / écarté 0.36, tfidf_prix_site AUC 0.933 / écarté 0.67
+répétition 2 pli 1 : tfidf_complet AUC 0.856 / écarté 0.46, svd_k_choisi AUC 0.867 / écarté 0.48, titre_seul AUC 0.844 / écarté 0.28, tfidf_prix_site AUC 0.926 / écarté 0.71
+répétition 2 pli 2 : tfidf_complet AUC 0.869 / écarté 0.34, svd_k_choisi AUC 0.865 / écarté 0.33, titre_seul AUC 0.857 / écarté 0.23, tfidf_prix_site AUC 0.927 / écarté 0.67
+répétition 2 pli 3 : tfidf_complet AUC 0.790 / écarté 0.20, svd_k_choisi AUC 0.784 / écarté 0.19, titre_seul AUC 0.779 / écarté 0.26, tfidf_prix_site AUC 0.922 / écarté 0.71
+répétition 2 pli 4 : tfidf_complet AUC 0.872 / écarté 0.32, svd_k_choisi AUC 0.867 / écarté 0.30, titre_seul AUC 0.808 / écarté 0.19, tfidf_prix_site AUC 0.928 / écarté 0.52
+répétition 3 pli 0 : tfidf_complet AUC 0.858 / écarté 0.43, svd_k_choisi AUC 0.852 / écarté 0.45, titre_seul AUC 0.821 / écarté 0.14, tfidf_prix_site AUC 0.937 / écarté 0.73
+répétition 3 pli 1 : tfidf_complet AUC 0.847 / écarté 0.18, svd_k_choisi AUC 0.842 / écarté 0.17, titre_seul AUC 0.866 / écarté 0.34, tfidf_prix_site AUC 0.937 / écarté 0.66
+répétition 3 pli 2 : tfidf_complet AUC 0.865 / écarté 0.54, svd_k_choisi AUC 0.863 / écarté 0.44, titre_seul AUC 0.801 / écarté 0.12, tfidf_prix_site AUC 0.919 / écarté 0.62
+répétition 3 pli 3 : tfidf_complet AUC 0.842 / écarté 0.36, svd_k_choisi AUC 0.833 / écarté 0.34, titre_seul AUC 0.831 / écarté 0.28, tfidf_prix_site AUC 0.912 / écarté 0.61
+répétition 3 pli 4 : tfidf_complet AUC 0.866 / écarté 0.18, svd_k_choisi AUC 0.857 / écarté 0.22, titre_seul AUC 0.836 / écarté 0.23, tfidf_prix_site AUC 0.936 / écarté 0.58
+répétition 4 pli 0 : tfidf_complet AUC 0.865 / écarté 0.51, svd_k_choisi AUC 0.861 / écarté 0.50, titre_seul AUC 0.807 / écarté 0.19, tfidf_prix_site AUC 0.942 / écarté 0.73
+répétition 4 pli 1 : tfidf_complet AUC 0.879 / écarté 0.29, svd_k_choisi AUC 0.873 / écarté 0.27, titre_seul AUC 0.838 / écarté 0.31, tfidf_prix_site AUC 0.882 / écarté 0.17
+répétition 4 pli 2 : tfidf_complet AUC 0.832 / écarté 0.38, svd_k_choisi AUC 0.832 / écarté 0.39, titre_seul AUC 0.796 / écarté 0.14, tfidf_prix_site AUC 0.928 / écarté 0.71
+répétition 4 pli 3 : tfidf_complet AUC 0.902 / écarté 0.37, svd_k_choisi AUC 0.894 / écarté 0.20, titre_seul AUC 0.882 / écarté 0.32, tfidf_prix_site AUC 0.957 / écarté 0.72
+répétition 4 pli 4 : tfidf_complet AUC 0.851 / écarté 0.44, svd_k_choisi AUC 0.838 / écarté 0.38, titre_seul AUC 0.797 / écarté 0.11, tfidf_prix_site AUC 0.954 / écarté 0.81
+
+2569 annonces, 164 vraies Plus (6.4%)
+règle maison (titre avec plus / motion / inside) : rappel 0.26, précision 0.60, écarte 0.97 des annonces
+svd_k_choisi     AUC 0.853 ± 0.026   part écartée à rappel 95 % : 0.34 ± 0.10   (25 plis)
+tfidf_complet    AUC 0.857 ± 0.025   part écartée à rappel 95 % : 0.35 ± 0.11   (25 plis)
+tfidf_prix_site  AUC 0.930 ± 0.016   part écartée à rappel 95 % : 0.65 ± 0.13   (25 plis)
+titre_seul       AUC 0.826 ± 0.033   part écartée à rappel 95 % : 0.25 ± 0.10   (25 plis)
+rang k choisi à l'intérieur des plis : {160: 4, 320: 21}

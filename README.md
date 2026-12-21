@@ -5,7 +5,7 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Dossier | Contenu | README |
 |---|---|---|
 | `tp/` | mes solutions aux trois TP (un script par séance, avec la sortie obtenue) et trois essais en plus de l'énoncé | [`tp/README.md`](tp/README.md) |
-| `projet/` | mon projet : retrouver les produits de mon site Lin & Laine par SVD, sans réseau de neurones, et le comparer à ma solution du projet R5.10 | [`projet/README.md`](projet/README.md) |
+| `projet/` | mon projet en deux parties : (A) retrouver les produits de mon site Lin & Laine par SVD, sans réseau de neurones, et le comparer à R5.10 ; (B) **prédire, depuis le texte de 2 569 annonces que j'ai collectées, ce que montrent leurs photos** | [`projet/README.md`](projet/README.md), [`projet/wiimote/README.md`](projet/wiimote/README.md) |
 
 ## En bref
 
@@ -21,7 +21,8 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Projet : poids des champs appris par gradient (nombres duaux), une question retirée à la fois | 11 en tête, 14 dans le top 5 (poids égaux : 10 et 14) ; poids stables ; seuil de pas 2/L = 1,39 retrouvé |
 | Projet : écart à mpnet, bootstrap et test des signes | pas de différence démontrable (IC à 95 % [−0,69 ; +0,19], p = 0,73) |
 | Projet : 20 questions neuves, aucun réglage dessus | TF-IDF 13 en tête / 16 dans le top 5 ; poids appris 12 / 14 ; poids égaux 8 / 15 (questions plus faciles, voir `projet/README.md`) |
-| Tests | 35 tests `unittest`, tous verts |
+| Projet partie B : 2 569 annonces réelles (Leboncoin, Vinted), validation 5 × 5 plis | texte seul AUC 0,86 ; avec prix et site AUC 0,93, 65 % des annonces écartées à rappel 95 % ; descente : seuil 2/L sûr mais 4,3 fois trop prudent |
+| Tests | 45 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 
 Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : presque,
@@ -91,7 +92,7 @@ en français, comme les énoncés.
 | MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
 
 Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
-les dix scripts du projet et les 35 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
+les dix scripts du projet et les 45 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
 validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
 le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
 seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026

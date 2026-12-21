@@ -1,0 +1,8 @@
+164 vraies Plus sur 2569 annonces (6.4%), lambda = 0.0001
+mots qui font monter le score : inside (+5.6) rouge (+4.1) motion (+4.1) bleue (+3.6) integre (+3.6) 25e (+3.6) 25 (+3.4) motionplu (+3.4) mini (+3.3) remote (+3.3) wiimote (+2.8) prete (+2.7)
+mots qui le font baisser      : neuf (-2.1) ni (-1.9) jamai (-1.7) 10 (-1.6) origine (-1.5) sport (-1.5) telecomando (-1.4) gamecube (-1.4) para (-1.4) lot (-1.4) blanc (-1.4) fit (-1.4)
+
+prix médian : vraies Plus 25.0 €, autres 11.0 €
+LBC : 1286 annonces, 9.2% de vraies Plus
+VIN : 1283 annonces, 3.6% de vraies Plus
+AUC du prix seul (plus c'est cher, plus c'est une Plus) : 0.827

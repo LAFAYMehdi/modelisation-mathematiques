@@ -1,0 +1,12 @@
+2569 annonces, 2296 mots, 20 mélanges de colonnes
+valeurs singulières : 1re 16.01, 10e 4.83, 50e 2.84, dernière 0.00
+au-dessus de la bande du hasard parmi les 100 premières : 39 (la dernière à l'indice 44)
+k à 90 % de l'énergie : réel 586, mélangé 698 [694 ; 702]
+
+thèmes (mots les plus lourds, signe du vecteur choisi pour que la somme soit positive) :
+  1 (valeur singulière 16.01) : wii manette nintendo console etat accessoire bon jeu
+  2 (valeur singulière 8.74) : console salon modele produit type marque cette information
+  3 (valeur singulière 7.31) : mando para wii per telecomando con e accesorio
+  4 (valeur singulière 6.91) : lot accessoire jeu 2 1 volant sport raquette
+  5 (valeur singulière 6.48) : per telecomando e console di in accessori da
+  6 (valeur singulière 6.27) : per telecomando accessoire e couleur type produit marque

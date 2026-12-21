@@ -1,0 +1,21 @@
+=== Gradient écrit à la main contre nombres duaux (40 annonces, 6 mots les plus fréquents)
+écart maximal sur les 7 coordonnées : 2.2e-16
+
+=== Ma descente à pas 1/L contre L-BFGS (lambda = 0.001, 2569 annonces)
+L = 0.2701, conditionnement L / lambda = 270
+descente : 2646 itérations, perte 0.195938
+L-BFGS : 17 itérations, perte 0.195938
+écart des pertes : 1.9e-07
+
+Courbure au minimum : 0.0629 (L en vaut 4.3 fois plus)
+seuil de stabilité au minimum 2 / lambda_max(H*) = 31.8, soit 8.6 / L
+
+=== Seuil du pas (20 000 itérations au plus), pas = facteur / L
+facteur   perte finale   verdict
+  1.0       0.195938   converge (2646 itérations)
+  2.0       0.195938   converge (1321 itérations)
+  3.0       0.195938   converge (880 itérations)
+  5.0       0.195938   converge (526 itérations)
+ 10.0       0.218746   ne converge pas
+ 20.0       1.397100   ne converge pas
+ 50.0       4.515539   ne converge pas
