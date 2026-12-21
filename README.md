@@ -11,7 +11,7 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 parties qui utilisent les mêmes outils du module (SVD, TF-IDF, descente de gradient, nombres duaux) : (A) retrouver
 des produits sans réseau de neurones, (B) prédire, depuis le texte d'annonces réelles, ce que montrent leurs photos.
 Lire d'abord le tableau « En bref » ci-dessous, puis les limites dans
-`projet/README.md` et `projet/wiimote/README.md`. Ce qui est repris du cours est dans [`SOURCES.md`](SOURCES.md).
+`projet/README.md` et `projet/wiimote/README.md`. Ce qui est repris du cours est dans [`SOURCES.md`](SOURCES.md) ; la licence du dépôt (CC BY-NC-SA 4.0, comme le cours) aussi.
 
 ## En bref
 

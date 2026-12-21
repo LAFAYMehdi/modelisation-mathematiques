@@ -2,6 +2,13 @@
 
 Complète le [README principal](README.md). Auteur : Mehdi Lafay.
 
+## Licence
+
+Ce dépôt reprend et adapte du code du cours de Christophe Guyeux, publié sous licence **CC BY-NC-SA 4.0**
+(attribution, pas d'usage commercial, partage dans les mêmes conditions). Le dépôt entier est donc publié sous la même
+licence : texte complet dans [`LICENSE`](LICENSE), résumé sur <https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr>.
+Les adaptations sont indiquées fichier par fichier dans les tableaux ci-dessous.
+
 ## Le cours de Christophe Guyeux
 
 Les trois énoncés de TP et la grille d'évaluation viennent du cours de Christophe Guyeux (IUT Nord Franche-Comté),
