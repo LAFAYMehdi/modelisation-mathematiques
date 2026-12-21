@@ -1,0 +1,6 @@
+=== Écart à mpnet, score par question (2 en tête, 1 top 5, 0 raté), 16 questions
+TF-IDF complet         écart moyen -0.25 par question, IC 95 % [-0.69 ; +0.19], 3 mieux / 5 moins bien, test des signes p = 0.73
+LSA k = 56             écart moyen -0.19 par question, IC 95 % [-0.56 ; +0.19], 3 mieux / 5 moins bien, test des signes p = 0.73
+LSA k = 39             écart moyen -0.06 par question, IC 95 % [-0.38 ; +0.25], 3 mieux / 4 moins bien, test des signes p = 1.00
+
+k à 90 % de l'énergie, en part du nombre de produits : 0.85 ± 0.01 (200 sous-échantillons de 80 %), complet : 0.84

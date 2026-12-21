@@ -1,0 +1,4 @@
+methode,ecart_moyen,ic95_bas,ic95_haut,mieux,moins_bien,p_signes
+TF-IDF complet,-0.250,-0.688,0.188,3,5,0.727
+LSA k = 56,-0.188,-0.562,0.188,3,5,0.727
+LSA k = 39,-0.062,-0.375,0.250,3,4,1.000

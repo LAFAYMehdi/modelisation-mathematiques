@@ -18,11 +18,14 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 | Projet : spectre de la matrice du catalogue | presque plat (rapport 2,4) : il faut k = 56 pour 90 % de l'énergie |
 | Projet : mon TF-IDF et ma SVD contre scikit-learn | écart de 1e-16 à 7e-15, qualité identique |
 | Projet : régression résolue par descente de gradient | seuil de pas 2/L retrouvé, mais ne bat pas le cosinus |
-| Tests | 23 tests `unittest`, tous verts |
+| Projet : poids des champs appris par gradient (nombres duaux), une question retirée à la fois | 11 en tête, 14 dans le top 5 (poids égaux : 10 et 14) ; poids stables ; seuil de pas 2/L = 1,39 retrouvé |
+| Projet : écart à mpnet, bootstrap et test des signes | pas de différence démontrable (IC à 95 % [−0,69 ; +0,19], p = 0,73) |
+| Tests | 32 tests `unittest`, tous verts |
 | Lint | Ruff sévère, 0 remarque, aucune exception dans le code |
 
-Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : non,
-et la valeur de k ne se règle pas sur 16 questions sans se tromper. Détail, limites et corrections dans
+Question du projet : la SVD suffit-elle à retrouver ce que mon modèle d'embedding retrouvait ? Réponse : presque,
+mais pas grâce à la SVD (spectre plat) ; la valeur de k ne se règle pas sur 16 questions sans se tromper, et
+l'écart à mpnet n'est pas démontrable sur un si petit jeu. Détail, limites et corrections dans
 [`projet/README.md`](projet/README.md).
 
 ## Arborescence
@@ -35,6 +38,7 @@ et la valeur de k ne se règle pas sur 16 questions sans se tromper. Détail, li
   tp/                    tp1_matrice_svd.py, tp2_marche_aleatoire.py, tp3_gradient_bifurcation.py, *.sortie.txt, README.md
   projet/                catalogue.py, lsa.py, evaluer.py, validation_croisee.py, analyse.py, produits_lies.py,
                          moindres_carres.py, analyse_regression.py, comparaison_bibliotheque.py,
+                         duaux.py, apprentissage.py, analyse_apprentissage.py, incertitude.py,
                          tests/, resultats/, figures/, data/ (catalogue et questions de R5.10), README.md
 ```
 
@@ -52,7 +56,8 @@ python tp/tp3_gradient_bifurcation.py
 
 cd projet   # les données (projet/data/) sont dans le dépôt
 python evaluer.py && python validation_croisee.py && python analyse.py && python produits_lies.py
-python analyse_regression.py && python comparaison_bibliotheque.py
+python analyse_regression.py && python comparaison_bibliotheque.py && python incertitude.py
+python analyse_apprentissage.py   # environ 3 minutes
 python -m unittest discover tests -t . -v
 ```
 
