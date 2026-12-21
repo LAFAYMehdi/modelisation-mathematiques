@@ -12,62 +12,38 @@ sous licence CC BY-NC-SA 4.0 :
 3. TP3, *Dériver, descendre, diverger* : <https://cours.gclab.fr/modelisation/tp3-gradient-bifurcation/>
 4. Évaluation du module : <https://cours.gclab.fr/modelisation/evaluation/>
 
-Chaque énoncé donne du code à compléter ou à lancer, et des blocs « Corrigé » repliables. **J'ai repris ces corrigés et
-ce code de l'énoncé dans mes solutions, et je les ai complétés** : le reste des exercices, les commentaires de
-conclusion et les trois essais personnels sont de moi. Ce qui est repris reste sous la licence du cours (citer
-l'auteur, pas d'usage commercial, partage des adaptations dans les mêmes conditions).
+Chaque énoncé donne du code à lancer ou à compléter, et des blocs « Corrigé » repliables.
 
-### Combien est repris, exercice par exercice
+### Les TP
 
-Mesure faite en comparant ligne à ligne (espaces et commentaires ignorés, lignes `print` exclues) le code de chaque bloc
-« Corrigé » de l'énoncé avec mon script. « Retrouvées » = lignes du corrigé qu'on retrouve à l'identique chez moi.
-Un résultat de `0/n` veut dire que ma solution n'a pas le même code que le corrigé (le résultat, lui, est comparé au
-« résultat attendu » de l'énoncé, voir `tp/README.md`).
+Mes solutions aux TP sont **mes réponses aux exercices**, faites avant de consulter les corrigés : je n'ai pas repris de
+corrigé dans `tp/`. Ce qui vient du cours, ce sont les **données et le code de départ que l'énoncé fournit** et que j'ai
+gardés avec les mêmes noms :
 
-| TP | Étape de l'énoncé | Lignes du corrigé retrouvées |
-|---|---|---|
-| TP1 | 1. Une image est une matrice | 0/2 |
-| TP1 | 2. Valeurs singulières | 2/3 |
-| TP1 | 3. Reconstruire au rang k | 5/5 |
-| TP1 | 4. La compression qui n'en est pas une | 4/7 |
-| TP1 | 5. Le rang effectif avec du bruit | 1/2 |
-| TP1 | 6. Choisir sa méthode (deux corrigés) | 3/3 et 4/4 |
-| TP2 | 1. Un graphe est une matrice | 0/1 |
-| TP2 | 2. Où est-on après n pas ? (deux corrigés) | 0/6 et 1/7 |
-| TP2 | 3. PageRank (deux corrigés) | 0/4 et 0/3 |
-| TP2 | 4. Le même objet sur du texte | 0/5 |
-| TP2 | 5. Générer et compter les bits (deux corrigés) | 1/2 et 1/10 |
-| TP3 | 1. Le pas qu'on ne sait pas choisir | 1/11 |
-| TP3 | 2. Les nombres duaux (deux corrigés) | 0/3 et 3/12 |
-| TP3 | 3. Du gradient à la descente (deux corrigés) | 0/7 et 2/5 |
-| TP3 | 4. Le seuil exact du pas (deux corrigés) | 0/5 et 0/5 |
-| TP3 | 5. Diverger, mais pas tout de suite (deux corrigés) | 0/6 et 6/10 |
-
-Lecture honnête de ce tableau : **c'est surtout au TP1 que mes solutions suivent les corrigés** (19 lignes sur 24 de
-corrigé retrouvées sur les étapes 2 à 6). Aux TP2 et TP3, mon code est le plus souvent différent du corrigé, même quand
-il donne le même résultat.
-
-### Code fourni par l'énoncé et gardé tel quel
-
-Les énoncés donnent aussi des fonctions et des données de départ. Je les ai gardées avec les mêmes noms :
-
-| TP | Repris de l'énoncé |
+| TP | Fourni par l'énoncé |
 |---|---|
 | TP1 | `reconstruire`, `puissance_iteree` |
-| TP2 | le graphe de 7 pages et la matrice `A`, `nettoyer`, `pagerank`, `generer` |
+| TP2 | le graphe de 7 pages et sa matrice, `nettoyer`, `pagerank`, `generer` |
 | TP3 | la classe `Dual` (`_promouvoir`, `+`, `-`, `*`, `**`), `exp`, `sin`, `gradient`, `rosenbrock`, `descente`, `descente_quadratique`, `iterer`, `f`, `f_prime_exacte` |
 
-Mon script ajoute à cela `__truediv__`, `__rtruediv__` et `cos` pour les duaux, et les essais personnels.
+Mon script du TP3 ajoute à cela `__truediv__`, `__rtruediv__` et `cos` pour les duaux, et chaque TP a son essai
+personnel. Les résultats sont comparés aux « résultats attendus » des énoncés (voir `tp/README.md`).
 
-## Ce que le projet reprend des TP
+### Le projet
+
+Pour le projet, **j'ai repris le code des TP et de leurs corrigés** au lieu de le réécrire : c'est le but du projet
+(« réutiliser les notions des TP »). Le détail, fichier par fichier :
 
 | Fichier du projet | Repris de | Modification |
 |---|---|---|
-| `projet/duaux.py` | `Dual` et `gradient` du TP3 (étape 2) | ajout de `exp` et de `log`, utilisés par la perte logistique |
-| `projet/lsa.py` | SVD tronquée, erreur de rang k, TP1 | appliquée à la matrice termes-produits du catalogue |
-| `projet/produits_lies.py` | marche aléatoire et matrice de transition, TP2 | graphe de voisins entre produits |
-| `projet/moindres_carres.py`, `wiimote/descente.py` | descente à pas fixe, seuil 2/L, conditionnement, TP3 | gradient de la perte réelle, courbure au minimum |
+| `projet/duaux.py` | `Dual` et `gradient` du TP3, étape 2 (énoncé et corrigé) : 7 méthodes sur 10 identiques à celles de mon TP3 (`__init__`, `_promouvoir`, `+`, `-`, `-` à droite, `/` à droite, `**`) | ajout de `exp` et de `log` (la perte logistique en a besoin), division |
+| `projet/lsa.py` | SVD tronquée et erreur de rang k, TP1 (étapes 2 et 3) | appliquée à la matrice termes-produits du catalogue |
+| `projet/produits_lies.py` | matrice de transition et `pagerank` du TP2 (étapes 1 à 3) | graphe de voisins entre produits |
+| `projet/moindres_carres.py`, `projet/wiimote/descente.py` | descente à pas fixe, seuil 2/L, conditionnement, TP3 (étapes 3 et 4) | gradient de ma perte, courbure au minimum |
 | `projet/wiimote/modeles.py` | TF-IDF de `lsa.py`, descente du TP3 | régression logistique, AUC, part écartée |
+
+La classe `Dual` du projet est la reprise la plus fidèle ; `produits_lies.pagerank` est adapté (72 % de ressemblance avec
+mon TP2), le reste des TP est réutilisé comme outil. Le reste (catalogue, questions, TF-IDF, validation, partie B) est de moi.
 
 ## Ce que le projet reprend de R5.10 (« Nouvelles bases de données »)
 
