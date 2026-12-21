@@ -26,6 +26,8 @@ sauf la ligne de temps du TP1 (1495 ms contre 150 ms selon le jour : seul le tem
 régénérer : `pip install -r requirements-carnets.txt && python tp/convertir_en_carnets.py` (environ 6 secondes).
 Dans le carnet du TP2, la première cellule définit `__file__`, qui n'existe pas dans Jupyter, pour retrouver `projet/data/`.
 
+Ce qui est repris des énoncés et de leurs corrigés, et ce qui est de moi, est détaillé dans [`SOURCES.md`](../SOURCES.md).
+
 Les résultats retombent sur les « résultats attendus » des énoncés, que j'ai relus un par un :
 
 - **TP1.** Rang 512. Énergie 0,9297 (10 premières) et 0,9881 (50 premières). Erreurs d'Eckart-Young identiques

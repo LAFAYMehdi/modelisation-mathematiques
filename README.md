@@ -54,6 +54,7 @@ l'objet du rendu.
 ```
 .
   README.md              ce fichier
+  SOURCES.md             ce qui vient du cours, de R5.10 et des bibliothèques
   requirements.txt       numpy, scipy, matplotlib, networkx, pillow, scikit-learn
   ruff.toml              lint sévère
   requirements-carnets.txt  nbformat, nbclient, ipykernel (seulement pour régénérer les carnets)
@@ -89,6 +90,10 @@ python -m unittest discover tests -t . -v
 Aucune clé d'API, aucun téléchargement, aucun réseau : l'image du TP1 est fournie par matplotlib, et les deux
 fichiers du projet (copiés de mon projet R5.10) sont dans `projet/data/`. Les calculs sont déterministes (graine fixée) ; seuls les
 temps affichés au TP1 varient d'une machine à l'autre.
+
+## Sources
+
+Ce qui vient du cours de Guyeux (énoncés, code fourni, corrigés repris, avec le détail exercice par exercice), de mon projet R5.10 et des bibliothèques est dans [`SOURCES.md`](SOURCES.md).
 
 ## Usage d'un assistant
 
