@@ -1,0 +1,38 @@
+=== Exercice 1.1 : somme des lignes et des colonnes
+lignes   : [1. 1. 1. 1. 1. 1. 1.]
+colonnes : [2.2   1.033 2.033 1.    0.2   0.2   0.333]
+
+=== Exercice 2.1 : départ fixe contre départ uniforme (n = 30)
+depuis contact : [0.2165 0.0939 0.3612 0.2273 0.0144 0.0144 0.0723]
+depuis uniforme: [0.2166 0.0939 0.361  0.2275 0.0144 0.0144 0.0722]
+écart max : 2.53e-04
+
+=== Exercice 2.2 : page sans lien sortant (puits)
+masse après   1 pas : 0.857143
+masse après  10 pas : 0.741572
+masse après 100 pas : 0.203199
+
+=== Exercice 3.1 : accueil contre tp (4 liens entrants chacune)
+liens entrants : {'accueil': np.int64(4), 'cours': np.int64(3), 'tp': np.int64(4), 'exos': np.int64(2), 'biblio': np.int64(1), 'contact': np.int64(1), 'plan': np.int64(1)}
+tp 0.3167 | accueil 0.2152
+
+=== Exercice 3.2 : effet de l'amortissement
+amortissement 0.5 :  27 itérations, écart max-min 0.1491
+amortissement 0.85 :  63 itérations, écart max-min 0.2812
+amortissement 0.99 : 104 itérations, écart max-min 0.3420
+écart max avec networkx : 4.05e-13
+
+=== Exercice 4.1 : ce que la matrice a appris
+après 'q' : [('u', 1.0), (' ', 0.0), ('x', 0.0)]
+après 'u' : [(' ', 0.17), ('r', 0.16), ('s', 0.15)]
+après ' ' : [('l', 0.1), ('p', 0.09), ('s', 0.08)]
+taille de l'alphabet : 25
+cases non nulles : 195 sur 625 | transitions observées : 1228
+
+=== Exercice 5.1 : température
+T=0.3 : ' ma ant pre an pe la a pre voure cis le e e e s mant s e le '
+T=1.0 : ' on assereus s paurai cise yanse coralut manait n siet e jue'
+T=3.0 : ' ol attotix au qutige cirilux ppl quenttephehauci ssau gansa'
+
+=== Exercice 5.2 : bits par caractère
+uniforme 4.6439 | fréquences 3.9813 | bigrammes 2.9321

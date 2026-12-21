@@ -1,0 +1,39 @@
+=== Exercice 1.1 : rang
+rang : 512 | maximum possible : 512
+
+=== Exercice 2.1 : énergie portée par les k premières valeurs singulières
+ 10 premières : 0.9297
+ 50 premières : 0.9881
+
+=== Exercice 3.1 : erreur mesurée contre erreur théorique (Eckart-Young)
+k=   1  mesurée 0.5185   théorique 0.5185
+k=   5  mesurée 0.3465   théorique 0.3465
+k=  10  mesurée 0.2651   théorique 0.2651
+k=  20  mesurée 0.1919   théorique 0.1919
+k=  50  mesurée 0.1090   théorique 0.1090
+k= 100  mesurée 0.0624   théorique 0.0624
+k= 200  mesurée 0.0267   théorique 0.0267
+
+=== Exercice 4.1 : seuil de compression et k nécessaire
+k* = 276.0 (au-delà, on stocke plus que l'image)
+erreur < 10% dès k =  57  (erreur 0.0992, ratio de stockage 0.21)
+erreur < 5% dès k = 125  (erreur 0.0499, ratio de stockage 0.45)
+erreur < 1% dès k = 307  (erreur 0.0099, ratio de stockage 1.11)
+
+=== Exercice 5.1 : rang effectif avec du bruit
+sans bruit  : six premières [178.74 166.05 138.97   0.     0.     0.  ]  rang calculé 3
+avec bruit  : six premières [177.5  165.49 138.66  12.77  12.57  12.44]  rang calculé 150
+rapports consécutifs : [ 1.07  1.19 10.86  1.02  1.01  1.02]
+
+=== Exercice 6.1 : nombre d'itérations de la puissance itérée
+  1 itérations : écart relatif 3.9e-03
+  5 itérations : écart relatif 1.1e-12
+ 10 itérations : écart relatif 3.0e-16
+ 50 itérations : écart relatif 3.0e-16
+temps : svd complet 200 ms | puissance itérée (10 it.) 3.8 ms
+
+=== Exercice 6.2 : couche dense 768 x 768
+plein 589824 | rang 8 : 12288 | ratio 0.0208
+
+=== Essai perso : oublier que Vt est déjà transposée
+erreur avec Vt.T : 1.3993 | avec Vt : 0.1919
