@@ -1,6 +1,10 @@
 """TP2 - La marche aléatoire, du graphe au texte (solutions)."""
+import itertools
+import json
+import pathlib
 import unicodedata
 
+import networkx as nx
 import numpy as np
 
 PAGES = ["accueil", "cours", "tp", "exos", "biblio", "contact", "plan"]
@@ -20,11 +24,11 @@ N = len(PAGES)
 A = np.zeros((N, N))
 for depart, arrivee in LIENS:
     A[index[depart], index[arrivee]] = 1
-P = A / A.sum(axis=1, keepdims=True)
+transition = A / A.sum(axis=1, keepdims=True)
 
 print("=== Exercice 1.1 : somme des lignes et des colonnes")
-print("lignes   :", P.sum(axis=1).round(3))
-print("colonnes :", P.sum(axis=0).round(3))
+print("lignes   :", transition.sum(axis=1).round(3))
+print("colonnes :", transition.sum(axis=0).round(3))
 # Une ligne = loi de la destination suivante, donc somme 1.
 # Une colonne n'a aucune raison de sommer à 1.
 
@@ -32,7 +36,7 @@ print("\n=== Exercice 2.1 : départ fixe contre départ uniforme (n = 30)")
 d1 = np.zeros(N)
 d1[index["contact"]] = 1.0
 d2 = np.ones(N) / N
-Pn = np.linalg.matrix_power(P, 30)
+Pn = np.linalg.matrix_power(transition, 30)
 p1, p2 = d1 @ Pn, d2 @ Pn
 print("depuis contact :", p1.round(4))
 print("depuis uniforme:", p2.round(4))
@@ -51,29 +55,28 @@ for pas in range(1, 101):
 # La masse n'est plus conservée : la marche fuit par la page contact.
 
 
-def pagerank(P, amortissement=0.85, iterations=200, tolerance=1e-12):
-    n = P.shape[0]
+def pagerank(transition, amortissement=0.85, iterations=200, tolerance=1e-12):
+    n = transition.shape[0]
     v = np.ones(n) / n
     for k in range(iterations):
-        suivant = amortissement * (v @ P) + (1 - amortissement) / n
+        suivant = amortissement * (v @ transition) + (1 - amortissement) / n
         if np.abs(suivant - v).max() < tolerance:
             return suivant, k + 1
         v = suivant
     return v, iterations
 
 
-rangs, it = pagerank(P)
+rangs, it = pagerank(transition)
 print("\n=== Exercice 3.1 : accueil contre tp (4 liens entrants chacune)")
-print("liens entrants :", dict(zip(PAGES, A.sum(axis=0).astype(int))))
+print("liens entrants :", dict(zip(PAGES, A.sum(axis=0).astype(int), strict=True)))
 print(f"tp {rangs[index['tp']]:.4f} | accueil {rangs[index['accueil']]:.4f}")
 
 print("\n=== Exercice 3.2 : effet de l'amortissement")
 for amort in [0.5, 0.85, 0.99]:
-    r, it = pagerank(P, amortissement=amort, iterations=2000)
+    r, it = pagerank(transition, amortissement=amort, iterations=2000)
     print(f"amortissement {amort} : {it:3d} itérations, écart max-min {r.max() - r.min():.4f}")
 
 # Vérification contre networkx
-import networkx as nx
 G = nx.DiGraph()
 G.add_nodes_from(PAGES)
 G.add_edges_from(LIENS)
@@ -115,7 +118,7 @@ position = {c: i for i, c in enumerate(alphabet)}
 K = len(alphabet)
 
 comptes = np.zeros((K, K))
-for avant, apres in zip(propre, propre[1:]):
+for avant, apres in itertools.pairwise(propre):
     comptes[position[avant], position[apres]] += 1
 sommes = comptes.sum(axis=1, keepdims=True)
 M = np.divide(comptes, sommes, out=np.zeros_like(comptes), where=sommes > 0)
@@ -163,3 +166,25 @@ for i in range(K):
     ligne = M[i][M[i] > 0]
     h_cond += poids_ligne[i] * -np.sum(ligne * np.log2(ligne))
 print(f"uniforme {uniforme:.4f} | fréquences {h_freq:.4f} | bigrammes {h_cond:.4f}")
+
+# Essai perso : le même modèle de bigrammes, entraîné sur les descriptions de mon projet Lin & Laine
+# (R5.10) au lieu des fables. Nécessite projet/data/ (voir le README) ; sauté sinon.
+FICHIER = pathlib.Path(__file__).parent.parent / "projet" / "data" / "catalogue-lin-et-laine.json"
+if FICHIER.exists():
+    print("\n=== Essai perso : bigrammes sur les descriptions Lin & Laine")
+    produits = json.loads(FICHIER.read_text(encoding="utf8"))["produits"]
+    texte = " ".join(nettoyer(p["description"]) for p in produits)
+    propre2 = " ".join(texte.split())
+    alphabet2 = sorted(set(propre2))
+    pos2 = {c: i for i, c in enumerate(alphabet2)}
+    comptes2 = np.zeros((len(alphabet2), len(alphabet2)))
+    for avant, apres in itertools.pairwise(propre2):
+        comptes2[pos2[avant], pos2[apres]] += 1
+    poids2 = comptes2.sum(axis=1) / comptes2.sum()
+    h2 = 0.0
+    for i in range(len(alphabet2)):
+        ligne = comptes2[i] / comptes2[i].sum()
+        ligne = ligne[ligne > 0]
+        h2 += poids2[i] * -np.sum(ligne * np.log2(ligne))
+    print(f"{len(propre2)} caractères, alphabet de {len(alphabet2)} symboles")
+    print(f"uniforme {np.log2(len(alphabet2)):.4f} | bigrammes {h2:.4f} bits par caractère")

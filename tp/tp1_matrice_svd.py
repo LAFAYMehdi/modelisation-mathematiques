@@ -2,9 +2,10 @@
 import time
 
 import matplotlib
+
 matplotlib.use("Agg")
-import matplotlib.cbook as cbook
 import numpy as np
+from matplotlib import cbook
 from PIL import Image
 
 # Image de travail : Grace Hopper, en niveaux de gris, vue comme une matrice
@@ -62,14 +63,14 @@ print("rapports consécutifs :", (s_bruit[:6] / s_bruit[1:7]).round(2))
 # entre la 3e et la 4e valeur : le rang effectif est 3.
 
 
-def puissance_iteree(M, iterations=100, graine=0):
+def puissance_iteree(matrice, iterations=100, graine=0):
     rng = np.random.default_rng(graine)
-    v = rng.normal(size=M.shape[1])
+    v = rng.normal(size=matrice.shape[1])
     v /= np.linalg.norm(v)
     for _ in range(iterations):
-        v = M.T @ (M @ v)
+        v = matrice.T @ (matrice @ v)
         v /= np.linalg.norm(v)
-    return np.linalg.norm(M @ v)
+    return np.linalg.norm(matrice @ v)
 
 
 print("\n=== Exercice 6.1 : nombre d'itérations de la puissance itérée")

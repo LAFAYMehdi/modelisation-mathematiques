@@ -1,0 +1,12 @@
+12870 coupes. Score sur la moitié jamais vue (maximum 16) :
+  configuration choisie sur l'autre moitié : 11.60
+  configuration sans réglage (TF-IDF complet) : 12.00
+  mpnet (mon projet R5.10)                : 14.00
+  pour mémoire, meilleure configuration sur les 16 (optimiste) : 13.50
+  coupes où le choix LSA bat mpnet : 3%, égale : 9%
+configurations choisies le plus souvent :
+  13.9%  {'composition': 'simple', 'mots_vides_retires': True, 'racines': False, 'k': 16}
+  13.7%  {'composition': 'simple', 'mots_vides_retires': True, 'racines': True, 'k': 39}
+  10.3%  {'composition': 'simple', 'mots_vides_retires': False, 'racines': True, 'k': 32}
+   9.0%  {'composition': 'simple', 'mots_vides_retires': True, 'racines': False, 'k': 'complet'}
+   8.2%  {'composition': 'simple', 'mots_vides_retires': True, 'racines': False, 'k': 4}

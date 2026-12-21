@@ -1,0 +1,17 @@
+id,tfidf_complet,k=56,mpnet,question
+1,1,1,3,"je pars marcher sur les crêtes en hiver, il me faut un manteau qui coupe le vent"
+2,-,4,1,une couche légère à mettre sous ma veste les matins de printemps
+3,1,1,1,des chaussures élégantes pour aller avec mon costume
+4,4,-,1,il pleut des cordes et je vais au marché à pied
+5,1,1,1,un cadeau pour mon père
+6,1,1,2,passer de la plage au restaurant sans me changer
+7,1,1,1,faire du ski de fond aux Rousses
+8,1,1,1,un pantalon qui se transforme en short pendant la marche
+9,-,4,1,"les enfants vont jouer dans la neige, il faut leur protéger les mains"
+10,-,-,2,pédaler en plein été sans finir trempé de sueur
+11,1,1,1,un pull classique pour se promener au bord de la mer le soir
+12,2,2,1,des chaussures pour marcher dans la neige en station
+13,1,1,1,une robe chaude à porter avec des collants en hiver
+14,1,1,2,une chemise solide pour bricoler
+15,1,1,1,une tenue pour la canicule en ville
+16,1,1,1,je vais à la plage en août

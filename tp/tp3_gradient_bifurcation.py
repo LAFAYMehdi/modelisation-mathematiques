@@ -142,7 +142,7 @@ def descente(fonction, depart, pas, iterations):
 print("\n=== Exercice 3.2 : descente à pas fixe contre BFGS (scipy)")
 fin = descente(rosenbrock, [-1.2, 1.0], 2e-3, 5000)
 print(f"pas fixe 2e-3, 5000 it. : f = {rosenbrock(fin):.6f} (5000 gradients)")
-res = minimize(lambda v: rosenbrock(v), [-1.2, 1.0],
+res = minimize(rosenbrock, [-1.2, 1.0],
                jac=lambda v: gradient(rosenbrock, v), method="BFGS")
 print(f"BFGS : f = {res.fun:.3e} en {res.nit} itérations, {res.nfev} évaluations de f")
 
@@ -172,11 +172,15 @@ for kappa in [1, 10, 30, 100]:
 # La direction molle ne devient limitante qu'à partir de kappa > 19.
 
 
+# Au-delà de cette valeur, on considère que la suite diverge.
+BORNE_DIVERGENCE = 1e8
+
+
 def iterer(eta, depart=0.37, transitoire=20000, garder=200):
     x = depart
     for _ in range(transitoire):
         x = (1 - eta) * x + eta * x * x
-        if not np.isfinite(x) or abs(x) > 1e8:
+        if not np.isfinite(x) or abs(x) > BORNE_DIVERGENCE:
             return None
     visitees = []
     for _ in range(garder):
@@ -207,3 +211,18 @@ for eta in [1.5, 2.3, 2.8]:
         u = r * u * (1 - u)
         ecart = max(ecart, abs(x - (A_ * u + 1)))
     print(f"η = {eta} : écart max sur 50 itérations = {ecart:.1e}")
+
+print("\n=== Essai perso : le meilleur pas fixe sur la quadratique x²/2 + c·y²/2")
+# Les facteurs par direction sont 1 - eta et 1 - eta*c. Le pire des deux est minimal quand ils sont
+# opposés : 1 - eta = -(1 - eta*c), soit eta = 2/(1 + c), et le facteur vaut (c - 1)/(c + 1).
+# Résultat : à kappa = 10, le gain est énorme (1e-17 contre 1e-9), parce que 1.9/L donnait un facteur
+# -0.9 sur la direction raide. À kappa = 30 et 100, il n'y a presque rien à gagner (0.935 contre 0.937
+# par itération) : les deux pas sont limités par la direction molle, qui avance de 1 - eta*mu.
+for kappa in [10, 30, 100]:
+    c = float(kappa)
+    eta_opt = 2 / (1 + c)
+    facteur = (c - 1) / (c + 1)
+    mesure = descente_quadratique(c, eta_opt)
+    contre = descente_quadratique(c, 1.9 / c)
+    print(f"kappa = {kappa:3d} : eta* = {eta_opt:.4f}, facteur {facteur:.3f}, "
+          f"||x|| = {mesure:.1e} (contre {contre:.1e} avec 1.9/L)")

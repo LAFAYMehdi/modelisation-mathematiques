@@ -36,3 +36,7 @@ T=3.0 : ' ol attotix au qutige cirilux ppl quenttephehauci ssau gansa'
 
 === Exercice 5.2 : bits par caractère
 uniforme 4.6439 | fréquences 3.9813 | bigrammes 2.9321
+
+=== Essai perso : bigrammes sur les descriptions Lin & Laine
+8694 caractères, alphabet de 27 symboles
+uniforme 4.7549 | bigrammes 3.1195 bits par caractère

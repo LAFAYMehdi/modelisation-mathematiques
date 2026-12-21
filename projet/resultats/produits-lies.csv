@@ -1,0 +1,68 @@
+ref,nom,categorie,pagerank,cite_par,produits_lies
+LL-0001,Doudoune Altitude,Manteaux,0.00966,2,LL-0049 LL-0004 LL-0050
+LL-0002,Trench Saint-Germain,Manteaux,0.01345,5,LL-0060 LL-0050 LL-0053
+LL-0003,Caban Marin,Manteaux,0.01617,6,LL-0049 LL-0005 LL-0053
+LL-0004,Parka Bivouac,Manteaux,0.02483,8,LL-0059 LL-0016 LL-0011
+LL-0005,Veste en jean Rodéo,Manteaux,0.02585,10,LL-0059 LL-0050 LL-0021
+LL-0006,Blazer Opéra,Manteaux,0.00224,0,LL-0004 LL-0067 LL-0003
+LL-0007,Pull Jacquard Chamonix,Pulls,0.01879,5,LL-0015 LL-0052 LL-0010
+LL-0008,Cardigan Grand-Mère,Pulls,0.00490,1,LL-0005 LL-0061 LL-0053
+LL-0010,Pull Cachemire Velours,Pulls,0.02186,7,LL-0053 LL-0061 LL-0069
+LL-0011,Polaire Sentier,Pulls,0.02370,9,LL-0004 LL-0053 LL-0050
+LL-0013,Robe Soirée Étoile,Robes,0.03031,7,LL-0015 LL-0016 LL-0055
+LL-0014,Robe Cérémonie Pivoine,Robes,0.01685,4,LL-0013 LL-0015 LL-0016
+LL-0015,Robe Pull Cocon,Robes,0.03852,11,LL-0013 LL-0016 LL-0055
+LL-0016,Robe Chemise Bureau,Robes,0.03541,8,LL-0015 LL-0013 LL-0060
+LL-0018,Chemise Lin Riviera,Chemises,0.02947,8,LL-0060 LL-0058 LL-0059
+LL-0019,Chemise Bûcheron,Chemises,0.01564,5,LL-0060 LL-0018 LL-0059
+LL-0020,Blouse Bohème,Chemises,0.00725,1,LL-0060 LL-0018 LL-0058
+LL-0021,Jean Brut Selvedge,Pantalons,0.01344,3,LL-0059 LL-0005 LL-0049
+LL-0022,Chino Week-end,Pantalons,0.01619,6,LL-0061 LL-0052 LL-0058
+LL-0023,Pantalon Cargo Explorateur,Pantalons,0.00990,5,LL-0061 LL-0062 LL-0025
+LL-0024,Jogging Cocooning,Pantalons,0.00565,3,LL-0061 LL-0062 LL-0023
+LL-0025,Pantalon Tailleur Fluide,Pantalons,0.00795,3,LL-0061 LL-0062 LL-0023
+LL-0027,Bottes Fourrées Yéti,Chaussures,0.00920,4,LL-0055 LL-0070 LL-0067
+LL-0028,Baskets Nuage,Chaussures,0.00380,1,LL-0032 LL-0066 LL-0034
+LL-0029,Escarpins Gala,Chaussures,0.00224,0,LL-0065 LL-0031 LL-0069
+LL-0030,Chaussures de Trail Crête,Chaussures,0.00407,2,LL-0049 LL-0011 LL-0019
+LL-0031,Mocassins Cuir Souple,Chaussures,0.01801,8,LL-0065 LL-0042 LL-0069
+LL-0032,Sandales Méditerranée,Chaussures,0.01238,6,LL-0031 LL-0065 LL-0042
+LL-0033,Bottes de Pluie Flaque,Chaussures,0.00509,3,LL-0055 LL-0031 LL-0064
+LL-0034,Chaussures de Sécurité Atelier,Chaussures,0.00568,3,LL-0032 LL-0031 LL-0066
+LL-0035,Bonnet Pompon Grand Nord,Accessoires,0.00756,2,LL-0011 LL-0067 LL-0059
+LL-0036,Écharpe Cachemire Brume,Accessoires,0.00733,2,LL-0015 LL-0010 LL-0047
+LL-0038,Chapeau de Paille Riviera,Accessoires,0.00412,1,LL-0058 LL-0018 LL-0003
+LL-0039,Lunettes de Soleil Aviateur,Accessoires,0.00288,1,LL-0005 LL-0070 LL-0047
+LL-0040,Sac Cabas Marché,Accessoires,0.00810,3,LL-0069 LL-0042 LL-0004
+LL-0041,Sac à Dos Urbain,Accessoires,0.00830,4,LL-0070 LL-0047 LL-0046
+LL-0042,Ceinture Cuir Tressé,Accessoires,0.01884,7,LL-0065 LL-0069 LL-0031
+LL-0043,Montre Classique Horlogère,Accessoires,0.00618,2,LL-0069 LL-0065 LL-0042
+LL-0044,Brassière Running Souffle,Sport,0.00462,1,LL-0046 LL-0070 LL-0041
+LL-0045,Legging Yoga Lotus,Sport,0.00224,0,LL-0023 LL-0024 LL-0014
+LL-0046,Maillot de Bain Lagon,Sport,0.00893,5,LL-0070 LL-0041 LL-0048
+LL-0047,Veste Coupe-Vent Cycliste,Sport,0.01403,8,LL-0005 LL-0050 LL-0049
+LL-0048,Combinaison de Ski Slalom,Sport,0.00788,4,LL-0070 LL-0046 LL-0071
+LL-0049,Manteau Loden Jura,Manteaux,0.02531,9,LL-0004 LL-0061 LL-0067
+LL-0050,Doudoune Sans Manches Plume,Manteaux,0.01833,6,LL-0005 LL-0011 LL-0002
+LL-0051,Ciré Douarnenez,Manteaux,0.01044,4,LL-0018 LL-0005 LL-0004
+LL-0052,Gilet Zippé Montbéliard,Pulls,0.02055,5,LL-0015 LL-0007 LL-0062
+LL-0053,Pull Marin Rayé,Pulls,0.02219,7,LL-0055 LL-0011 LL-0010
+LL-0054,Col Roulé Fin Soie,Pulls,0.01354,3,LL-0015 LL-0055 LL-0010
+LL-0055,Robe Pull Torsadée,Robes,0.03112,9,LL-0015 LL-0013 LL-0061
+LL-0056,Robe Portefeuille Fleurie,Robes,0.01717,4,LL-0016 LL-0013 LL-0014
+LL-0057,Robe Lin Plage,Robes,0.02382,6,LL-0016 LL-0015 LL-0013
+LL-0058,Chemise Flanelle Doubs,Chemises,0.02845,8,LL-0060 LL-0018 LL-0059
+LL-0059,Chemise Denim Atelier,Chemises,0.03408,9,LL-0060 LL-0058 LL-0018
+LL-0060,Chemise Smoking Plastron,Chemises,0.03637,9,LL-0018 LL-0058 LL-0059
+LL-0061,Pantalon Velours Côtelé,Pantalons,0.03038,11,LL-0049 LL-0055 LL-0010
+LL-0062,Pantalon de Randonnée Zippé,Pantalons,0.01803,8,LL-0061 LL-0023 LL-0025
+LL-0063,Bermuda Chino Été,Pantalons,0.01118,5,LL-0061 LL-0015 LL-0022
+LL-0064,Après-Ski Fourrés Métabief,Chaussures,0.00800,4,LL-0071 LL-0049 LL-0048
+LL-0065,Derbies Cuir Cérémonie,Chaussures,0.02190,8,LL-0042 LL-0069 LL-0031
+LL-0066,Espadrilles Corde,Chaussures,0.01105,5,LL-0058 LL-0005 LL-0062
+LL-0067,Moufles Laine Bouillie,Accessoires,0.01514,6,LL-0011 LL-0060 LL-0049
+LL-0068,Parapluie Canne Automatique,Accessoires,0.00378,2,LL-0055 LL-0010 LL-0002
+LL-0069,Portefeuille Cuir Gravé,Accessoires,0.01940,8,LL-0065 LL-0042 LL-0031
+LL-0070,Maillot Cycliste Respirant,Sport,0.01402,8,LL-0046 LL-0041 LL-0047
+LL-0071,Tenue de Ski de Fond,Sport,0.01172,5,LL-0048 LL-0064 LL-0042
+LL-0072,Short de Bain Surf,Sport,0.00454,2,LL-0046 LL-0048 LL-0015

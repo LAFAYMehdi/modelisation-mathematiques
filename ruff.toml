@@ -1,0 +1,15 @@
+# Lint Python sévère (Ruff), même niveau que mon projet R5.10 : tp/ et projet/.
+# Lancer depuis la racine : ruff check
+target-version = "py312"
+line-length = 110
+extend-exclude = [".venv"]
+
+[lint]
+# Erreurs (F), style (E, W), imports (I), bugs probables (B), Python moderne (UP), simplifications (SIM),
+# compréhensions (C4), complexité (C90), noms (N), sécurité (S), retours (RET), arguments inutilisés (ARG),
+# code commenté (ERA), chemins (PTH), Pylint (PL), règles propres à Ruff (RUF), except trop larges (BLE),
+# bugs numpy (NPY) et pièges de dates, boucles, etc.
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "C90", "N", "S", "RET", "ARG", "ERA", "PTH", "PL", "RUF", "BLE", "NPY"]
+
+[lint.mccabe]
+max-complexity = 10

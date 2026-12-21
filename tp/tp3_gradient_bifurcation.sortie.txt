@@ -45,3 +45,8 @@ kappa = 100 : ||x|| = 2.16e-02
 η = 1.5 : écart max sur 50 itérations = 2.3e-16
 η = 2.3 : écart max sur 50 itérations = 5.6e-16
 η = 2.8 : écart max sur 50 itérations = 5.2e-06
+
+=== Essai perso : le meilleur pas fixe sur la quadratique x²/2 + c·y²/2
+kappa =  10 : eta* = 0.1818, facteur 0.818, ||x|| = 5.3e-18 (contre 7.1e-10 avec 1.9/L)
+kappa =  30 : eta* = 0.0645, facteur 0.935, ||x|| = 2.3e-06 (contre 2.1e-06 avec 1.9/L)
+kappa = 100 : eta* = 0.0198, facteur 0.980, ||x|| = 2.6e-02 (contre 2.2e-02 avec 1.9/L)

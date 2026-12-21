@@ -1,0 +1,21 @@
+67 produits, rang effectif k = 56, 5 voisins par produit
+chaque ligne de transition somme à 1 : True
+PageRank en 62 itérations, somme 1.000000, écart avec networkx 6.3e-12
+
+Les 5 produits les plus centraux :
+  LL-0015 Robe Pull Cocon              PageRank 0.0385  (cité par 11 produits)
+  LL-0060 Chemise Smoking Plastron     PageRank 0.0364  (cité par 9 produits)
+  LL-0016 Robe Chemise Bureau          PageRank 0.0354  (cité par 8 produits)
+  LL-0059 Chemise Denim Atelier        PageRank 0.0341  (cité par 9 produits)
+  LL-0055 Robe Pull Torsadée           PageRank 0.0311  (cité par 9 produits)
+corrélation PageRank / nombre de voisinages entrants : 0.888
+
+Amortissement : nombre d'itérations et écart entre le plus et le moins central
+  0.5 :   27 itérations, écart 0.0175
+  0.85 :   62 itérations, écart 0.0363
+  0.99 :   96 itérations, écart 0.0512
+
+Part des 3 produits liés qui sont de la même catégorie :
+  3 plus proches voisins directs : 51.2%
+  marche personnalisée (amortissement 0.5) : 53.7%
+  tirage au hasard : 11.7%

@@ -1,0 +1,38 @@
+=== Le spectre de la matrice produits x mots
+matrice 67 x 603, rang 67
+plus grande valeur singulière 1.639, plus petite 0.684 (rapport 2.4)
+  50% de l'énergie : k = 24
+  80% de l'énergie : k = 47
+  90% de l'énergie : k = 56
+  99% de l'énergie : k = 66
+Eckart-Young : écart maximal entre erreur mesurée et théorique sur tous les k = 3.3e-16
+qualité sans SVD : {'en_tete': 11, 'top_5': 13} | avec k = rang plein : {'en_tete': 11, 'top_5': 13}
+
+=== Rang de la bonne réponse, question par question (- : hors du top 5), k = 56
+ id  complet  k=56  mpnet  question
+  1        1     1      3  je pars marcher sur les crêtes en hiver, il me faut un man
+  2        -     4      1  une couche légère à mettre sous ma veste les matins de pri
+  3        1     1      1  des chaussures élégantes pour aller avec mon costume
+  4        4     -      1  il pleut des cordes et je vais au marché à pied
+  5        1     1      1  un cadeau pour mon père
+  6        1     1      2  passer de la plage au restaurant sans me changer
+  7        1     1      1  faire du ski de fond aux Rousses
+  8        1     1      1  un pantalon qui se transforme en short pendant la marche
+  9        -     4      1  les enfants vont jouer dans la neige, il faut leur protége
+ 10        -     -      2  pédaler en plein été sans finir trempé de sueur
+ 11        1     1      1  un pull classique pour se promener au bord de la mer le so
+ 12        2     2      1  des chaussures pour marcher dans la neige en station
+ 13        1     1      1  une robe chaude à porter avec des collants en hiver
+ 14        1     1      2  une chemise solide pour bricoler
+ 15        1     1      1  une tenue pour la canicule en ville
+ 16        1     1      1  je vais à la plage en août
+
+=== Prétraitement, sans SVD (en tête / top 5 sur 16)
+  texte simple   mots vides retirés True   racines True  : 11 / 13
+  texte simple   mots vides retirés True   racines False : 11 / 15
+  texte simple   mots vides retirés False  racines True  : 12 / 13
+  texte simple   mots vides retirés False  racines False : 12 / 13
+  texte enrichie mots vides retirés True   racines True  : 11 / 13
+  texte enrichie mots vides retirés True   racines False : 10 / 15
+  texte enrichie mots vides retirés False  racines True  : 12 / 13
+  texte enrichie mots vides retirés False  racines False : 12 / 13

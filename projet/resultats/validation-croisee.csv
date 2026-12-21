@@ -1,0 +1,4 @@
+methode,score_moyen_sur_moitie_jamais_vue,maximum
+LSA choisi sur l'autre moitie,11.595,16
+TF-IDF complet sans reglage,12.000,16
+mpnet (R5.10),14.000,16

@@ -1,0 +1,2 @@
+544 configurations évaluées -> resultats/balayage.csv
+meilleure sur les 16 questions : {'composition': 'simple', 'mots_vides_retires': False, 'racines': True, 'k': 32, 'en_tete': 13, 'top_5': 14}
