@@ -21,7 +21,7 @@ en français, comme les énoncés.
 | MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
 
 Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
-les dix scripts du projet et les 47 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
+les dix scripts du projet et les tests passent (49 tests à la dernière vérification, voir plus bas). Les sorties du projet sont **identiques** à celles du dépôt (balayage,
 validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
 le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
 seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
@@ -34,5 +34,7 @@ diffèrent à chaque itération. Le verdict (« oscille au-dessus du minimum »)
 Le calcul prend environ 3 minutes 20 sur le Mac Pro et 25 secondes sur le MacBook.
 
 La partie B du projet (`projet/wiimote/`) a aussi été relancée sur les deux machines : les mots qui pèsent, le spectre, la
-validation à 25 plis et les 47 tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
+validation à 25 plis et les tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
 diffère, de façon chaotique, avec le même verdict. Sur le MacBook, le spectre prend 48 secondes.
+
+Après l'ajout de l'audit des 111 annonces (`wiimote/audit.py`), une dernière copie neuve (`git archive`, environnement neuf, Python 3.12 sur les deux machines) donne : Ruff sans remarque, **49 tests verts** sur le Mac Pro et sur le MacBook, et `audit.py` et `relecture.py` redonnent exactement `audit.sortie.txt` et `relecture.sortie.txt`. Les scripts longs n'ont pas été relancés pour ce dernier ajout (il ne les touche pas).
