@@ -2,6 +2,13 @@
 
 Complète le [README principal](../README.md). Auteur : Mehdi Lafay.
 
+> **Repères pour qui ne connaît pas mes autres cours.** *R5.10* est un autre module (« Nouvelles bases de données »),
+> dont le projet noté 2 est un site de vente de vêtements fictif, *Lin & Laine* (67 produits). Il avait une recherche
+> « par le sens » faite avec *mpnet*, un modèle d'embedding (un réseau de neurones qui transforme un texte en vecteur
+> de nombres). La partie A refait cette recherche avec les outils de ce module, sans réseau de neurones. La partie B
+> utilise les annonces collectées par un programme à moi, la *veille Wiimote*. Tout est expliqué dans la section
+> « Contexte » du [README principal](../README.md#contexte--ce-que-le-dépôt-cite-dautres-cours-et-de-mes-projets).
+
 Au projet noté 2 (R5.10, « Lin & Laine »), j'ai construit la recherche « par le sens » de mon site avec un modèle
 d'embedding (mpnet) : sur mes 16 questions de clients, la bonne réponse sort première 12 fois et dans les 5
 premières 16 fois. Ce module m'a appris ce qu'il y a *sous* ce genre de bibliothèque. J'ai refait la recherche

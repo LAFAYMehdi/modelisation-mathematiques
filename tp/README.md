@@ -1,14 +1,30 @@
 # Solutions aux TP
 
-Complète le [README principal](../README.md). Un script par séance, dans l'ordre des exercices ; chaque
-exercice affiche son résultat, et sa conclusion est en commentaire. La sortie obtenue est à côté
-(`*.sortie.txt`).
+Complète le [README principal](../README.md). Chaque séance existe sous **deux formes** : un script `.py` et un
+**carnet Jupyter** `.ipynb` (le format des TP du module), avec le même code. Dans les deux, les exercices sont dans
+l'ordre de l'énoncé ; chaque exercice affiche son résultat, et sa conclusion est en commentaire. La sortie obtenue
+du script est à côté (`*.sortie.txt`) ; le carnet garde ses sorties dans ses cellules.
 
 | Script | Séance | Exercices | Essai en plus de l'énoncé |
 |---|---|---|---|
 | `tp1_matrice_svd.py` | Ce qu'une matrice sait faire | 1.1, 2.1, 3.1, 4.1, 5.1, 6.1, 6.2 | oublier la transposée de `Vt` : erreur 1,40 au lieu de 0,19, sans exception |
 | `tp2_marche_aleatoire.py` | La marche aléatoire | 1.1, 2.1, 2.2, 3.1, 3.2, 4.1, 5.1, 5.2 | bigrammes sur les descriptions de mon catalogue Lin & Laine : 3,12 bits par caractère contre 4,75 au hasard |
 | `tp3_gradient_bifurcation.py` | Dériver, descendre, diverger | 1.1, 2.1, 2.2, 3.1, 3.2, 4.1, 4.2, 5.1, 5.2 | meilleur pas fixe `2/(1+c)` sur la quadratique |
+
+L'essai du TP2 utilise les descriptions de mon catalogue **Lin & Laine**, un site de vente de vêtements que j'ai
+construit pour un autre module (R5.10, « Nouvelles bases de données ») : voir « Contexte » dans le
+[README principal](../README.md#contexte--ce-que-le-dépôt-cite-dautres-cours-et-de-mes-projets). Le catalogue est dans
+`projet/data/` ; sans lui, l'essai est sauté.
+
+### Les carnets
+
+`tp1_matrice_svd.ipynb`, `tp2_marche_aleatoire.ipynb` et `tp3_gradient_bifurcation.ipynb` sont **fabriqués à partir
+des scripts** par `convertir_en_carnets.py` : le script est coupé à chaque exercice (une cellule de titre, une cellule
+de code), puis exécuté de haut en bas pour enregistrer les sorties. Rien n'est réécrit à la main, donc le script et le
+carnet ne peuvent pas se contredire. Vérifié : les sorties des carnets sont identiques aux fichiers `*.sortie.txt`,
+sauf la ligne de temps du TP1 (1495 ms contre 150 ms selon le jour : seul le temps d'exécution change). Pour les
+régénérer : `pip install -r requirements-carnets.txt && python tp/convertir_en_carnets.py` (environ 6 secondes).
+Dans le carnet du TP2, la première cellule définit `__file__`, qui n'existe pas dans Jupyter, pour retrouver `projet/data/`.
 
 Les résultats retombent sur les « résultats attendus » des énoncés, que j'ai relus un par un :
 
@@ -54,3 +70,5 @@ python tp/tp1_matrice_svd.py
 python tp/tp2_marche_aleatoire.py   # l'essai sur Lin & Laine n'a lieu que si projet/data/ est rempli
 python tp/tp3_gradient_bifurcation.py
 ```
+
+Ou ouvrir les carnets (`jupyter lab tp/`), après `pip install -r requirements-carnets.txt jupyterlab`.

@@ -4,7 +4,7 @@ Rendu du module de Christophe Guyeux : deux parties séparées, chacune avec son
 
 | Dossier | Contenu | README |
 |---|---|---|
-| `tp/` | mes solutions aux trois TP (un script par séance, avec la sortie obtenue) et trois essais en plus de l'énoncé | [`tp/README.md`](tp/README.md) |
+| `tp/` | mes solutions aux trois TP, en **script et en carnet Jupyter** par séance (avec la sortie obtenue), et trois essais en plus de l'énoncé | [`tp/README.md`](tp/README.md) |
 | `projet/` | mon projet en deux parties : (A) retrouver les produits de mon site Lin & Laine par SVD, sans réseau de neurones, et le comparer à R5.10 ; (B) **prédire, depuis le texte de 2 569 annonces que j'ai collectées, ce que montrent leurs photos** | [`projet/README.md`](projet/README.md), [`projet/wiimote/README.md`](projet/wiimote/README.md) |
 
 ## En bref
@@ -30,6 +30,25 @@ mais pas grâce à la SVD (spectre plat) ; la valeur de k ne se règle pas sur 1
 l'écart à mpnet n'est pas démontrable sur un si petit jeu. Détail, limites et corrections dans
 [`projet/README.md`](projet/README.md).
 
+## Contexte : ce que le dépôt cite d'autres cours et de mes projets
+
+Ce dépôt parle de « R5.10 », de « Lin & Laine », de « mpnet » et de « la veille Wiimote ». Rien de tout cela n'est à
+connaître pour le lire ; voici ce que c'est.
+
+| Mot | Ce que c'est |
+|---|---|
+| **R5.Real.12** | ce module (Modélisations mathématiques, Christophe Guyeux). |
+| **R5.10** | un autre module de BUT 3 Informatique, semestre 5 : « Nouvelles bases de données ». Son projet noté 2 est un site de vente de vêtements, **Lin & Laine** (boutique de mode en ligne, fictive : elle vient du sujet). On y reprend l'export brut de l'ancien site (76 fiches, 72 produits annoncés), on le nettoie (67 produits actifs, 5 retirés), on le range dans MongoDB, et on ajoute une recherche « par le sens » : une question de client (« un manteau qui coupe le vent en hiver ») doit faire remonter les bons produits. |
+| **mpnet** | le modèle d'embedding que j'ai utilisé à R5.10 (`paraphrase-multilingual-mpnet-base-v2`, tournant en local). Un embedding transforme un texte en un vecteur de nombres, de sorte que deux textes de sens voisin aient des vecteurs voisins ; on classe alors les produits par proximité avec la question. C'est un réseau de neurones appris par d'autres sur de très grandes quantités de texte. Au R5.10, il retrouve la bonne réponse en tête 12 fois sur 16 questions, et dans les 5 premières 16 fois sur 16. |
+| **Les 16 questions** | des questions de clients, avec les réponses acceptées, fournies **dans le sujet de R5.10**. Elles servent ici de référence pour comparer ma SVD à mpnet. |
+| **Chroma, Redis, Celery, Flask, Node** | la pile technique de R5.10 (base vectorielle, file de tâches, microservice, API). Elle n'est **pas** dans ce dépôt : seuls le catalogue, les 16 questions et le score de mpnet en sont repris, dans `projet/data/` et `projet/resultats/reference-mpnet.csv`. |
+| **IA prédictive** | un autre sujet du même enseignant, cité dans la grille de ce module : un projet qui se contente de prédire avec un modèle tout fait en relève. C'est pourquoi la partie B justifie ses choix par les outils du module (SVD, descente de gradient, nombres duaux). |
+| **La veille Wiimote** | un programme que j'ai écrit pour moi, **sans lien avec un cours** et avant ce rendu. Il consulte Leboncoin et Vinted toutes les 15 minutes et m'envoie une notification sur le téléphone quand une annonce propose une **Wii Remote Plus officielle à 15 € ou moins l'unité**. Une « Plus » est la manette Nintendo avec le capteur Motion Plus intégré (texte « Wii MotionPlus INSIDE » sur la manette), à ne pas confondre avec l'ancienne manette qui demande un adaptateur externe, avec les copies, ni avec une manette en panne. Les annonces disent presque toutes seulement « Manette Wii » : le programme lit donc les **photos** avec un modèle de vision (un petit modèle trie, un plus gros confirme). Cette lecture coûte du temps et des appels, d'où la question de la partie B : le texte de l'annonce permet-il d'éviter d'en lire une partie ? |
+
+Les données de la partie B sont celles que cette veille a collectées (2 569 annonces) ; seuls des **comptes de mots**
+sont dans le dépôt, pas les textes, les vendeurs, les villes ni les liens. Le programme lui-même n'y est pas : il n'est pas
+l'objet du rendu.
+
 ## Arborescence
 
 ```
@@ -37,7 +56,9 @@ l'écart à mpnet n'est pas démontrable sur un si petit jeu. Détail, limites e
   README.md              ce fichier
   requirements.txt       numpy, scipy, matplotlib, networkx, pillow, scikit-learn
   ruff.toml              lint sévère
-  tp/                    tp1_matrice_svd.py, tp2_marche_aleatoire.py, tp3_gradient_bifurcation.py, *.sortie.txt, README.md
+  requirements-carnets.txt  nbformat, nbclient, ipykernel (seulement pour régénérer les carnets)
+  tp/                    tp1_matrice_svd.py, tp2_marche_aleatoire.py, tp3_gradient_bifurcation.py, *.sortie.txt,
+                         les trois carnets .ipynb correspondants, convertir_en_carnets.py, README.md
   projet/                catalogue.py, lsa.py, evaluer.py, validation_croisee.py, analyse.py, produits_lies.py,
                          moindres_carres.py, analyse_regression.py, comparaison_bibliotheque.py,
                          duaux.py, apprentissage.py, analyse_apprentissage.py, incertitude.py, questions_neuves.py, bruit.py,
@@ -55,6 +76,7 @@ pip install -r requirements.txt
 python tp/tp1_matrice_svd.py
 python tp/tp2_marche_aleatoire.py
 python tp/tp3_gradient_bifurcation.py
+# ou ouvrir tp/tp1_matrice_svd.ipynb, tp2_marche_aleatoire.ipynb, tp3_gradient_bifurcation.ipynb (sorties déjà enregistrées)
 
 cd projet   # les données (projet/data/) sont dans le dépôt
 python evaluer.py && python validation_croisee.py && python analyse.py && python produits_lies.py

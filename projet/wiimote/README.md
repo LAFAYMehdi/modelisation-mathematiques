@@ -2,6 +2,13 @@
 
 Complète le [README du projet](../README.md). Auteur : Mehdi Lafay.
 
+> **Contexte.** La « veille Wiimote » n'est pas un projet de cours : c'est un programme à moi, qui consulte Leboncoin
+> et Vinted toutes les 15 minutes et m'envoie une notification sur le téléphone quand une annonce propose une
+> **Wii Remote Plus officielle** (la manette Nintendo avec le capteur Motion Plus intégré, par opposition à
+> l'ancienne manette qui demande un adaptateur externe) à 15 € ou moins. La plupart des annonces disent seulement
+> « Manette Wii » : il lit donc les photos avec un modèle de vision. Ce rendu utilise les annonces qu'il a collectées.
+> « Lin & Laine » et « R5.10 » sont expliqués dans le [README principal](../../README.md#contexte--ce-que-le-dépôt-cite-dautres-cours-et-de-mes-projets).
+
 La partie A (catalogue Lin & Laine, 67 produits) est propre mais minuscule. Ici, j'applique les mêmes outils
 (TF-IDF, SVD, régression par descente de gradient, nombres duaux) à des **données que j'ai collectées moi-même**.
 Depuis quelques jours, un programme à moi (la « veille Wiimote ») cherche sur Leboncoin et Vinted les vraies
