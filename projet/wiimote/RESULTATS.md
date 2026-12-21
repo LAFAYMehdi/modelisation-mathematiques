@@ -149,7 +149,69 @@ les 0,930 de la validation à 25 plis parce que ce modèle n'a que 8 variables e
 - **Limites de cette relecture** : l'échantillon est à moitié « Plus » alors que les Plus font 6,4 % des annonces, donc le
   taux « 98 % d'accord » ne se lit pas comme une exactitude sur toutes les annonces ; je lis les mêmes photos que la
   machine (pas de manette en main) ; les 2 « incertain » montrent que certaines annonces ne se tranchent pas sur photo.
-  Je n'ai relu aucune annonce que la machine avait classée « incertain ».
+  Je n'ai relu aucune annonce que la machine avait classée « incertain ». Le second passage, ci-dessous, cherche les erreurs de la machine là où elles sont le plus probables.
+
+## Mon audit ciblé de 111 annonces
+
+`audit.py`, données `resultats_wiimote/audit.csv`, sortie `resultats_wiimote/audit.sortie.txt`.
+
+La relecture au hasard ci-dessus mesure bien les « Plus » de la machine, mais pas ses « non » : sur 49 « non » relus,
+un seul était une Plus, ce qui laisse un intervalle large. J'ai donc fait un **second passage qui cherche les erreurs
+au lieu de les mesurer** : ce n'est pas un tirage au hasard.
+
+### Procédé
+
+1. **Choix des 111 annonces**, parmi celles que je n'avais pas déjà relues : les **11 « probable »** qui restaient, et les
+   **100 « non » les plus suspects**, c'est-à-dire ceux que le modèle texte + prix + site de la partie B (celui
+   de `validation.py`, entraîné et appliqué en validation croisée par plis, donc sans voir l'annonce qu'il note) trouve
+   les plus proches d'une vraie Plus. L'ordre est mélangé (graine 1) et la page ne montre pas le verdict de la machine.
+2. **Même consigne**, avec la règle de validation précisée ci-dessous. La page a de plus : des raccourcis clavier pour
+   défiler les photos, le titre et la description en entier, et, pour un « incertain », le choix d'une raison.
+3. **Ce que la page a enregistré pour chaque annonce** (colonnes de `audit.csv`) : nombre de photos de l'annonce et
+   lues par la machine, photos que j'ai regardées, temps passé, agrandissements, annulations, raison de l'« incertain »,
+   note libre. L'export ne contient ni identifiant d'annonce ni lien.
+
+**Règle de validation.** Une annonce est « oui » dès qu'**au moins une manette portant la mention « Wii MotionPlus
+INSIDE » est visible sur une photo ou décrite dans le texte de l'annonce, peu importe le reste** (console, lot, autres
+manettes, manette annoncée « pas à vendre »). C'est la question « y a-t-il une vraie Plus dans cette annonce ? », pas
+« est-elle à vendre à bon prix ? ». Elle explique le désaccord « Resident Evil 4 » de la relecture au hasard : la
+machine, elle, avait écarté la manette parce que la description la disait non vendue.
+
+| Machine → moi | oui | non | incertain |
+|---|---:|---:|---:|
+| « non » (100) | 4 | 93 | 3 |
+| « probable » (11) | 9 | 2 | 0 |
+
+| Mesure | Résultat |
+|---|---|
+| « non » de la machine que je juge Plus (parmi les 100 plus suspects, hors incertain) | 4 sur 97 = 4,1 % [1,6 % ; 10,1 %] |
+| « probable » de la machine que je confirme | 9 sur 11 = 81,8 % [52,3 % ; 94,9 %] |
+
+- **La machine rate des Plus, surtout quand la mention n'est pas lisible ou que la manette n'est pas montrée.** Avec la
+  relecture au hasard (1 sur 49), cela fait **au moins 5 vraies Plus classées « non » parmi les 146 « non » que j'ai
+  tranchés**. Ces 146 sont les plus suspects plus un tirage au hasard : 4,1 % est donc un ordre de grandeur pour
+  les cas difficiles, pas un taux sur les 2 405 « non ».
+- **Les 4 « non » que je juge Plus.** Ce sont des cas où la machine écrit ne pas voir la mention : n° 15 (deux manettes,
+  rose et blanche, « sans mention sous le logo »), n° 39 (deux manettes blanches, idem), n° 98 (Wii Mini, manette rouge,
+  une seule photo) et n° 84 (titre « Wii remote Plus », photo d'une boîte « Wii Remote Plus » et d'une housse, aucune
+  manette visible). **Mon « oui » n'est pas vérifié manette en main** : pour 15, 39 et 98 la mention n'est pas lisible
+  sur les photos telles qu'elles s'affichent, et je les ai tranchées en 0,7 à 13 s sans agrandir. Ces 4 annonces sont à
+  lire comme « désaccord avec la machine », pas comme « la machine a tort ».
+- **Les 2 « probable » que je classe « non »** : l'un et l'autre n'avaient qu'une photo, où la mention est illisible. Cela
+  confirme que « probable » doit se lire comme « à vérifier ».
+- **Les 3 « incertain »** (chacun avec ma note). N° 36, « mention illisible » : trois manettes, dont une non
+  officielle ; l'autre est officielle mais sa housse n'est pas transparente, donc je ne vois pas la mention, et je
+  suppose plutôt qu'elle utilise un module Motion Plus externe branché dessous. N° 73, « pas de manette » : une seule photo, une image générique prise
+  sur internet. N° 81, « pas de manette » : une seule photo, aucune manette visible, et ma note est restée incomplète.
+  Je les laisse « incertain » : ils ne comptent ni pour ni contre la machine.
+- **Le nombre de photos.** Sur les 111 annonces, les désaccords et les incertains sont de 5 sur 43 annonces à 1 photo
+  lue par la machine, 2 sur 33 à 2 ou 3 photos, 2 sur 35 à 4 photos ou plus. Les effectifs sont trop petits pour une
+  tendance nette, mais dans le même sens que la lecture des 2 947 annonces (plus d'« incertain » avec 1 photo seule ;
+  Vinted n'en enregistre qu'une). Le plus utile serait 3 ou 4 photos dont le dos de la manette.
+- **Limites.** Ma rapidité : médiane de 2,0 s par annonce, 0 agrandissement sur 111 : les mentions trop petites pour
+  se lire à l'écran n'ont pas été cherchées, ce qui rend mes « non » moins fiables que mes « oui ». Une seule personne, les
+  mêmes photos que la machine, pas de manette en main. Les 11 « probable » sont tous les « probable » restants, mais les
+  100 « non » ne sont qu'une partie des 2 405 : je n'ai pas relu les 2 255 autres.
 
 ## Les étiquettes, recoupées avec d'autres lectures
 

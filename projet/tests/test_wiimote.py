@@ -2,6 +2,7 @@
 import unittest
 
 import numpy as np
+from wiimote import audit, relecture
 from wiimote import modeles as m
 from wiimote.donnees import charger, sans_incertains
 from wiimote.entrainement_duaux import descente_duale, gradient_dual
@@ -109,6 +110,23 @@ class TestDonnees(unittest.TestCase):
     def test_aucune_colonne_ne_ressemble_a_un_numero_de_telephone(self):
         mots = charger()["vocabulaire"]
         self.assertFalse([mot for mot in mots if mot.isdigit() and len(mot) >= LONGUEUR_TELEPHONE])
+
+
+class TestRelectures(unittest.TestCase):
+    def test_wilson_encadre_la_proportion(self):
+        bas, haut = relecture.intervalle_wilson(4, 97)
+        self.assertLess(bas, 4 / 97)
+        self.assertGreater(haut, 4 / 97)
+        self.assertGreaterEqual(bas, 0.0)
+
+    def test_audit_est_coherent_avec_ses_effectifs(self):
+        lignes = audit.lire()
+        self.assertEqual(len(lignes), 111)
+        self.assertEqual(sum(x["verdict_machine"] == "probable" for x in lignes), 11)
+        # 4 « non » que je juge Plus et 2 « probable » que je juge non
+        self.assertEqual(sum(audit.desaccord(x) for x in lignes), 6)
+        # export anonymisé : ni identifiant d'annonce, ni lien
+        self.assertTrue(all("LBC" not in str(x) and "http" not in str(x) for x in lignes))
 
 
 if __name__ == "__main__":

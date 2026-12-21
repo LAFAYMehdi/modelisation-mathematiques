@@ -1,0 +1,25 @@
+verdict machine -> ma relecture
+  non       -> incertain 3
+  non       -> non       93
+  non       -> oui       4
+  probable  -> non       2
+  probable  -> oui       9
+
+« non » de la machine que je juge Plus (100 plus suspects, hors incertain) : 4 sur 97 = 4.1%, intervalle à 95 % [1.6% ; 10.1%]
+« probable » de la machine que je confirme : 9 sur 11 = 81.8%, intervalle à 95 % [52.3% ; 94.9%]
+
+raisons de mes « incertain » : {'mention-illisible': 1, 'pas-de-manette': 2}
+
+selon le nombre de photos lues par la machine : désaccords (oui contre non) et incertains
+  1 photo            43 annonces,  3 désaccords, 2 incertains
+  2 ou 3 photos      33 annonces,  2 désaccords, 0 incertains
+  4 photos ou plus   35 annonces,  1 désaccords, 1 incertains
+
+temps passé par annonce : médiane 2.0 s, minimum 0.7 s, maximum 42.3 s ; agrandissements : 0
+annonces où mon verdict contredit la machine :
+  n° 15 machine non       moi oui  photos lues par la machine 3, regardées par moi 3, 12.7 s
+  n° 20 machine probable  moi non  photos lues par la machine 1, regardées par moi 1, 1.4 s
+  n° 39 machine non       moi oui  photos lues par la machine 6, regardées par moi 3, 3.3 s
+  n° 63 machine probable  moi non  photos lues par la machine 1, regardées par moi 1, 2.5 s
+  n° 84 machine non       moi oui  photos lues par la machine 2, regardées par moi 2, 14.9 s
+  n° 98 machine non       moi oui  photos lues par la machine 1, regardées par moi 1, 0.7 s
