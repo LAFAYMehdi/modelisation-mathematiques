@@ -188,7 +188,11 @@ machine.
 ## Limites
 
 - **Étiquettes de machine.** Le verdict vient d'une lecture des photos par un modèle, pas de moi. Je n'ai pas relu d'échantillon
-  pour estimer son taux d'erreur. Reste à faire : relire une cinquantaine d'annonces et compter les désaccords.
+  pour estimer son taux d'erreur. Mon impression, d'après ce que j'ai vu passer dans les alertes, est qu'il se trompe très
+  peu : au plus un ou deux faux positifs, par exemple des manettes « 2 en 1 » avec un Motion Plus externe prises pour des
+  Plus intégrées. **Ce n'est pas mesuré.** Ce qu'on peut vérifier dans les données : aucune des 3 annonces dont le texte contient
+  « 2in1 » n'est étiquetée vraie Plus ; mais 16 des 166 annonces qui disent « compatible » le sont. Reste à faire : relire
+  une cinquantaine d'annonces (`Documents/relecture-etiquettes-wiimote.csv`) et compter les désaccords.
 - **Annonces déjà filtrées** par ma veille : sur l'ensemble de Leboncoin, le problème est plus facile (beaucoup d'annonces sans
   rapport), donc les 35 % et 65 % écartés ne se transposent pas tels quels. Le prix aide parce que la veille cherche des prix
   bas par manette.
