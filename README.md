@@ -103,3 +103,7 @@ Le seul écart de chiffres visible est dans `analyse_apprentissage.py` : au pas 
 oscille de façon chaotique) la perte finale vaut 2,137 sur le Mac Pro et 2,231 sur le MacBook, parce que les arrondis
 diffèrent à chaque itération. Le verdict (« oscille au-dessus du minimum ») et toutes les autres lignes sont identiques.
 Le calcul prend environ 3 minutes 20 sur le Mac Pro et 25 secondes sur le MacBook.
+
+La partie B du projet (`projet/wiimote/`) a aussi été relancée sur les deux machines : les mots qui pèsent, le spectre, la
+validation à 25 plis et les 45 tests donnent des sorties identiques. Seule la descente au-delà du seuil (pas 20/L et 50/L)
+diffère, de façon chaotique, avec le même verdict. Sur le MacBook, le spectre prend 48 secondes.

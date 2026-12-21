@@ -139,6 +139,9 @@ manettes rouge ou bleue) et ceux des annonces d'accessoires, de lots, ou en ital
 | 20/L | : | 1,397100 | ne converge pas |
 | 50/L | : | 4,515539 | ne converge pas |
 
+  (Aux pas 20/L et 50/L, la perte finale dépend de la machine, 1,397 et 4,516 sur x86 contre 0,521 et 0,430 sur ARM : au-delà du
+  seuil la descente est chaotique. Le verdict est le même.)
+
   La frontière est donc entre 5/L et 10/L, autour des 8,6/L prévus. Le seuil `2/L` du TP3 est une **garantie**, pas une
   frontière : il est ici 4,3 fois trop prudent, et on gagne un facteur 5 sur le nombre d'itérations en prenant 5/L.
   C'est la même idée que celle du TP3 sur la quadratique (le seuil se lit sur la courbure là où l'on arrive).
