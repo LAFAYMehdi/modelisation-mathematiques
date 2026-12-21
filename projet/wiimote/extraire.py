@@ -4,8 +4,9 @@ Entrée : ~/veille-wiimote/travail/lecture-totale/{fiches,resultats}.jsonl, que 
 Leboncoin et Vinted. Chaque annonce a un texte (titre + description) et un verdict donné par la lecture
 de ses PHOTOS (oui, probable, incertain, non).
 
-Sortie : uniquement des comptes de mots, aucun texte, aucun vendeur, aucune ville, aucun lien. Les mots qui
-apparaissent dans moins de 3 annonces sont écartés (téléphones, noms propres). Les lignes sont mélangées.
+Sortie : uniquement des comptes de mots, aucun texte, aucun lien. Les mots qui apparaissent dans moins de
+3 annonces sont écartés (téléphones, la plupart des noms propres) ; quelques noms de commune ou de boutique
+répétés dans plusieurs annonces restent dans le vocabulaire. Les lignes sont mélangées.
 """
 import collections
 import json

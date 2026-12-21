@@ -52,8 +52,9 @@ connaître pour le lire ; voici ce que c'est.
 | **La veille Wiimote** | un programme que j'ai écrit pour moi, **sans lien avec un cours** et avant ce rendu. Il consulte Leboncoin et Vinted toutes les 15 minutes et m'envoie une notification sur le téléphone quand une annonce propose une **Wii Remote Plus officielle à 15 € ou moins l'unité**. Une « Plus » est la manette Nintendo avec le capteur Motion Plus intégré (texte « Wii MotionPlus INSIDE » sur la manette), à ne pas confondre avec l'ancienne manette qui demande un adaptateur externe, avec les copies, ni avec une manette en panne. Les annonces disent presque toutes seulement « Manette Wii » : le programme lit donc les **photos** avec un modèle de vision (un petit modèle trie, un plus gros confirme). Cette lecture coûte du temps et des appels, d'où la question de la partie B : le texte de l'annonce permet-il d'éviter d'en lire une partie ? |
 
 Les données de la partie B sont celles que cette veille a collectées (2 569 annonces) ; seuls des **comptes de mots**
-sont dans le dépôt, pas les textes, les vendeurs, les villes ni les liens. Le programme lui-même n'y est pas : il n'est pas
-l'objet du rendu.
+sont dans le dépôt, pas les textes ni les liens (le vocabulaire garde quelques noms de commune ou de boutique répétés dans
+au moins 3 annonces : voir [`projet/wiimote/README.md`](projet/wiimote/README.md)). Le programme lui-même n'y est pas : il
+n'est pas l'objet du rendu.
 
 ## Arborescence
 

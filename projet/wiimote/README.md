@@ -80,10 +80,12 @@ Ce que ça implique, à dire clairement :
 
 1. **Données.** `extraire.py` (qui ne marche que sur ma machine, il lit `~/veille-wiimote/`) transforme les
    annonces en une matrice de comptes de mots et l'écrit dans `donnees_publiques/annonces.npz`. Ce fichier ne
-   contient **aucun texte, vendeur, ville ni lien** : seulement des comptes par annonce, le vocabulaire (les mots
-   présents dans au moins 3 annonces, ce qui écarte numéros de téléphone et noms propres), le verdict, le prix, le
+   contient **aucun texte ni lien** : seulement des comptes par annonce, le vocabulaire (les mots présents dans au
+   moins 3 annonces, ce qui écarte les numéros de téléphone et la plupart des noms propres), le verdict, le prix, le
    site, et un numéro de groupe pour les textes identiques. Les lignes sont mélangées. Tout le reste se relance
-   depuis ce fichier.
+   depuis ce fichier. **Le filtre n'est pas parfait** : quelques mots répétés dans au moins 3 annonces, vraisemblablement
+   d'un même vendeur, y restent : des noms de commune (un code postal, « villeneuve », « ascq ») et un pseudo de
+   boutique. Je les ai laissés pour ne pas changer les résultats mesurés.
 2. **TF-IDF.** Même formule que la partie A (idf lissé), mais l'idf est calculé sur le jeu d'entraînement de chaque
    pli seulement.
 3. **Régression logistique** `perte = moyenne(log(1 + e^s) − y·s) + (λ/2)‖w‖²`, avec `s = x·w + b` ; le gradient est
