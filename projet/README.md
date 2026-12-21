@@ -146,7 +146,8 @@ produits acceptés montent, avec une pénalité 0,1 qui tire θ vers 0 (tous les
 
   La prédiction 2/L tombe juste : à 1,3 la descente se pose, à 1,5 elle oscille. C'est la séquence du TP3 (point
   fixe, cycles, divergence) sur un problème réel. J'ai fixé le pas à 1,0 et 100 itérations en lisant cette table de
-  la *perte*, pas le nombre de questions réussies.
+  la *perte*, pas le nombre de questions réussies. Au pas 3,0, la perte finale dépend de la machine (2,137 sur
+  x86, 2,231 sur ARM) : au-dessus du seuil la descente est chaotique et les arrondis s'amplifient ; le verdict ne change pas.
 - **Hors échantillon.** On retire une question, on apprend sur les 15 autres, on classe la question retirée.
   Poids appris : 11 en tête / 14 dans le top 5 ; poids égaux : 10 / 14. Les poids sont presque identiques d'un pli
   à l'autre (voir « En bref »).
