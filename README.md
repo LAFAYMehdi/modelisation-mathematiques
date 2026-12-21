@@ -83,8 +83,10 @@ en français, comme les énoncés.
 | Mac Pro (poste principal) | Intel Xeon E5-2690 v2, 3,0 GHz, 10 cœurs (20 threads), 62 Go de mémoire, Ubuntu 24.04, Python 3.12.3, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, networkx 3.7 |
 | MacBook Air M3 (contrôle, ARM) | macOS, Python 3.12.14, mêmes versions de numpy, scipy, matplotlib et networkx |
 
-Dépôt testé depuis une archive dans un dossier neuf, sur les deux machines : les trois TP, les quatre scripts du
-projet et les 19 tests passent. Résultats du projet **identiques** (même balayage de 544 configurations, même
-validation croisée, même PageRank). Au TP1, seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à
-50 itérations ; erreur de l'essai `Vt.T` : 1,4026 au lieu de 1,3993), comme l'énoncé le prévoit pour la photo selon
-le décodeur JPEG. Le SVD complet y prend 43 ms contre 146 ms sur le Mac Pro.
+Dépôt testé depuis une archive neuve (`git archive`, sans environnement copié), sur les deux machines : les trois TP,
+les six scripts du projet et les 23 tests passent. Les sorties du projet sont **identiques** à celles du dépôt (balayage,
+validation croisée, PageRank), aux derniers chiffres de bruit près : l'écart du gradient à la régression vaut 3,6e-09 sur
+le Mac Pro et 6,1e-09 sur le MacBook, les écarts à scikit-learn 2,0e-15 et 6,7e-15 contre 1,8e-15 et 8,2e-15. Au TP1,
+seules les décimales de bruit changent (`1,5e-16` au lieu de `3,0e-16` à 50 itérations ; erreur de l'essai `Vt.T` : 1,4026
+au lieu de 1,3993), comme l'énoncé le prévoit selon le décodeur JPEG. Le SVD complet y prend 43 ms contre 146 ms sur
+le Mac Pro.

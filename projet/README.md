@@ -108,7 +108,7 @@ sortant, donc pas de fuite de masse (le piège du TP2, exercice 2.2).
 produits qui reconstruisent le mieux la question : minimiser `½‖Aᵀx − q‖² + λ/2‖x‖²`. Le score d'un produit est
 son poids. La fonction est quadratique, donc tout le TP3 s'applique.
 
-- **Le gradient est juste.** `A(Aᵀx − q) + λx` coïncide avec des différences centrées à 3,6e-09 près (le pas
+- **Le gradient est juste.** `A(Aᵀx − q) + λx` coïncide avec des différences centrées à 3,6e-09 près (6,1e-09 sur le MacBook) (le pas
   de l'exercice 1.1) ; un test le fige.
 - **Le conditionnement est celui de la SVD.** Les courbures de la fonction sont `σ₁² + λ` et `σ_min² + λ`. Sur
   mon catalogue `σ₁ = 1,64` et `σ_min = 0,68` : sans régularisation, κ = 5,7 seulement. C'est la même
@@ -131,8 +131,8 @@ son poids. La fonction est quadratique, donc tout le TP3 s'applique.
 | | Écart mesuré |
 |---|---|
 | matrice TF-IDF (67 × 603) contre `TfidfVectorizer` | 1,1e-16, même vocabulaire |
-| 40 premières valeurs singulières contre `TruncatedSVD` (ARPACK) | 2,0e-15 |
-| scores de recherche à k = 40, 16 questions × 67 produits | 6,7e-15 |
+| 40 premières valeurs singulières contre `TruncatedSVD` (ARPACK) | 2,0e-15 (1,8e-15 sur ARM) |
+| scores de recherche à k = 40, 16 questions × 67 produits | 6,7e-15 (8,2e-15 sur ARM) |
 | qualité à k = 40 | identique : 12 en tête, 15 dans le top 5 des deux côtés |
 
 L'idf lissé `ln((1+n)/(1+df)) + 1` est justement celui de scikit-learn : je l'ai choisi pour ça, et l'écart
